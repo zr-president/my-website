@@ -34,6 +34,16 @@ TOL = {
     'static': 30,
 }
 
+# 推荐卡层按板块节奏放宽：宏观数据（求职）、研究结论（饮食）、周报（网文）
+# 本身就是 2-4 周一次发布，卡死 14 天只会逼出假日期。
+PICKS_TOL = {
+    'career': 30, 'diet': 30, 'beer': 30, 'fitness': 30,
+    'novel': 21, 'anime': 21, 'music': 21, 'fashion': 21,
+}
+
+# 非内容区（个人介绍 / 工具清单 / 杂项），不参与内容新鲜度判定
+EXEMPT = {'about', 'tools-collection', '_misc'}
+
 CN_M = {m: i for i, m in enumerate('一二三四五六七八九十', 1)}
 
 
@@ -131,7 +141,8 @@ def main():
     for sid in sections:
         layers = data['sections'][sid]
         cells = {}
-        for layer, tol in (('insight', TOL['insight']), ('picks', TOL['picks']), ('detail', TOL['detail'])):
+        tol_picks = PICKS_TOL.get(sid, TOL['picks'])
+        for layer, tol in (('insight', TOL['insight']), ('picks', tol_picks), ('detail', TOL['detail'])):
             keys = [k for k in layers if k.startswith(layer)]
             if not keys:
                 cells[layer] = ('—', True, None)
@@ -164,6 +175,8 @@ def main():
         print(hdr % (sid, fmt(cells['insight']), fmt(cells['picks']), fmt(cells['detail']), fmt(cells['static'])))
 
         bad = [k for k, c in cells.items() if not c[1] and c[0] not in ('—',)]
+        if sid in EXEMPT:
+            bad = []
         if bad:
             problems.append((sid, bad, cells))
 

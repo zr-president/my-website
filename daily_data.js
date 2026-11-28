@@ -1,4 +1,4 @@
-var SITE_VERSION = "1.8.49";
+var SITE_VERSION = "1.8.50";
 
 var DAILY_DATA = {
   "update_time": "2026-11-28T11:20:00+08:00",
@@ -124,33 +124,32 @@ var DAILY_BRIEFING = {
 
 var PICKS = {
   anime: [
-    {icon:"🥇", title:"Re:Zero S4 夺还篇 已完结 🎬", desc:"已完结 · 补完的价值在于伏笔回收 · 二周目重看信息量大于首刷 · 等合集再二刷更省时", link:"https://www.bilibili.com/search?keyword=Re从零开始的异世界生活", video:"https://search.bilibili.com/all?keyword=Re%E4%BB%8E%E9%9B%B6%E5%BC%80%E5%A7%8B%E7%9A%84%E5%BC%82%E4%B8%96%E7%95%8C%E7%94%9F%E6%B4%BB", img:"assets/img/a1pMK4456dF2j5B9xvkjMEGiOOw.webp", tag:"异世界·奇幻"},
-    {icon:"🥈", title:"BLEACH 千年血战篇-祸进谭-", desc:"20年史诗最终章 · 护廷十三队全员卍解决战 · 战斗密度天花板", link:"https://www.bilibili.com/search?keyword=BLEACH+千年血战", video:"https://search.bilibili.com/all?keyword=BLEACH%E5%8D%83%E5%B9%B4%E8%A1%80%E6%88%98", img:"assets/img/tEaeXZZO7SEcDr6yRP31UrrxcX0.webp", tag:"热血·战斗"},
-    {icon:"🥉", title:"无职转生 第三季", desc:"异世界天花板续作·魔法体系完整分级·奇幻成长细腻叙事", link:"https://www.bilibili.com/search?keyword=无职转生", video:"https://search.bilibili.com/all?keyword=%E6%97%A0%E8%81%8C%E8%BD%AC%E7%94%9F", img:"assets/img/u7LWdKmEdEr6Ui3GZMsFGlKZQBd.webp", tag:"异世界·成长"},
-    {icon:"🎖️", title:"False Memory", desc:"B站独播更新中 · 国产科幻悬疑Donghua · 记忆收集者设定", link:"https://www.bilibili.com/search?keyword=False+Memory", video:"https://search.bilibili.com/all?keyword=False+Memory+%E5%9B%BD%E6%BC%AB", tag:"国产·悬疑"},
-    {icon:"🔮", title:"Link Click S3", desc:"时光代理人第三季热播中 · 悬疑推理国漫之光", link:"https://www.bilibili.com/search?keyword=时光代理人", video:"https://search.bilibili.com/all?keyword=%E6%97%B6%E5%85%89%E4%BB%A3%E7%90%86%E4%BA%BA", img:"assets/img/8uBae3fsFRhYNrNBxuWJCXlBFKE.webp", tag:"悬疑·国漫"},
-    {icon:"🍂", title:"十月新番过半 · 弃番决策点 🆕", desc:"第 5-6 集是季番分水岭 · 制作资源中期回落 · 该弃就弃比追完更省时间", link:"https://www.bilibili.com/search?keyword=2026%E5%B9%B4%E7%A7%8B%E5%AD%A3%E6%96%B0%E7%95%AA", video:"https://search.bilibili.com/all?keyword=%E7%A7%8B%E5%AD%A3%E6%96%B0%E7%95%AA"}
+    {"icon": "🎬", "title": "物语系列新篇章 · 12/31 跨年夜开播 🎬", "desc": "《業物語 火憐·逢我》以阿良良木火憐为主角 · 11/27 官方公布第二波主视觉与首支 PV · 事件型排播，建议当天连看", "link": "https://search.bilibili.com/all?keyword=物语系列 業物語"},
+    {"icon": "🎐", "title": "青春猪头少年最终章 · 11/6 上映 🎐", "desc": "日本首 3 日票房 1.84 亿日元 · 系列收束作，看的是落地是否体面", "link": "https://search.bilibili.com/all?keyword=青春猪头少年"},
+    {"icon": "📺", "title": "十月番尾段：该结算，不开新坑 📺", "desc": "第 9-10 周多数季番剩不到一个月 · 只留 1-2 部跟完结，其余划「完结后补」", "link": "https://www.bilibili.com/"},
+    {"icon": "🆕", "title": "冬季档开始定档 🆕", "desc": "12/31 与 1 月新番 PV 陆续放出 · 现在开始看，决定下季换不换赛道", "link": "https://search.bilibili.com/all?keyword=2027年1月新番"}
+  
   ],
   music: [
-    {icon:"🎤", title:"年末发片季 · 先建待听清单 🎵", desc:"11-12 月是专辑集中释放窗口（格莱美报名截止 + 年度榜单时点）· 提前建清单免漏", link:"https://music.163.com/#/search/m/?s=LE+SSERAFIM+Made+My+Night"},
-    {icon:"🌟", title:"反复听的那 3 首才是真实偏好 🎧", desc:"算法推的是抓耳曲 · 自己反复点开的是偏好 · 两类分开记，歌单才像自己", link:"https://music.163.com/#/search/m/?s=Taemin+PHASE+1"},
-    {icon:"🎹", title:"专注用 BGM：无歌词优先 🎹", desc:"有歌词会占用语言通道 · 无歌词律动更适合写代码与拆数据", link:"https://music.163.com/#/search/m/?s=FKJ+Tyber"},
-    {icon:"🎸", title:"专辑型艺人的价值在现场 🎤", desc:"流媒体让单曲循环占比上升 · 专辑整体性被低估 · 现场演出才是分水岭", link:"https://music.163.com/#/search/m/?s=BIGBANG"},
-    {icon:"🍂", title:"草东没有派对 — 瓦合", desc:"华语独立摇滚标杆 · 持续长销霸榜 · 深度聆听首选", link:"https://music.163.com/#/search/m/?s=草东没有派对+瓦合"},
-    {icon:"🎵", title:"入冬听什么：铜管与暖音色", desc:"低温环境偏暖音色更耐听 · 爵士/Neo-Soul 比夏日电子更合适", link:"https://music.163.com/#/search/m/?s=李荣浩+黑马"}
+    {"icon": "🏆", "title": "11/28 Billboard 200：ATEEZ 空降冠军 🏆", "desc": "《GOLDEN HOUR: Part.6》为其第四张冠军专辑 · 实体驱动，首周冲顶后掉得快", "link": "https://www.billboard.com/charts/billboard-200/"},
+    {"icon": "🎌", "title": "11/28 日本 iTunes：timelesz 登顶 🎌", "desc": "宇多田ヒカル〈Intentions〉第 2、桑田佳祐〈神々の襷〉第 3 · 年末档口味偏稳", "link": "https://www.tnsori.com/"},
+    {"icon": "💿", "title": "11/13 刘明湘《听见自己 Talk To Me》💿", "desc": "睽违 10 年第二张录音室专辑 · 先记者会再发行 → 传统媒体路线，值得整张听", "link": "https://music.163.com/"},
+    {"icon": "📀", "title": "11/2 姚琛《WONDERFUL》📀", "desc": "2 首歌的 EP 属「维持热度」发行 · 听单曲就够，不进年度清单", "link": "https://music.163.com/"}
+  
   ],
   novel: [
-    {icon:"🔥", title:"连载第 91 天 · 该做中段抽检了 🔥", desc:"8/8 开载至今约三个月 · 中段最容易注水 · 翻到中间读三章，能互换位置就是注水", link:"https://www.qidian.com/"},
-    {icon:"🌌", title:"《深海余烬》远瞳·完结倒计时", desc:"大眼珠子封笔作·克苏鲁+科幻+人性·全球高武天花板。", link:"https://www.qidian.com/"},
-    {icon:"⚔️", title:"《剑烛大荒》乌贼新书 霸榜中", desc:"山海经修真世界观·首订11.6万创起点历史第二·持续霸榜。", link:"https://www.qidian.com/"},
-    {icon:"🎮", title:"《诡秘之主》公测进行中", desc:"UE5开放世界MMO·10亿研发·PC+移动端·公测持续·原著粉入坑中", link:"https://www.qidian.com/"},
-    {icon:"📖", title:"《国民情绪》·社会派悬疑", desc:"豆瓣9.3·两个家庭+一条人命+全网舆论战·后真相时代的镜子。", link:"https://www.qidian.com/"},
-    {icon:"🆕", title:"中段塌陷的自检法 📖", desc:"前100章建设定·100-300章靠冲突维持·300章后易靠套路续命 · 随机抽检最有效", link:"https://www.qidian.com/"}
+    {"icon": "📚", "title": "11 月第 44 周：26 本完结 📚", "desc": "《大明草包探花》146 万字（11/1 完结）·《吾乃高武神人》141 万字", "link": "https://zhuanlan.zhihu.com/p/2100555058534524831"},
+    {"icon": "🔍", "title": "怎么判断「腰斩」还是「正常完结」🔍", "desc": "看开书时间与完本字数；11 月突然集中完结且字数偏少的，多是被数据逼停", "link": "https://www.yousuu.net/"},
+    {"icon": "🪶", "title": "赤戟时间 440 期：完本/复更/太监 🪶", "desc": "用它筛「哪些书废了」，比自己在书架里翻有效", "link": "https://www.yousuu.net/ptopicshow.php?tid=93"},
+    {"icon": "⏳", "title": "新书等 50 万字以上再入坑 ⏳", "desc": "11-12 月开的书要看到 12 月中才知道会不会断", "link": "https://www.qidian.com/"}
+  
   ],
   beer: [
-    {icon:"🍸", title:"金汤力 Gin & Tonic", desc:"秋高气爽前的清爽 · 金酒+汤力水+柠檬 · 周末聚会首选", link:"https://s.taobao.com/search?q=哥顿金酒", video:"https://search.bilibili.com/all?keyword=%E9%87%91%E6%B1%A4%E5%8A%9B%E8%B0%83%E9%85%92%E6%95%99%E7%A8%8B", img:"assets/img/1514362545857-3bc16c4c7d1b.webp", tag:"鸡尾酒·清爽"},
-    {icon:"🍺", title:"保拉纳酵母小麦", desc:"德式小麦入门首选 · 比教士更浓郁香蕉酯香 · 换季过渡首选", link:"https://s.taobao.com/search?q=保拉纳小麦啤酒", video:"https://search.bilibili.com/all?keyword=%E7%B2%BE%E9%85%BF%E5%95%A4%E9%85%92%E5%85%A5%E9%97%A8%E6%8E%A8%E8%8D%90", img:"assets/img/1608270586620-248524c67de9.webp", tag:"德式小麦"},
-    {icon:"🍻", title:"酿酒狗朋克IPA", desc:"IPA探险第一站 · 热带水果轰炸 · 芒果/西柚/荔枝香气", link:"https://s.taobao.com/search?q=酿酒狗朋克IPA", video:"https://search.bilibili.com/all?keyword=IPA%E5%95%A4%E9%85%92%E5%93%81%E9%89%B4", img:"assets/img/1566633806327-68e152aaf26d.webp", tag:"IPA·果香"}
+    {"icon": "📊", "title": "11/25 数据：精酿 5 年复合增速 33.9% 📊", "desc": "产量 50.2→216.3 万千升；同期啤酒总产量 3411.1→3536.0 万千升，复合增速仅 0.72%", "link": "https://www.cinic.org.cn/hy/qg/1661744.html"},
+    {"icon": "🍺", "title": "2025 全年啤酒产量同比 -1.1% 🍺", "desc": "总量见顶、结构升级：喝的人没变多，喝的东西变贵变精了", "link": "https://www.cinic.org.cn/hy/qg/1661744.html"},
+    {"icon": "💰", "title": "11/22 报告：精酿市场 2025 破 1300 亿，2026 预计 1600 亿 💰", "desc": "溢价来自「风格差异」而不是「更好喝」→ 按风格选，避开模糊款", "link": "https://caifuhao.eastmoney.com/news/20261122093150671117410"},
+    {"icon": "🌾", "title": "世涛季：侍酒 12-14℃，不冰镇 🌾", "desc": "温度过低会把香气锁住，只剩苦和酒精 · 留一指泡沫带出可可与烘烤香", "link": "https://www.sohu.com/a/1101256477_713278"}
+  
   ],
   gaming: [
     {icon:"⚔️", title:"GTA6 发售 9 天 · 看补丁不看评分 🎮", desc:"11/19 解锁至今 9 天 · 判断点不是 M站 99 分，是帧数性能补丁出了没 · 两周内出补丁说明优化问题可控", link:"https://www.rockstargames.com/"},
@@ -169,52 +168,64 @@ var PICKS = {
     {icon:"🛡️", title:"AI安全与对齐入门路径", desc:"前沿模型失控风险→OpenAI Astra事件→安全评估框架→红队测试→对齐技术全景", link:"#ai-track"}
   ],
   fashion: [
-    {icon:"👕", title:"日系简约（换季版）", desc:"重磅T+黑色九分裤+帆布鞋 · 换季过渡 · 极简黑白", link:"https://s.taobao.com/search?q=重磅棉落肩T恤男250g", video:"https://search.bilibili.com/all?keyword=%E7%94%B7%E7%94%9F%E5%A4%8F%E5%AD%A3%E7%A9%BF%E6%90%AD170cm", img:"img/fashion_jp.svg", tag:"通勤·极简"},
-    {icon:"👔", title:"韩系都市通勤", desc:"牛津纺衬衫+卡其裤+德训鞋 · 轻薄抗皱 · 空调房得体", link:"https://s.taobao.com/search?q=优衣库牛津纺衬衫男浅蓝", video:"https://search.bilibili.com/all?keyword=%E7%94%B7%E7%94%9F%E9%9F%A9%E7%B3%BB%E9%80%9A%E5%8B%A4%E7%A9%BF%E6%90%AD", img:"img/fashion_kr.svg", tag:"面试·通勤"}
+    {"icon": "🌡", "title": "11/28 广州 15-26℃，温差 10℃+ 🌡", "desc": "穿法只有一种正确答案——可脱卸：内薄 + 中厚 + 外防风，每层都能脱、脱完还体面", "link": "https://s.taobao.com/search?q=薄羊毛衫 男"},
+    {"icon": "🧥", "title": "2026 秋冬：灯芯绒大回归 🧥", "desc": "11/20 优衣库×Cecilie Bahnsen 联名发售（摇粒绒+配饰）· 趋势回归剪裁与触感材质", "link": "https://s.taobao.com/search?q=细条灯芯绒外套 男"},
+    {"icon": "🎯", "title": "面试：三明治配色，不用西装外套 🎯", "desc": "内浅-中深-外浅 · 11 月底广州穿西装外套会显得用力过猛，针织+衬衫足够", "link": "https://s.taobao.com/search?q=灯芯绒西裤 男 细条"},
+    {"icon": "👖", "title": "细条偏正式，粗条偏休闲 👖", "desc": "灯芯绒条纹粗细决定正式度 · 只加一件选细条外套：比羽绒低调、比纯棉有质感", "link": "https://s.taobao.com/search?q=粗条灯芯绒夹克 男"}
+  
   ],
   fitness: [
     {icon:"💪", title:"昼夜温差 10℃：热身按 12 分钟做（11/28）", desc:"热身 8→12 分钟 · 第一组降 10% 做过渡组 · 补水最容易被忽略（冬渴感弱但出汗没少）", link:"#", video:"https://www.youtube.com/@JeremyEthier"},
     {icon:"📈", title:"放松时肚子软 = 腹肌薄+腹横肌弱", desc:"不是脂肪问题 · 负重练厚度 + 死虫空心支撑练腹横肌 · 三个月从「线」变「块」", link:"#", video:"https://www.youtube.com/@athleanx"}
   ],
   diet: [
-    {icon:"🥗", title:"周末：卤鸡胸肉备餐", desc:"650kcal/份 · 42g蛋白质 · 分装冷冻管一周 · 增肌热量盈余跟上", link:"#"},
-    {icon:"💧", title:"柠檬水大法", desc:"1.5L大水壶+两片柠檬 · 换季补水不松懈 · 预防结石", link:"#"}
+    {"icon": "💊", "title": "11/11 Cochrane：维 D ≥4000 IU 证据质量低 💊", "desc": "大剂量补充没有可靠收益 → 不自行加量，先看体检血值", "link": "https://new.chinagut.cn/search?q=Micronutrients"},
+    {"icon": "🥩", "title": "蛋白 130-140g 已在上限 🥩", "desc": "按 1.6-2.2 g/kg 折算 60.65kg 只需 97-133g → 蛋白是够的，瓶颈在分布", "link": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13757920/"},
+    {"icon": "🌱", "title": "J Nutr：满足 RDA 时素食与杂食蛋白合成无差异 🌱", "desc": "关键不是吃哪类，是「是否达标」", "link": "https://pubmed.ncbi.nlm.nih.gov/43098422/"},
+    {"icon": "🍚", "title": "基线不变：训练日 2600 / 休息日 2400 kcal 🍚", "desc": "蛋白摊到 4 餐（每餐约 33g），别晚餐一次吃 60g", "link": "https://zr-president.github.io/my-website/"}
+  
   ],
   career: [
-    {icon:"🎯", title:"口径对齐故事：面试命中率最高 💼", desc:"9:30-11:00回复率最高 · 周末写GPT-6行业观察+复盘投递 · 周一集中出手", link:"#"},
-    {icon:"🛡️", title:"主线=策略分析：经营分析/商业化运营 🎯", desc:"岗位画像：能把一个经营问题拆到可执行 · AI 是工具不是身份 · 简历第一屏要回答这个", link:"https://www.zhipin.com/"},
-    {icon:"📝", title:"作品集：加一个「可核对」的案例 📝", desc:"训练平台 = 可打开的产品 · 写清它解决了什么问题、有哪些约束 · 比行业观察更能证明落地", link:"#"}
+    {"icon": "📊", "title": "11/13 数据：秋招 551.5 万岗位 / 529.1 万人次 📊", "desc": "供需比约 1.04:1 —— 不是没岗位，是画像对不上；优化方向是「对准」不是加量", "link": "http://www.gov.cn/lianbo/202611/content_7085969.htm"},
+    {"icon": "🏛", "title": "11/3 国办发〔2026〕29号：AI 就业友好型发展，18 条 🏛", "desc": "扩大数字化管理师、AI工程技术人员、AI训练师等新职业需求；鼓励 AI 职称评审", "link": "https://zwfw.gansu.gov.cn/gangu/sbqd/mtbd/art/2026/art_4cd3a82dae974a769ac4f2ff9555ad4b.html"},
+    {"icon": "💼", "title": "11/6 青年就业 15 项政策清单 💼", "desc": "职业培训补贴、就业见习补贴、灵活就业社保补贴（最高补三分之二、最长 2 年）", "link": "https://chinajob.mohrss.gov.cn/c/2026-11-06/631916.shtml"},
+    {"icon": "🎯", "title": "用转化率诊断定位：低于 10% 就换岗位 🎯", "desc": "不是简历问题而是定位问题 · 改了措辞但转化率没动，说明筛你的是匹配度", "link": "https://zr-president.github.io/training/#/aipm"}
+  
   ],
   car: [
-    {icon:"⚡", title:"极氪007焕新版", desc:"19.39万 · 715km续航 · 900V架构 · NVIDIA Thor-U 700TOPS · 运动轿跑", link:"https://www.dongchedi.com", img:"assets/img/Zeekr_007_2_e1700100010257_630x330.webp", tag:"运动轿跑"},
-    {icon:"🚗", title:"小鹏MONA M03 Max", desc:"12.98万起 · 750TOPS算力 · 全场景XNGP · 智驾性价比之王", link:"https://www.dongchedi.com", img:"assets/img/xiaopeng_mona_m03.webp", tag:"纯电轿跑"}
+    {"icon": "🚗", "title": "广州车展 11/27 启幕：1106 台展车 🚗", "desc": "其中 707 台新能源、115 台首发新车 · 800V/5C 快充、激光雷达、城市智驾已下放 20 万级", "link": "https://www.dongchedi.com/"},
+    {"icon": "💰", "title": "折扣率从 14% 收窄到 12% 💰", "desc": "「一刀切降价」不再首选 · 权益竞争成主线：把充电、延保、贴息折算成钱再比", "link": "https://www.dongchedi.com/"},
+    {"icon": "⚡", "title": "新能源渗透率 68%，纯电同比 +10.8% ⚡", "desc": "不同价位段的动力类型已形成固定格局 · 先定动力类型，再比车", "link": "https://www.dongchedi.com/"},
+    {"icon": "🧾", "title": "落地价五项分列，只谈总价 🧾", "desc": "裸车/保险/上牌/装饰/金融手续费 · 12 月中下旬冲量期再谈，别在 1 月初定", "link": "https://www.dongchedi.com/"}
+  
   ],
   house: [
-    {icon:"🏠", title:"广州", desc:"新房~3.2万/平米 · 二手~2.8万/平米 · 首付15%历史最低", link:"https://www.ke.com"},
-    {icon:"🏙️", title:"深圳", desc:"新房~5.5万/平米 · 二手~5.0万/平米 · 外围6区非户籍免社保购房", link:"https://www.ke.com"}
+    {"icon": "🏠", "title": "11/17 海珠朗晴居二期一天两宗成交 🏠", "desc": "85.14㎡ 单价约 3.876 万/㎡、133.79㎡ 约 3.588 万/㎡ —— 大面积单价反而低近 3000", "link": "https://m.loupan.com/gz/news/202611/5665636"},
+    {"icon": "📉", "title": "11/27 广州二手议价收窄到 1.9%-3.8% 📉", "desc": "恒荔湾畔 118㎡ 420→404 万；保利东郡二期 515→505 万 · 业主心态变硬", "link": "https://www.sohu.com/a/1105332766_438732"},
+    {"icon": "🧮", "title": "谈总价，别谈单价 🧮", "desc": "同小区大面积单价更低 → 买家卡的是总价约束，不是每平米多少钱", "link": "https://www.sohu.com/a/1105332766_438732"},
+    {"icon": "🔑", "title": "租房淡季窗口（11月-次年1月）🔑", "desc": "看挂牌时长：挂超 30 天最好谈；续租用同户型近期成交价谈", "link": "https://gz.ke.com/"}
+  
   ],
   movie: [
-    {icon:"🏛️", title:"奥德赛 IMAX热映中", desc:"8.14上映·诺兰IMAX巨制·荷马史诗改编·史诗长尾仍在", link:"https://search.bilibili.com/all?keyword=奥德赛电影2026", video:"https://search.bilibili.com/all?keyword=奥德赛电影2026", img:"assets/img/1507525428034-b723cf961d3e.webp", tag:"史诗·海洋"},
-    {icon:"🧧", title:"欢迎来龙餐馆 🔥", desc:"暑期档口碑领跑·豆瓣8.4·沈腾x文牧野·长尾热映中", link:"https://search.bilibili.com/all?keyword=欢迎来龙餐馆", video:"https://search.bilibili.com/all?keyword=%E6%AC%A2%E8%BF%8E%E6%9D%A5%E9%BE%99%E9%A4%90%E9%A6%86", img:"assets/img/1552566626-52f8b828add9.webp", tag:"口碑·长尾"},
-    {icon:"🧧", title:"八仙！🔥", desc:"14.59亿·豆瓣8.2暑期黑马·动画票房冠军·青绿山水东方美学", link:"https://search.bilibili.com/all?keyword=八仙动画电影", video:"https://search.bilibili.com/all?keyword=八仙动画电影", tag:"动画·东方"},
-    {icon:"⚽", title:"功夫女足 🔥", desc:"周星驰执导·22.69亿暑期档总冠军·喜剧运动", link:"https://search.bilibili.com/all?keyword=功夫女足", video:"https://search.bilibili.com/all?keyword=功夫女足", img:"assets/img/1579952363873-27f3bade9f55.webp", tag:"喜剧·运动"},
-    {icon:"🎬", title:"颁奖季前哨：用「值不值得进影院」筛 🎬", desc:"冲奥片特点：作者表达强·节奏偏慢 · 只保留三类进影院：视听核心/剧透风险/需大银幕", link:"https://search.bilibili.com/all?keyword=2026%E5%B9%B49%E6%9C%88%E7%94%B5%E5%BD%B1", video:"https://search.bilibili.com/all?keyword=9%E6%9C%88%E6%96%B0%E7%89%87", img:"assets/img/1489599849927-2ee91cede3ba.webp", tag:"新片·前瞻"},
-    {icon:"🕷️", title:"蜘蛛侠：崭新之日", desc:"12.95亿·进口片冠军·豆瓣7.8系列最高·成家班武指·IMAX", link:"https://search.bilibili.com/all?keyword=蜘蛛侠崭新之日", video:"https://search.bilibili.com/all?keyword=蜘蛛侠崭新之日", img:"assets/img/7AjIupf0lxNKNq0p8z36jv5ZpiJ.webp", tag:"超级英雄·官方海报"}
+    {"icon": "🎭", "title": "泥面人 · 11/27 首日 489 万夺冠 🎭", "desc": "DC 悬疑 · 排片仅 9.8% 却拿日冠（上座率高）· 豆瓣 7.9，属于可以进影院的分数", "link": "https://search.bilibili.com/all?keyword=泥面人"},
+    {"icon": "🪄", "title": "魔法秘境 · 首日 444 万，排片 17.5% 🪄", "desc": "迪士尼动画 · 排片最多只排第二 · 预测总票房约 5400 万 → 等流媒体的量级", "link": "https://search.bilibili.com/all?keyword=魔法秘境"},
+    {"icon": "🎬", "title": "贺岁档 11/27 启幕：超 50 部排片 🎬", "desc": "十余部新片首周末登场 · 有效放映期只有 7-10 天，想看的要赶首周", "link": "https://www.maoyan.com/"},
+    {"icon": "📉", "title": "看排片与票房的错配，不看票房本身 📉", "desc": "第二天排片怎么调，比首日票房更有信息量 · 被砍排片的片子第二周买不到场次", "link": "https://movie.douban.com/"}
+  
   ],
   "life-tips": [
-    {icon:"⛅", title:"入冬先管湿度：目标 40-60% 🏠", desc:"北方供暖后常低于 30% · 南方湿冷相反 · 买个温湿度计放卧室 · 别凭体感判断", link:"#"},
-    {icon:"🏥", title:"离职后医保续缴", desc:"职工医保→居民医保/灵活就业续缴流程 · 3个月缓冲期", link:"#"},
-    {icon:"🛂", title:"护照办理指南", desc:"首次申领/换发材料+预约+流程 · 全国通办15天拿证", link:"#"},
-    {icon:"🇭🇰", title:"港澳通行证", desc:"G签个人旅游恢复办理 · 广州各区出入境大厅微信预约", link:"#"}
+    {"icon": "🌤", "title": "11/28 广州晴天 15-26℃ 🌤", "desc": "最高气温比上周猛升 8.6℃ · 昼夜温差 10℃ 以上，带可脱卸外层", "link": "https://m.gmw.cn/2026-11/28/content_1304590003.htm"},
+    {"icon": "🧺", "title": "11/28-29 晾晒窗口开 🧺", "desc": "晴天窗口不长，被褥与冬衣趁这两天晒透", "link": "https://www.nmc.cn/publish/forecast/AGD/guangzhou.html"},
+    {"icon": "💧", "title": "湿度反向操作：晴天该加湿 💧", "desc": "上周湿冷该除湿，这周连续晴天室内湿度掉到 40% 以下 → 该加湿", "link": "https://m.gmw.cn/2026-11/28/content_1304590003.htm"},
+    {"icon": "🌡", "title": "11/29 12-25℃，温差更大 🌡", "desc": "早晚加中层；玻璃结露=湿，静电/喉咙干=干", "link": "https://www.nmc.cn/publish/forecast/AGD/guangzhou.html"}
+  
   ],
   "ai-track": [
-    {icon:"🐳", title:"能力边界：必须能说不知道 🎯", desc:"设计上要求输出含证据与未知项 · 从不说「我不确定」的系统，无法区分准确与编造", link:"https://gigazine.net/news/20260911-deepseek-v4-1-flash/"},
-    {icon:"🤖", title:"静默失败最危险 ⚠️", desc:"格式正确但内容错误且不报错 · 崩溃能发现，静默失败会被当正确答案用 · 须强制输出证据", link:"https://m.thepaper.cn/newsDetail_forward_34013011"},
-    {icon:"🏦", title:"Anthropic 350亿算力协议 🆕", desc:"与Nvidia投资Lambda·AI算力军备竞赛升级·算力产业链确定性增强", link:"https://www.stheadline.com/zh-hans/realtime-finance/3610346/"},
-    {icon:"🟢", title:"英伟达FY27 Q2财报超预期", desc:"营收翻倍·FY28指引+70%·Vera Rubin引爆算力供给革命·景气度持续验证", link:"https://www.nvidia.com"},
-    {icon:"🐬", title:"Qwen3.8-Max 已开源", desc:"2.4万亿旗舰首次开源·27B笔记本可运行·本地部署时代来临", link:"https://huggingface.co/Qwen"},
-    {icon:"🐬", title:"成本上限要写进流程 💰", desc:"不设上限的自动化会在重试与长上下文上烧钱 · 先算单次成本再谈规模化", link:"https://www.zhipuai.cn"},
-    {icon:"🤖", title:"千问创作上线Agent Teams", desc:"大模型Agent应用加速落地·OpenAI广告业务爆发式增长·AI商业化验证", link:"https://www.alibaba.com"}
+    {"icon": "👤", "title": "11/23 黄仁勋已回归英伟达 CEO 👤", "desc": "官网公告恢复总裁/CEO/董事职务 · 与 11/18 财报时「董事会不考虑复职」相反 —— 表态不是结论", "link": "https://baijiahao.baidu.com/s?id=1882702229680423132"},
+    {"icon": "📈", "title": "11/18 首份「后黄仁勋」财报：营收首破千亿 📈", "desc": "同比 +109%、环比 +20%，Vera Rubin 开始出货，Q4 指引超预期，盘后涨超 4%", "link": "https://www.sohu.com/a/1102988379_115362"},
+    {"icon": "🏗", "title": "11/27 Evercore ISI：亚马逊或下周发自研前沿模型 🏗", "desc": "对标 Anthropic/OpenAI · 若成真，模型层从两家变三家（预测≠发布，等实锤）", "link": "https://www.edaily.co.kr/"},
+    {"icon": "💻", "title": "11 月：联想成全球首个为 Win11 商用机预装 ChatGPT 的厂商 💻", "desc": "办公场景 AI 从可选变默认 → 会用 AI 是入场券，不是加分项", "link": "https://damodev.csdn.net/6b0a2576e5f4ca4eff947111.html"}
+  
   ],
   "tools-collection": [
     {icon:"🤖", title:"Claude", desc:"最强推理+超长上下文 · 免费/Pro $20 · AI编程Agent", link:"https://claude.ai", use:"编程·复杂推理", tag:"我在用它写码/做深度分析"},
@@ -1974,7 +1985,7 @@ var OPTIMIZATION_LOG = {
 
 var WEBSITE_GUIDE = {
   updated: "2026-11-28",
-  summary: "欢迎来到钟锐的个人数字空间！这是一个持续进化的智能信息中枢。版本1.8.49。10/25 新增【公开作品集】独立页面 portfolio.html（方案里的 S09）：面向面试官/HR 的对外版本，与个人站分离 —— 单页包含 定位 + 4 个可核对数字 + 3 个案例（个人网站 / 训练平台 / 用另一个模型做方案评审）+ 一条判断练习 + 6 行能力证据表 + 联系方式。采用 A4 打印样式，右下角按钮可直接存为一页 PDF，投递时作为附件。首屏 CTA 与侧栏「关于求职」组均已加入口。 10/26 全量内容更新到 2026-10-26（周一）：17 个分区三字段全部重写并推进时间敏感事实（三季报最后 5 个交易日 / 影之刃零倒计时 3 天 / 连载第 79 天 / 增肌第 6 周 / 秋招截止周），当日四件套同刷（要闻 8 卡 · 每日一词 10 词 10 领域 · 小白课堂 day28 · 待办 5 条），旧课堂条目归档到 2026-10-25。另修两处显示问题：TOP STORY 的加粗标签曾被当文字显示（改用 innerHTML）、核查面板日期曾拼成「91月25日」（字符串拼接优先级）。新增结构检查脚本 check_structure.py，防「标签不平衡导致内容掉出分区」复发。 11/06 全站内容刷新到 2026-11-06（周五）：17 个分区三字段全部重写并推进时间敏感事实（三季报 10/31 已截止 → 进入业绩空窗期、影之刃零 10/29 已发售进入首周窗口、距元旦 55 天、11 月首个完整交易周收官）；要闻 8 卡 / 每日一词 10 词 10 领域 / 小白课堂 day29 且旧条已归档到 archive[2026-10-26] / 今日待办 5 条； 11/16 全站内容刷新到 2026-11-16（周一），距上次 10 天：17 个分区三字段全部重写并推进时间敏感事实（业绩空窗期进入第 3 周 / 影之刃零发售满 18 天转口碑沉淀期 / 距离元旦 46 天 / 学习学院 88 单元全部写完、瓶颈从生产转向消化）；要闻 8 卡 / 每日一词 10 词 10 领域（久期·评测集·同期群·转化率·渐进超负荷·竞业限制·GI·依恋倾向·单位经济·间隔重复）/ 小白课堂 day30 且旧条已归档到 archive[2026-11-06] / 今日待办 5 条；AI 模型评分表本次未新增模型（未获取到可靠的新模型发布信息，故只同步日期、不改评分）。要闻速览改造：从「8 张固定板块的站内综述」改为「4-5 条外部资讯」，每条必须有来源链接、发布日期、事实与「与你何关」四项，取消板块配额（无内容时不凑数并说明原因）；优先补科技政策（国办发〔2026〕29号、青年就业政策清单 15 项）与市场客观数据。11/16 二次修正：用户指出漏掉黄仁勋辞任（11/13）、中美俄深圳会晤（11/19）、GTA6 发售（11/19）三件重大事件，据此把推送流程从「按预设主题检索」改为「先扫无主题头条再定稿」，并新增短讯栏（今日还发生）+ 覆盖声明（扫了哪 7 大类），让信息缺口可见。11/19 全站内容刷新到 2026-11-19（周四），距上次 3 天：17 个分区三字段全部重写并推进时间敏感事实（中俄美元首深圳会晤已举行并发表《和平宣言》四点共识 / 英伟达离职后首份财报营收首破千亿、董事会不考虑复职 / A股成交 1.31 万亿创年内新低 / GTA6 11/19 全球解锁 M站 99 分 / 广州 22 日最低约 11℃）；要闻按新流程先做无主题扫描再逐类深挖，主栏 5 条 + 短讯 5 条 + 覆盖声明；每日一词 10 词 10 领域（期限利差·评测基准·归因窗口·绩效校准·肌浆肥大·劳务派遣·静息心率·沉没成本·NDR·交错练习）；小白课堂 day31，旧条归档到 archive[2026-11-16]；今日待办 5 条。11/28 全站内容刷新到 2026-11-28（周六），距上次 9 天：注意当天休市，A股数据取 11月27日 收盘。17 个分区三字段全部重写并推进时间敏感事实（11/27 爆发日沪指 +3.73% 报 3606、成交 2.02 万亿、突破 11/19 设的 1.5 万亿量能判据 / 国常会加力「国家队」稳市 + 证监会将出增量政策 / 黄仁勋 11/23 已回归 CEO，推翻上期「不考慮复职」/ 美方 301 调查拟加征关税 / 贺岁档 11/27 启幕 / 广州晴天回暖 15-26℃ 温差 10℃ 该加湿）；要闻主栏 5 条 + 短讯 5 条 + 覆盖声明；每日一词 10 词 10 领域（平准基金·规模法则·数据血缘·组织扁平化·训练量·试用期解除·胰岛素抵抗·锚定效应·补贴依赖·提取练习）；小白课堂 day32，旧条归档到 archive[2026-11-19]。另：本期首次把「上期判据被数据触发」写进要闻 why（1.5 万亿 → 2.02 万亿）。11/28 补丁：修好 A股全景面板在「分区详情视图」不可见的问题（原面板只挂在首页隐藏的 #stock section 里）；旅游区升级为与其他分区同构（新增 INSIGHTS.travel + PICKS.travel + 重写 DETAIL.travel，替换掉旧版的避暑主题整篇）；新增 tools/audit_coverage.py 全内容层新鲜度审计（今日分析/推荐卡/详情页/静态区块四层），首次运行发现 22 个内容层落后。",
+  summary: "欢迎来到钟锐的个人数字空间！这是一个持续进化的智能信息中枢。版本1.8.50。10/25 新增【公开作品集】独立页面 portfolio.html（方案里的 S09）：面向面试官/HR 的对外版本，与个人站分离 —— 单页包含 定位 + 4 个可核对数字 + 3 个案例（个人网站 / 训练平台 / 用另一个模型做方案评审）+ 一条判断练习 + 6 行能力证据表 + 联系方式。采用 A4 打印样式，右下角按钮可直接存为一页 PDF，投递时作为附件。首屏 CTA 与侧栏「关于求职」组均已加入口。 10/26 全量内容更新到 2026-10-26（周一）：17 个分区三字段全部重写并推进时间敏感事实（三季报最后 5 个交易日 / 影之刃零倒计时 3 天 / 连载第 79 天 / 增肌第 6 周 / 秋招截止周），当日四件套同刷（要闻 8 卡 · 每日一词 10 词 10 领域 · 小白课堂 day28 · 待办 5 条），旧课堂条目归档到 2026-10-25。另修两处显示问题：TOP STORY 的加粗标签曾被当文字显示（改用 innerHTML）、核查面板日期曾拼成「91月25日」（字符串拼接优先级）。新增结构检查脚本 check_structure.py，防「标签不平衡导致内容掉出分区」复发。 11/06 全站内容刷新到 2026-11-06（周五）：17 个分区三字段全部重写并推进时间敏感事实（三季报 10/31 已截止 → 进入业绩空窗期、影之刃零 10/29 已发售进入首周窗口、距元旦 55 天、11 月首个完整交易周收官）；要闻 8 卡 / 每日一词 10 词 10 领域 / 小白课堂 day29 且旧条已归档到 archive[2026-10-26] / 今日待办 5 条； 11/16 全站内容刷新到 2026-11-16（周一），距上次 10 天：17 个分区三字段全部重写并推进时间敏感事实（业绩空窗期进入第 3 周 / 影之刃零发售满 18 天转口碑沉淀期 / 距离元旦 46 天 / 学习学院 88 单元全部写完、瓶颈从生产转向消化）；要闻 8 卡 / 每日一词 10 词 10 领域（久期·评测集·同期群·转化率·渐进超负荷·竞业限制·GI·依恋倾向·单位经济·间隔重复）/ 小白课堂 day30 且旧条已归档到 archive[2026-11-06] / 今日待办 5 条；AI 模型评分表本次未新增模型（未获取到可靠的新模型发布信息，故只同步日期、不改评分）。要闻速览改造：从「8 张固定板块的站内综述」改为「4-5 条外部资讯」，每条必须有来源链接、发布日期、事实与「与你何关」四项，取消板块配额（无内容时不凑数并说明原因）；优先补科技政策（国办发〔2026〕29号、青年就业政策清单 15 项）与市场客观数据。11/16 二次修正：用户指出漏掉黄仁勋辞任（11/13）、中美俄深圳会晤（11/19）、GTA6 发售（11/19）三件重大事件，据此把推送流程从「按预设主题检索」改为「先扫无主题头条再定稿」，并新增短讯栏（今日还发生）+ 覆盖声明（扫了哪 7 大类），让信息缺口可见。11/19 全站内容刷新到 2026-11-19（周四），距上次 3 天：17 个分区三字段全部重写并推进时间敏感事实（中俄美元首深圳会晤已举行并发表《和平宣言》四点共识 / 英伟达离职后首份财报营收首破千亿、董事会不考虑复职 / A股成交 1.31 万亿创年内新低 / GTA6 11/19 全球解锁 M站 99 分 / 广州 22 日最低约 11℃）；要闻按新流程先做无主题扫描再逐类深挖，主栏 5 条 + 短讯 5 条 + 覆盖声明；每日一词 10 词 10 领域（期限利差·评测基准·归因窗口·绩效校准·肌浆肥大·劳务派遣·静息心率·沉没成本·NDR·交错练习）；小白课堂 day31，旧条归档到 archive[2026-11-16]；今日待办 5 条。11/28 全站内容刷新到 2026-11-28（周六），距上次 9 天：注意当天休市，A股数据取 11月27日 收盘。17 个分区三字段全部重写并推进时间敏感事实（11/27 爆发日沪指 +3.73% 报 3606、成交 2.02 万亿、突破 11/19 设的 1.5 万亿量能判据 / 国常会加力「国家队」稳市 + 证监会将出增量政策 / 黄仁勋 11/23 已回归 CEO，推翻上期「不考慮复职」/ 美方 301 调查拟加征关税 / 贺岁档 11/27 启幕 / 广州晴天回暖 15-26℃ 温差 10℃ 该加湿）；要闻主栏 5 条 + 短讯 5 条 + 覆盖声明；每日一词 10 词 10 领域（平准基金·规模法则·数据血缘·组织扁平化·训练量·试用期解除·胰岛素抵抗·锚定效应·补贴依赖·提取练习）；小白课堂 day32，旧条归档到 archive[2026-11-19]。另：本期首次把「上期判据被数据触发」写进要闻 why（1.5 万亿 → 2.02 万亿）。11/28 补丁：修好 A股全景面板在「分区详情视图」不可见的问题（原面板只挂在首页隐藏的 #stock section 里）；旅游区升级为与其他分区同构（新增 INSIGHTS.travel + PICKS.travel + 重写 DETAIL.travel，替换掉旧版的避暑主题整篇）；新增 tools/audit_coverage.py 全内容层新鲜度审计（今日分析/推荐卡/详情页/静态区块四层），首次运行发现 22 个内容层落后。11/28 第二波：按审计清单逐页重写详情页——影视（贺岁档首日战报 489万/444万、类型纯粹度选片法）、购车（广州车展 1106 台/707 新能源、折扣率 14%→12%、落地价五项）、穿搭（广州 15-26℃ 三层可脱卸、灯芯绒回归、面试三明治配色）、股市（六指数年内 -9.13%~-23.70%、496 板块 444 跌、政策底≠市场底）、新闻（政策稳市 vs 301 调查）、AI（黄仁勋回归反转、亚马逊自研预测）、求职（551.5 万岗位/1.04:1、国办发29号）、购房（议价收窄到 1.9%-3.8%、谈总价不谈单价）；anime/music/novel/beer/learning 五页为常青指南，用「副标题日期 + 本期更新块」定点更新而非整篇替换；新增此前缺失的 DETAIL.gaming；PICKS 全部分区补上带日期的真实事实（影视/购车/穿搭/股市/音乐/小说/求职/饮食/精酿/购房/生活/AI）；learning 静态块的「2026-08-16」改为「2026-11-28 更新」。audit_coverage 增加：非内容区豁免（about/tools-collection）、推荐卡层按板块节奏设阈值（求职/饮食/精酿/健身 30 天，小说/动漫/音乐/穿搭 21 天），并修掉「12-14℃」被误判为日期的假阳性。",
   features: [
     {icon:"🏠", title:"首页仪表盘", desc:"一屏总览所有板块精华。分类卡片快速导航、实时股市/天气/新闻一目了然。点击分类卡片进入分类页。"},
     {icon:"📂", title:"分类浏览", desc:"点击侧边栏分类标题(👤关于/🎮娱乐/🏃生活/📊财经/🤖工具)，进入分类页集中浏览该类别所有板块。"},
