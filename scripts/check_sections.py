@@ -49,6 +49,10 @@ TIERS = {
 }
 DEFAULT_TIER = 14
 
+ALLOW_UNCHANGED = '--allow-unchanged' in sys.argv
+if ALLOW_UNCHANGED:
+    print('⚠️ 结构发布模式：允许「内容与上一版相同」，其余三项仍严格检查')
+
 BASELINE = 'HEAD'
 args = sys.argv[1:]
 if '--baseline' in args:
@@ -150,7 +154,11 @@ for k in data['sec']:
     # ③ 内容有变
     if base and k in base['sec']:
         c3 = digest(sec) != digest(base['sec'][k])
-        c3s = '是' if c3 else '否(未变)'
+        if not c3 and ALLOW_UNCHANGED:
+            c3 = True
+            c3s = '—(结构发布)'
+        else:
+            c3s = '是' if c3 else '否(未变)'
     else:
         c3 = True
         c3s = '—'

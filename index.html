@@ -989,7 +989,8 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 
 <section id="travel" class="section" data-search="旅游 旅行 出行 避暑 度假 机票 酒店 云南 贵州 新疆"><div class="section-header"><h2>旅游区</h2><p>本周出行推荐 · 实时天气 · 消费预估</p></div>
 <div class="card" style="padding:12px 16px" id="travelWeather"><div class="info-item"><div class="num">--°C</div><div class="label">加载天气中...</div></div></div>
-<div class="card clickable" onclick="openDetail('travel')"><h3>🌴 查看本周出行方案</h3><p>基于7月天气数据，国内3条避暑路线+国际2个推荐目的地，含全程预算和行程安排。</p></div></section>
+<div id="picks-travel" class="picks-container"></div>
+<div class="card clickable" onclick="openDetail('travel')"><h3>🌴 查看本周出行方案</h3><p>2026年11月28日更新 · 从广州出发的三档选择（当天往返/周末一晚/飞行避寒）+ 温泉一日安排 + 打包要点。</p></div></section>
 
 <section id="skill-radar" class="section" data-search="技能 雷达 能力 自评 学习计划 产品思维 SQL Prompt 数据分析"><div class="section-header"><h2>技能雷达图</h2><p>经营分析/商业化运营 8 维能力自评 · 每周一次 · 短板自动给学习建议</p></div>
 <div class="card" style="padding:14px 16px" id="skillRadarContent"><p style="font-size:12px;color:var(--text3)">📡 加载技能雷达...</p></div></section>
@@ -1247,6 +1248,17 @@ function openDetail(id){
     c=insightHtml+c;
   }
   document.getElementById('detailContent').innerHTML=c;
+  // 股市基金详情页：把「A股全景面板」注入到顶部（首页 section 里那份在详情视图不可见）
+  if(id==='stock'){
+    var dc0 = document.getElementById('detailContent');
+    if(dc0 && !document.getElementById('marketDashDetail')){
+      var mkHost = document.createElement('div');
+      mkHost.id = 'marketDashDetail';
+      mkHost.style.cssText = 'margin-bottom:16px';
+      dc0.insertBefore(mkHost, dc0.firstChild);
+      try { renderMarketDashboard(); } catch(e) { console.error('market panel:', e.message); }
+    }
+  }
   // 学习区 AI 学院详情折叠
   if(id==='learning') applyLearningFold('detailContent');
   // ai-track 弹窗也注入 Agent×模型组合表（#49）
@@ -2602,7 +2614,7 @@ function renderSectionPicks(sectionId){
 }
 
 function renderAllPicks(){
-  var sections = ['guide','anime','movie','music','novel','beer','life-tips','gaming','ai-track','opportunity','learning','fashion','fitness','diet','career','car','house','stock','news','tools-collection','optimization'];
+  var sections = ['guide','anime','movie','music','novel','beer','life-tips','gaming','ai-track','opportunity','learning','fashion','fitness','diet','career','car','house','stock','news','travel','tools-collection','optimization'];
   sections.forEach(function(s){ renderSectionPicks(s); });
 }
 
@@ -3518,6 +3530,17 @@ function showView(viewName, categoryKey){
     }
 
     document.getElementById('sectionDetailContent').innerHTML = detailHtml;
+    // 股市基金：A股全景面板放到分区详情视图顶部（首页 section 里那份在此视图不可见）
+    if(categoryKey==='stock'){
+      var sdMk = document.getElementById('sectionDetailContent');
+      if(sdMk){
+        var mkH2 = document.createElement('div');
+        mkH2.id = 'marketDashSD';
+        mkH2.style.cssText = 'margin:0 0 16px';
+        sdMk.insertBefore(mkH2, sdMk.firstChild);
+        try { renderMarketDashboard(); } catch(e) { console.error('market panel(sd):', e.message); }
+      }
+    }
     // ⚡ 今日行动转化条：在 section-detail 视图顶部注入（主路径），把「知道」变成「做到」
     if(categoryKey && typeof INSIGHTS!=='undefined' && INSIGHTS[categoryKey] && INSIGHTS[categoryKey].tip){
       var _tip = INSIGHTS[categoryKey].tip;
@@ -4951,9 +4974,10 @@ function mkTable(rows, cols){
 }
 
 function renderMarketDashboard(){
-  var box=document.getElementById('marketDash');
-  if(!box) return;
-  if(typeof MARKET_DATA==='undefined'||!MARKET_DATA.indices){ box.innerHTML='<p class="mk-meta">市场数据未加载（market_data.js 未就绪）</p>';if(!window.__mkRetry){window.__mkRetry=1;window.addEventListener('load',function(){try{renderMarketDashboard()}catch(e){}});} return; }
+  var hosts=[document.getElementById('marketDash'),document.getElementById('marketDashDetail'),document.getElementById('marketDashSD')].filter(Boolean);
+  if(!hosts.length) return;
+  function put(html){ hosts.forEach(function(b){ b.innerHTML=html; }); }
+  if(typeof MARKET_DATA==='undefined'||!MARKET_DATA.indices){ put('<p class="mk-meta">市场数据未加载（market_data.js 未就绪）</p>');if(!window.__mkRetry){window.__mkRetry=1;window.addEventListener('load',function(){try{renderMarketDashboard()}catch(e){}});} return; }
   var M=MARKET_DATA;
   var COLORS=['#e11d48','#f59e0b','#8b5cf6','#06b6d4','#10b981','#64748b'];
   M.indices.forEach(function(it,i){ it.color=COLORS[i%COLORS.length]; });
@@ -5021,7 +5045,7 @@ function renderMarketDashboard(){
      '板块与 ETF 的年初至今均来自接口同一口径，已用「基准价 → 最新价」交叉校验（容差 0.15 个百分点）。'+
      '<br>本面板只展示接口原始数据，不做预测；涨跌幅颜色按国内习惯：<span class="mk-up">红涨</span> / <span class="mk-dn">绿跌</span>。</div>';
 
-  box.innerHTML=h;
+  put(h);
 }
 
 // ===== Daily Briefing (safe: event delegation) =====
@@ -5200,11 +5224,11 @@ function manualRefresh(){
 
 </script>
 
-<script defer src="detail_content.js?v=1.8.48"></script>
-<script defer src="personal_config.js?v=1.8.48"></script>
-<script defer src="img_style.js?v=1.8.48"></script>
-<script defer src="daily_data.js?v=1.8.48"></script>
-<script defer src="market_data.js?v=1.8.48"></script>
+<script defer src="detail_content.js?v=1.8.49"></script>
+<script defer src="personal_config.js?v=1.8.49"></script>
+<script defer src="img_style.js?v=1.8.49"></script>
+<script defer src="daily_data.js?v=1.8.49"></script>
+<script defer src="market_data.js?v=1.8.49"></script>
 
 <script>
 // 图片加载完成后淡入（避免灰块闪烁）
