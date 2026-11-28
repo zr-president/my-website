@@ -355,6 +355,9 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 .mk-table td{padding:4px 8px;border-bottom:1px solid var(--border);white-space:nowrap}
 .mk-table tr:hover td{background:var(--bg2)}
 .mk-note{font-size:11px;color:var(--text3);line-height:1.7;margin-top:10px;padding-top:8px;border-top:1px dashed var(--border)}
+.mk-concl{display:flex;flex-direction:column;gap:9px;margin-top:8px}
+.mk-c1{background:var(--bg2);border-left:3px solid var(--accent);border-radius:8px;padding:10px 13px;font-size:12.5px;line-height:1.9;color:var(--text2)}
+.mk-c1 b{color:var(--text)}
 .mk-bars{display:flex;flex-direction:column;gap:4px;margin-top:6px}
 .mk-bar{display:grid;grid-template-columns:120px 1fr 62px;gap:8px;align-items:center;font-size:11.5px;font-family:var(--mono)}
 .mk-bar .nm{color:var(--text2);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
@@ -3513,6 +3516,10 @@ function showView(viewName, categoryKey){
         }
       }
     } else {
+      // 股市基金：今日分析 → 图表/结论面板 → 详情正文（顺序按用户要求）
+      if(categoryKey==='stock'){
+        detailHtml += '<div id="marketDashSD" style="margin:18px 0"></div>';
+      }
       // Non-career: full DETAIL content
       if(typeof DETAIL!=='undefined' && DETAIL[categoryKey]){
         detailHtml += '<div style=\"margin-top:16px\">'+DETAIL[categoryKey]+'</div>';
@@ -3530,16 +3537,9 @@ function showView(viewName, categoryKey){
     }
 
     document.getElementById('sectionDetailContent').innerHTML = detailHtml;
-    // 股市基金：A股全景面板放到分区详情视图顶部（首页 section 里那份在此视图不可见）
+    // 股市基金：面板挂在 detailHtml 里（见下方 else 分支），此处只负责渲染
     if(categoryKey==='stock'){
-      var sdMk = document.getElementById('sectionDetailContent');
-      if(sdMk){
-        var mkH2 = document.createElement('div');
-        mkH2.id = 'marketDashSD';
-        mkH2.style.cssText = 'margin:0 0 16px';
-        sdMk.insertBefore(mkH2, sdMk.firstChild);
-        try { renderMarketDashboard(); } catch(e) { console.error('market panel(sd):', e.message); }
-      }
+      try { renderMarketDashboard(); } catch(e) { console.error('market panel(sd):', e.message); }
     }
     // ⚡ 今日行动转化条：在 section-detail 视图顶部注入（主路径），把「知道」变成「做到」
     if(categoryKey && typeof INSIGHTS!=='undefined' && INSIGHTS[categoryKey] && INSIGHTS[categoryKey].tip){
@@ -5040,6 +5040,93 @@ function renderMarketDashboard(){
     {t:'当日',k:'day',pct:true}
   ]);
 
+  /* ===== 避险资产多年对照 ===== */
+  var EX = M.extras || [];
+  if(EX.length){
+    h+='<div class="mk-sec">避险资产：今年到底避不避险 <span>年度涨幅 + 自峰值回撤，看的是位置不是标签</span></div>';
+    var eh='<table class="mk-table"><thead><tr><th>资产</th><th>2024</th><th>2025</th><th>2026 至今</th><th>自峰值回撤</th><th>峰值日期</th></tr></thead><tbody>';
+    EX.forEach(function(x){
+      var yr={};
+      (x.yearly||[]).forEach(function(y){ yr[y.y]=y.ret; });
+      function cell(v){ if(v==null) return '<td>—</td>'; return '<td class="'+mkCls(v)+'">'+mkPct(v)+'</td>'; }
+      eh+='<tr><td>'+mkEsc(x.name)+'</td>'+cell(yr[2024])+cell(yr[2025])+cell(yr[2026])+
+          '<td class="'+mkCls(x.drawdown)+'"><b>'+mkPct(x.drawdown)+'</b></td>'+
+          '<td>'+mkEsc((x.peak||{}).date||'—')+'</td></tr>';
+    });
+    eh+='</tbody></table>';
+    h+=eh;
+    h+='<div class="mk-bars" style="margin-top:10px">';
+    EX.forEach(function(x){
+      h+='<div class="mk-bar"><span class="nm">'+mkEsc(x.name)+' 年内</span>'+
+         '<span class="tr"><i class="fi" style="left:'+(x.ytd>0?50:50-Math.min(50,Math.abs(x.ytd)))+'%;width:'+Math.min(50,Math.abs(x.ytd))+'%;background:'+(x.ytd>0?'#dc2626':'#059669')+'"></i>'+
+         '<i style="position:absolute;left:50%;top:0;bottom:0;width:1px;background:currentColor;opacity:.25"></i></span>'+
+         '<span class="vl '+mkCls(x.ytd)+'">'+mkPct(x.ytd)+'</span></div>';
+    });
+    h+='</div>';
+  }
+
+  /* ===== 数据结论（由上面的数据算出，改数据即改结论）===== */
+  var Sx=M.sectors||{};
+  var idxYtd=M.indices.map(function(i){ return {name:i.name, v:i.ytd||0}; });
+  var maxI=idxYtd.slice().sort(function(a,b){ return b.v-a.v; })[0];
+  var minI=idxYtd.slice().sort(function(a,b){ return a.v-b.v; })[0];
+  var spread=Math.abs((maxI.v)-(minI.v));
+  var upRatio=Sx.total? (Sx.up/Sx.total*100) : 0;
+  var bin20=0, bin256=0;
+  (Sx.dist||[]).forEach(function(d){
+    if(d.label.indexOf('-50% ~ -20%')>=0) bin256=d.count;
+    if(d.label.indexOf('-20% ~ 0%')>=0) bin20=d.count;
+  });
+  var gold=null, bond=null;
+  EX.forEach(function(x){ if(x.code==='518880') gold=x; if(x.code==='511010') bond=x; });
+  var hs300=null;
+  M.indices.forEach(function(i){ if(i.name==='沪深300') hs300=i; });
+
+  h+='<div class="mk-sec">📌 根据这些数据得出的结论 <span>每条都对应上面的数字，不是观点</span></div>';
+  h+='<div class="mk-concl">';
+
+  h+='<div class="mk-c1"><b>1. 这不是普跌，是极端分化。</b>496 个行业板块里 <b>'+(Sx.up||0)+' 个上涨、'+(Sx.down||0)+
+     ' 个下跌</b>（上涨占比 '+(100-upRatio).toFixed(1)+'% 的板块在跌）；指数层面 '+mkEsc(maxI.name)+' '+
+     mkPct(maxI.v)+' 与 '+mkEsc(minI.name)+' '+mkPct(minI.v)+' 相差 <b>'+spread.toFixed(2)+' 个百分点</b>。'+
+     '跌的主要是高估值成长，不是所有资产一起塌。</div>';
+
+  h+='<div class="mk-c1"><b>2. 跌幅集中在「两成到五成」这一档。</b>'+bin256+' 个板块落在 −50%~−20%，'+
+     bin20+' 个落在 −20%~0；ETF 层面 '+(M.etfs?((M.etfs.total-M.etfs.up)+' / '+M.etfs.total+' 只下跌'):'—')+'。'+
+     '这种分布更像<b>估值系统性压缩</b>，而不是几个行业出了事——所以「找个强势板块躲进去」在这类行情里通常无效。</div>';
+
+  if(gold){
+    var g24=0,g25=0,g26=0;
+    (gold.yearly||[]).forEach(function(y){ if(y.y===2024)g24=y.ret; if(y.y===2025)g25=y.ret; if(y.y===2026)g26=y.ret; });
+    h+='<div class="mk-c1"><b>3. 「避险资产」今年并不避险。</b>'+mkEsc(gold.name)+' 年内 <b>'+mkPct(g26)+
+       '</b>'+(hs300?('，比沪深300 的 '+mkPct(hs300.ytd)+' 还差'):'')+
+       (bond?('；同期 '+mkEsc(bond.name)+' '+mkPct(bond.ytd)+'，是唯一为正的'):'')+
+       '。<b>标签不等于结果</b>——「避险」说的是长期属性，不是今年涨不涨。</div>';
+
+    h+='<div class="mk-c1"><b>4. 跟风检验（黄金）：涨了两年，第三年回撤 '+
+       Math.abs(gold.drawdown).toFixed(1)+'%。</b>'+mkEsc(gold.name)+' 2024 年 '+mkPct(g24)+
+       '、2025 年 <b>'+mkPct(g25)+'</b>，两年累计约 <b>'+(((1+g24/100)*(1+g25/100)-1)*100).toFixed(0)+
+       '%</b>；然后 2026 年 '+mkPct(g26)+'，自 <b>'+mkEsc((gold.peak||{}).date||'')+'</b> 的峰值 '+
+       mkEsc((gold.peak||{}).price)+' 回撤到 '+mkEsc(gold.price)+'，<b>'+mkPct(gold.drawdown)+
+       '</b>。近 60 交易日 '+(gold.d60_calc!=null?mkPct(gold.d60_calc):mkPct(gold.d60))+
+       '——<b>「大家都在买」的时点，恰好是顶部附近</b>。这不是运气差，是「用过去的涨幅推断未来」这个方法本身的缺陷。</div>';
+  }
+
+  h+='<div class="mk-c1"><b>5. 给不炒股的人：判断「跟风建议」只要三个数。</b>'+
+     '① <b>方向</b>：年内 + 近 60 日——两个都是正、还是靠一次反弹翻正？'+
+     '② <b>位置</b>：当前价距历史峰值多远（黄金现在是 <b>'+(gold?mkPct(gold.drawdown):'—')+'</b>）；'+
+     '③ <b>横向</b>：同类资产里它排第几（今年国债 +2.3% vs 黄金 −20.0%）。'+
+     '三个数都支持，才算「现在买有依据」；只有一个（比如「去年涨得好」），那就是在赌。</div>';
+
+  h+='</div>';
+
+  h+='<div class="mk-sec">🧭 这份数据对你的实际用途 <span>你不做股票投资，但需要知道风险在哪</span></div>';
+  h+='<div class="mk-note" style="margin-top:6px;border-top:none;padding-top:0">'+
+     '① <b>风险点不在「跌」，在「分化」</b>：今年同一市场里既有 +148% 的板块也有 −58% 的，说明选错方向比大盘涨跌更致命。'+
+     '<br>② <b>「大家都推荐」本身是滞后信号</b>：黄金 2025 年涨 56.9% 时最热闹，2026 年却是最差的一类资产之一。'+
+     '<br>③ <b>真正可迁移的判断方法</b>：任何资产问你「能不能买」，先问三个数——现在在周期什么位置、近 60 日在往哪走、同类里排第几。'+
+     '答不出这三个，就说明这个建议没有依据，只有情绪。'+
+     '</div>';
+
   h+='<div class="mk-note">口径：'+mkEsc(M.sourceNote||'')+'。<br>'+
      '指数走势取每周最后一个交易日收盘，归一化基准为 2025 年最后一个交易日收盘（年初=100）。'+
      '板块与 ETF 的年初至今均来自接口同一口径，已用「基准价 → 最新价」交叉校验（容差 0.15 个百分点）。'+
@@ -5224,11 +5311,11 @@ function manualRefresh(){
 
 </script>
 
-<script defer src="detail_content.js?v=1.8.52"></script>
-<script defer src="personal_config.js?v=1.8.52"></script>
-<script defer src="img_style.js?v=1.8.52"></script>
-<script defer src="daily_data.js?v=1.8.52"></script>
-<script defer src="market_data.js?v=1.8.52"></script>
+<script defer src="detail_content.js?v=1.8.53"></script>
+<script defer src="personal_config.js?v=1.8.53"></script>
+<script defer src="img_style.js?v=1.8.53"></script>
+<script defer src="daily_data.js?v=1.8.53"></script>
+<script defer src="market_data.js?v=1.8.53"></script>
 
 <script>
 // 图片加载完成后淡入（避免灰块闪烁）

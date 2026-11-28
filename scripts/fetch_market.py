@@ -194,6 +194,89 @@ etf_up = sum(1 for x in etfs if x['ytd'] > 0)
 print('  ✅ ETF %d 只（全量）：年初至今上涨 %d 只 / 下跌 %d 只'
       % (len(etfs), etf_up, len(etfs) - etf_up))
 
+# ---------- 4.5) 避险资产对照（多年）：黄金 / 国债 ----------
+# 目的：回答「大家都推荐的资产，现在到底处在什么位置」——
+# 需要年度涨幅 + 历史峰值 + 自峰值回撤，而不是只看当天涨跌。
+EXTRAS = [
+    ('1.518880', '518880', '黄金ETF华安', 2023, True),
+    ('1.511010', '511010', '国债ETF国泰', 2023, False),
+]
+
+
+def kline_series(secid, beg='20231201'):
+    url = ('https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=%s'
+           '&fields1=f1,f2,f3,f4,f5,f6&fields2=f51,f52,f53,f54,f55,f56'
+           '&klt=101&fqt=1&beg=%s&end=%s&lmt=1200' % (secid, beg, end))
+    d = api(url)
+    rows = []
+    for k in d.get('klines') or []:
+        q = k.split(',')
+        rows.append((q[0], float(q[2])))
+    return rows
+
+
+def year_stats(rows):
+    """按自然年算涨幅；最后一年为「年内至今」"""
+    out = []
+    years = sorted({int(r[0][:4]) for r in rows})
+    for y in years:
+        prev = None
+        last = None
+        for dt, c in rows:
+            if dt < '%d-01-01' % y:
+                prev = (dt, c)
+            if dt.startswith('%d-' % y):
+                last = (dt, c)
+        if prev and last:
+            out.append({'y': y, 'ret': round((last[1] / prev[1] - 1) * 100, 2),
+                        'last': last[0]})
+    return out
+
+
+extras = []
+for secid, code, name, _y0, want_series in EXTRAS:
+    rows = kline_series(secid)
+    if not rows:
+        raise RuntimeError('无日线：' + name)
+    sn = None
+    for it in (snap_map or {}).values():
+        if str(it.get('f12')) == code:
+            sn = it
+    # 快照里没有就单独查一次
+    if sn is None:
+        d1 = api('https://push2.eastmoney.com/api/qt/ulist.np/get?fltt=2&invt=2'
+                 '&fields=f2,f3,f12,f14,f24,f25&secids=' + secid)
+        diff = d1.get('diff') or []
+        sn = diff[0] if diff else {}
+    peak = max(rows, key=lambda r: r[1])
+    last = rows[-1]
+    # 近 60 交易日
+    n60 = rows[-60] if len(rows) >= 60 else rows[0]
+    weekly = []
+    for i, (dt, close) in enumerate(rows):
+        wd = datetime.date.fromisoformat(dt).weekday()
+        last_of_week = (i == len(rows) - 1) or (
+            datetime.date.fromisoformat(rows[i + 1][0]).weekday() <= wd)
+        if last_of_week and dt >= '2026-01-01':
+            weekly.append([dt, round(close, 3)])
+    item = {
+        'name': name,
+        'code': code,
+        'price': sn.get('f2'),
+        'day': sn.get('f3'),
+        'd60': sn.get('f24'),
+        'ytd': sn.get('f25'),
+        'yearly': year_stats(rows),
+        'peak': {'price': round(peak[1], 3), 'date': peak[0]},
+        'drawdown': round((last[1] / peak[1] - 1) * 100, 2),
+        'd60_calc': round((last[1] / n60[1] - 1) * 100, 2),
+        'weekly': weekly if want_series else [],
+    }
+    extras.append(item)
+    ys = ' / '.join('%d %+.1f%%' % (x['y'], x['ret']) for x in item['yearly'])
+    print('  ✅ %-12s 年内 %+.2f%% · 峰值回撤 %+.2f%% · 年度: %s'
+          % (name, item['ytd'] or 0, item['drawdown'], ys))
+
 # ---------- 5) 写出 ----------
 payload = {
     'asof': asof,
@@ -210,6 +293,7 @@ payload = {
         'bottom': secs[-12:][::-1],
         'dist': dist,
     },
+    'extras': extras,
     'etfs': {
         'total': len(etfs),
         'apiTotal': ETF_TOTAL,
