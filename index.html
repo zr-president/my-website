@@ -5119,6 +5119,85 @@ function renderMarketDashboard(){
 
   h+='</div>';
 
+  /* ===== 行业景气判断（求职参考）：年内 × 近60日 四象限 ===== */
+  var pool=[];
+  (S.top||[]).forEach(function(x){ pool.push({n:x.name,y:x.ytd,d:x.d60}); });
+  (S.bottom||[]).forEach(function(x){ pool.push({n:x.name,y:x.ytd,d:x.d60}); });
+  function q1(list){ return list.filter(function(x){ return x.y>0 && x.d>0; }); }
+  function q2(list){ return list.filter(function(x){ return x.y>0 && x.d<=0; }); }
+  function q3(list){ return list.filter(function(x){ return x.y<=0 && x.d>0; }); }
+  function q4(list){ return list.filter(function(x){ return x.y<=0 && x.d<=0; }); }
+  function nm(list){ return list.map(function(x){ return mkEsc(x.n)+' '+mkPct(x.y)+'/'+mkPct(x.d); }).join('、') || '—'; }
+
+  h+='<div class="mk-sec">🏭 行业景气判断（求职参考）<span>用年内 × 近60日 两个维度，避免「只看今年涨跌」的误判</span></div>';
+  h+='<div class="mk-note" style="margin-top:0;border-top:none;padding-top:0">'+
+     '单个「年内涨幅」会骗人：有的板块年内涨了很多，但近 60 日已经在跌（高位调整）；有的年内还跌，近 60 日却转正（触底反弹）。'+
+     '把两个维度交叉，才有四象限：</div>';
+  h+='<table class="mk-table"><thead><tr><th>象限</th><th>含义</th><th>代表板块（年内/近60日）</th><th>求职含义</th></tr></thead><tbody>';
+  h+='<tr><td><b>涨 + 涨</b></td><td>趋势仍在延续</td><td>'+nm(q1(pool))+'</td>'+
+     '<td>岗位需求与预算都还在扩张期，<b>进得去、也谈得上价</b></td></tr>';
+  h+='<tr><td><b>涨 + 跌</b></td><td>景气在，但估值已被杀</td><td>'+nm(q2(pool))+'</td>'+
+     '<td>业务还在，但<b>溢价会降</b>；面试更看「能不能直接干活」而非潜力</td></tr>';
+  h+='<tr><td><b>跌 + 涨</b></td><td>触底反弹，未确认</td><td>'+nm(q3(pool))+'</td>'+
+     '<td>可能是修复也可能是死猫跳，<b>只适合当观察项</b></td></tr>';
+  h+='<tr><td><b>跌 + 跌</b></td><td>出清未止</td><td>'+nm(q4(pool))+'</td>'+
+     '<td><b>别把「曾经的热门」当趋势</b>；进去大概率是逆风</td></tr>';
+  h+='</tbody></table>';
+
+  h+='<div class="mk-sec">📜 政策与新闻怎么对上这些板块 <span>同一件事会同时利好与利空，要分开看</span></div>';
+  h+='<table class="mk-table"><thead><tr><th>时间</th><th>事件</th><th>指向</th><th>对哪类岗位有含义</th></tr></thead><tbody>';
+  var POL=[
+   ['11/3','国办发〔2026〕29号：18 条，扩大 AI 工程技术人员、AI 训练师、数字化管理师等新职业','AI 应用 / 数据 / 新职业',
+    '数据、AI 产品、AI 训练与评测类岗位是<b>政策明确供给</b>的方向'],
+   ['11/19','国家数据局启动第二批可信数据空间试点（企业/行业/城市三类）','数据要素 / 数据治理',
+    '「数据能不能流通」变成业务问题 → 数据合规、指标口径、数据产品岗'],
+   ['11/12','「人工智能+自然资源」实施意见；乌镇《全球开放AI行动倡议》18 条（含共建算力池与数据集）','算力 / 数据集 / AI+行业',
+    '行业知识 + AI 落地的复合岗，比纯算法岗更缺'],
+   ['11/18','英伟达首份「后黄仁勋」财报：营收首破千亿、Vera Rubin 开始出货','AI 硬件链（PCB/元件/半导体设备）',
+    '硬件链资本开支还在 → 供应链、品质、工艺岗有量；但股价已在杀估值'],
+   ['11/27','国常会：加大分红回购、加力「国家队」稳市、优化汇金「类平准基金」','银行 / 高股息 / 券商',
+    '金融类岗位稳定但增速有限，适合求稳不适合求快'],
+   ['11/27','广州车展：新能源渗透率 68%、终端折扣率由 14% 收窄至 12%','整车（价格战降温）',
+    '整车从「抢份额」转「保利润」→ 营销/增长岗收缩，成本与效率岗更值钱'],
+   ['11/28','美方公布「结构性产能过剩」301 调查结果并拟加征关税','出口链 / 整车 / 光伏 / 风电',
+    '出口占比高的公司 HC 会滞后 1-2 个季度收紧，投递前先看营收结构'],
+   ['全年','黄金 ETF 年内 -20%，自峰值回撤 -37.5%；新能源老赛道（燃料电池 -53%、风电 -47%、镍 -58%）','避险资产 / 老热门',
+    '「前两年热门」不等于「现在缺人」，这类行业正在出清']
+  ];
+  POL.forEach(function(r){
+    h+='<tr><td>'+r[0]+'</td><td>'+r[1]+'</td><td><b>'+r[2]+'</b></td><td>'+r[3]+'</td></tr>';
+  });
+  h+='</tbody></table>';
+
+  h+='<div class="mk-sec">🎯 落到求职上的四条判断 <span>每条都写了依据和风险，不是结论式口号</span></div>';
+  h+='<div class="mk-concl">';
+  h+='<div class="mk-c1"><b>A. 相对有前景：AI 应用与数据侧 + AI 硬件链（但要分开看）。</b>'+
+     '依据：政策（国办发 29 号、可信数据空间、AI+行业）持续加码，且 10 月规上工业利润里<b>电子行业 1-10 月利润翻倍</b>——'+
+     '景气已经落到利润表，不只是估值。数据面：半导体设备 +34.37%、元件 +33.13%、印制电路板 +40.55%。'+
+     '<b>风险</b>：这些板块近 60 日回撤 14-31%，说明资本市场在杀估值；<b>行业景气 ≠ 岗位溢价</b>，谈薪时别按去年的行情要价。</div>';
+
+  h+='<div class="mk-c1"><b>B. 还在加速的只有两条：数字媒体 / 视频媒体。</b>'+
+     '依据：其他数字媒体年内 <b>+148.84%</b>、近 60 日 <b>+95.43%</b>；视频媒体年内 +26.70%、近 60 日 <b>+114.39%</b>——'+
+     '两个维度同时为正，是这张表里<b>唯一「年内和近期都在涨」的成长方向</b>。'+
+     '<b>风险</b>：这是板块层面，内部分化极大；且媒体行业底薪低、靠项目，稳定性差。</div>';
+
+  h+='<div class="mk-c1"><b>C. 稳定但天花板低：银行 / 高股息。</b>'+
+     '依据：国有大型银行年内 +22.17%、近 60 日 <b>+19.82%</b>（双正），加上国常会稳市、分红回购、平准基金。'+
+     '<b>含义</b>：这类行业不会裁员，但也不会大规模招人；适合当作「保底选项」，不适合当作「成长路径」。</div>';
+
+  h+='<div class="mk-c1"><b>D. 已退潮、别当趋势：整车、新能源老赛道、避险资产、教育运营、资管。</b>'+
+     '依据：电动乘用车 -48.65%、乘用车 -45.63%、燃料电池 -53.15%、风电整机 -47.19%、镍 -58.02%、'+
+     '教育运营 -46.34%、资产管理 -46.15%、黄金 -20%（回撤 -37.5%）。'+
+     '这些恰好是过去两年「很多人推荐」的方向——<b>热度是滞后指标，不是前瞻指标</b>。</div>';
+  h+='</div>';
+
+  h+='<div class="mk-note"><b>三个必须知道的局限</b>：'+
+     '① <b>股价 ≠ 就业</b>——板块涨跌反映的是「预期 + 资金」，不等于行业收入或招聘量；'+
+     '它只能给方向，不能给「哪个公司值得去」。'+
+     '② <b>板块口径是东财行业板块</b>，与具体公司可能相反（龙头与中小企业在同一板块里常常背道而驰）。'+
+     '③ <b>外生冲击会扭曲信号</b>——301 关税这类事件会同时压制本来景气的行业，'+
+     '要分辨「是周期下行」还是「是结构性变化」。</div>';
+
   h+='<div class="mk-sec">🧭 这份数据对你的实际用途 <span>你不做股票投资，但需要知道风险在哪</span></div>';
   h+='<div class="mk-note" style="margin-top:6px;border-top:none;padding-top:0">'+
      '① <b>风险点不在「跌」，在「分化」</b>：今年同一市场里既有 +148% 的板块也有 −58% 的，说明选错方向比大盘涨跌更致命。'+
@@ -5311,11 +5390,11 @@ function manualRefresh(){
 
 </script>
 
-<script defer src="detail_content.js?v=1.8.53"></script>
-<script defer src="personal_config.js?v=1.8.53"></script>
-<script defer src="img_style.js?v=1.8.53"></script>
-<script defer src="daily_data.js?v=1.8.53"></script>
-<script defer src="market_data.js?v=1.8.53"></script>
+<script defer src="detail_content.js?v=1.8.57"></script>
+<script defer src="personal_config.js?v=1.8.57"></script>
+<script defer src="img_style.js?v=1.8.57"></script>
+<script defer src="daily_data.js?v=1.8.57"></script>
+<script defer src="market_data.js?v=1.8.57"></script>
 
 <script>
 // 图片加载完成后淡入（避免灰块闪烁）
