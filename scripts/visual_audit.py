@@ -7,6 +7,8 @@ import io, sys, os, re, json, time, subprocess, tempfile
 sys.stdout = io.TextIOWrapper(sys.stdout.buffer, encoding='utf-8')
 BASE = r'C:\Users\ZR\Desktop\钟锐的个人网站'
 EDGE = r'C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe'
+sys.path.insert(0, os.path.join(BASE, 'tools'))
+import edge_cdp
 
 # 板块：detail key（None=首页）
 SECTIONS = [
@@ -86,17 +88,12 @@ for key, label in SECTIONS:
     open(fp, 'w', encoding='utf-8').write(html)
     url = 'file:///' + fp.replace('\\', '/')
     for (w, hh, vlabel) in VIEWPORTS:
-        out = os.path.join(tmpdir, 'o_%s_%d.html' % (key or 'home', w))
-        err = out + '.err'
-        p = subprocess.Popen([EDGE, '--headless=new', '--disable-gpu', '--dump-dom',
-                              '--window-size=%d,%d' % (w, hh), '--virtual-time-budget=12000', url],
-                             stdout=open(out, 'w', encoding='utf-8', errors='replace'),
-                             stderr=open(err, 'w', encoding='utf-8', errors='replace'))
-        p.wait(timeout=90)
+        # Edge 159 起 --dump-dom 不再输出（0 字节），改用 CDP 取 DOM
         try:
-            dom = open(out, encoding='utf-8', errors='replace').read()
-        except Exception:
+            dom = edge_cdp.get_dom(url, w, hh, wait_ms=6500)
+        except Exception as _e:
             dom = ''
+            print('        ! CDP 失败：%s' % str(_e)[:120])
         m = re.search(r'AUDITJSON:(\{.*?\})</pre>', dom, re.S)
         if m:
             try:
