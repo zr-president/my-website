@@ -371,8 +371,6 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 .brief-row a{color:var(--accent);text-decoration:none;font-size:11px}
 .brief-row a:hover{text-decoration:underline}
 
-
-
 /* Insight callout */
 .insight-box{background:linear-gradient(135deg,var(--accent-light),var(--bg2));border-left:3px solid var(--accent);border-radius:8px;padding:10px 14px;margin-bottom:7px;font-size:12px;line-height:1.8}
 
@@ -473,6 +471,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 .card.clickable:hover,.card:not(.no-fx):hover{transition:transform .2s cubic-bezier(.4,0,.2,1),box-shadow .2s}
 @media(max-width:620px){.zh-hero h1{font-size:20px}.zh-cta{font-size:12px;padding:8px 12px}.zh-rows{grid-template-columns:1fr}}
 </style>
+<link rel="stylesheet" href="today.css?v=1.9.0">
 </head>
 <body>
 
@@ -516,6 +515,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 <main class="main">
 <div id="breadcrumb" class="breadcrumb" style="display:none"></div>
 <div id="dashboardView" class="view-container active">
+<div id="zrHome" class="zr-ui"></div>
 <div id="dailyBanner" style="background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;padding:12px 18px;border-radius:var(--radius);margin-bottom:16px;display:flex;justify-content:space-between;align-items:center;font-size:13px;flex-wrap:wrap;gap:8px;cursor:pointer" onclick="rotateBanner()" title="点击切换">
 <span id="dailyMsg" style="transition:opacity .3s">🔄 每日内容已就绪</span>
 <span id="dailyQuote" style="font-size:12px;opacity:.85;flex:1;min-width:200px;text-align:center"></span>
@@ -640,8 +640,6 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 </div>
 <div id="learnPathContent"></div>
 </div>
-
-
 
 <section id="about" class="section" data-search="个人介绍 钟锐 经营分析 广州">
 <div class="section-header"><h2>个人介绍</h2><p>经营分析 · 商业化运营 · 持续进化</p></div>
@@ -840,7 +838,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 
 <div class="card" style="margin-bottom:12px"><h4 style="margin:0 0 8px">🔴 方向 1：把「验收标准」写进每一次交代（补第六维度）</h4>
 <p style="margin:0 0 8px"><b>现状</b>：我会说「更新我的个人网站内容」——只有目标，没有验收。<br>
-<b>升级版</b>：「更新网站内容。<b>验收标准</b>：① 站点日期 = 系统真实日期 ② 17 个分区的 summary/trend/tip 三个字段都必须有当日日期 ③ 评分表要含最新发布的模型 ④ <b>不要动归档键</b>（那是历史记录）。」</p>
+<b>升级版</b>：「更新网站内容。<b>验收标准</b>：① 站点日期 = 系统真实日期 ② 各分区的 summary/trend/tip 三个字段都必须有当日日期 ③ 评分表要含最新发布的模型 ④ <b>不要动归档键</b>（那是历史记录）。」</p>
 <p style="margin:0;font-size:13px;color:var(--text2)"><b>收益</b>：现在每轮至少一次返工（「今日行动没更新」「Opus 5.5 没在表里」都是我事后发现的）。写清验收 = 把发现问题的环节从「事后」移到「事前」。</p></div>
 
 <div class="card" style="margin-bottom:12px"><h4 style="margin:0 0 8px">🔴 方向 2：工具图谱从 3 个补到 6 类</h4>
@@ -854,7 +852,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 <p style="margin:6px 0 0;font-size:13px;color:var(--text2)"><b>原则</b>（来自文档）：每类<b>只需要会一个</b>。重点不是多，而是建立「什么任务该交给哪一类」的判断。目标公司面试里问「你用什么工具」时，能说出 6 类 > 能说出 1 个工具的 6 个功能。</p></div>
 
 <div class="card" style="margin-bottom:12px"><h4 style="margin:0 0 8px">🟡 方向 3：把重复交代沉淀成 Skill（最大杠杆）</h4>
-<p style="margin:0 0 8px"><b>事实</b>：我每次更新网站都要重新说一遍要求——日期必须最新、17 个分区都要刷、口径要统一、不要写个人金额。这些规则<b>已经稳定了三个月</b>，却每周重新口述一次。</p>
+<p style="margin:0 0 8px"><b>事实</b>：我每次更新网站都要重新说一遍要求——日期必须最新、各分区都要刷、口径要统一、不要写个人金额。这些规则<b>已经稳定了三个月</b>，却每周重新口述一次。</p>
 <p style="margin:0 0 8px"><b>该做</b>：写一个 <code>weekly-site-update</code> 的 SKILL.md，把规则固化下来：<br>
 · <b>前置</b>：先读系统时钟（这是踩过的坑）<br>
 · <b>刷新</b>：17 分区的 summary / trend / tip 三字段都要有当日日期<br>
@@ -885,7 +883,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 
 <h4>5.1 通用四层模板（任何任务都能套）</h4>
 <table class="data-table"><tr><th>层级</th><th>一句话问题</th><th>例子（以更新网站为例）</th><th>事前能写清楚吗</th></tr>
-<tr><td><b>L1 有</b></td><td>交付物存在吗？</td><td>8 张要闻卡都在 · 17 个分区都有内容 · 页面能打开</td><td style="color:var(--green)">✅ 很容易</td></tr>
+<tr><td><b>L1 有</b></td><td>交付物存在吗？</td><td>8 张要闻卡都在 · 各分区都有内容 · 页面能打开</td><td style="color:var(--green)">✅ 很容易</td></tr>
 <tr><td><b>L2 对</b></td><td>内容正确吗？</td><td>站点日期 = 系统日期 · 数字与口径一致（60.65kg / 2600 kcal）</td><td style="color:var(--orange)">⚠️ 部分要事后核对</td></tr>
 <tr><td><b>L3 边界</b></td><td>不该有的有没有？</td><td>没动归档键 · 没写个人金额 · 没引入外部图片 · 没用中文单引号</td><td style="color:var(--green)"><b>✅ 最容易穷举</b></td></tr>
 <tr><td><b>L4 可复现</b></td><td>下次还能拿到吗？</td><td>同样指令跑 3 次，结构一致（分区数、检查项、版本规则不变）</td><td style="color:var(--orange)">⚠️ 要靠积累</td></tr></table>
@@ -992,7 +990,8 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 
 <section id="travel" class="section" data-search="旅游 旅行 出行 避暑 度假 机票 酒店 云南 贵州 新疆"><div class="section-header"><h2>旅游区</h2><p>本周出行推荐 · 实时天气 · 消费预估</p></div>
 <div class="card" style="padding:12px 16px" id="travelWeather"><div class="info-item"><div class="num">--°C</div><div class="label">加载天气中...</div></div></div>
-<div id="picks-travel" class="picks-container"></div>
+<div id="picks-travel" class="picks-container"></div>
+
 <div class="card clickable" onclick="openDetail('travel')"><h3>🌴 查看本周出行方案</h3><p>2026年11月28日更新 · 从广州出发的三档选择（当天往返/周末一晚/飞行避寒）+ 温泉一日安排 + 打包要点。</p></div></section>
 
 <section id="skill-radar" class="section" data-search="技能 雷达 能力 自评 学习计划 产品思维 SQL Prompt 数据分析"><div class="section-header"><h2>技能雷达图</h2><p>经营分析/商业化运营 8 维能力自评 · 每周一次 · 短板自动给学习建议</p></div>
@@ -1140,7 +1139,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 </div>
 </details></section>
 
-<p style="text-align:center;color:var(--text3);font-size:12px;padding:24px 0">钟锐的个人数字空间 · 每天9:35更新 · <span id="lastUpdate"></span> · v<span id="siteVersion"></span></p>
+<p style="text-align:center;color:var(--text3);font-size:12px;padding:24px 0">钟锐的个人数字空间 · 上次维护 · <span id="lastUpdate"></span> · v<span id="siteVersion"></span></p>
 </div><!-- /dashboardView -->
 <div id="categoryView" class="view-container"><div id="categoryContent" class="dashboard-grid"></div></div>
 
@@ -1178,7 +1177,7 @@ function ensureKnowledgeIndex(cb){
   window.__kiLoading=true;
   window.__kiCbs=[cb];
   var s=document.createElement('script');
-  s.src='knowledge_index.js?v=' + '1.8.27';
+  s.src='knowledge_index.js?v=' + (window.SITE_VERSION || '1.9.0');
   s.async=true;
   s.onload=function(){
     window.__kiLoading=false;
@@ -1226,10 +1225,10 @@ function openDetail(id){
     var ins=INSIGHTS[id];
     var insightHtml='<div class="callout info" style="margin-bottom:16px">';
     // 结论先行：verdict 高亮置顶（如果有）
-    if(ins.verdict){
+    if(ins.verdict && (!ins.verdictDate || ins.verdictDate===ins.updated)){
       insightHtml+='<div style="background:linear-gradient(135deg,#fef3c7,#fef9c3);border:1px solid #f59e0b;border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:12px;line-height:1.9;color:#1c1917">'+ins.verdict+'</div>';
     }
-    insightHtml+='<strong>📊 今日分析'+(ins.updated?'（'+ins.updated+'更新）':'')+'：</strong><br>';
+    insightHtml+='<strong>📊 分区分析'+(ins.updated?'（'+ins.updated+'更新）':'')+'：</strong><br>';
     insightHtml+=ins.summary+'<br>';
     if(ins.trend) insightHtml+='<span style="font-size:12px;color:var(--text2)">'+ins.trend+'</span><br>';
     if(ins.tip){
@@ -1784,24 +1783,15 @@ function rep(m){
   return'收到！我可以帮你处理求职、AI科普、游戏、动漫、小说、健身、饮食、穿搭等几乎所有方面。具体说说？';
 }
 // ===== Daily Todo System =====
-var TODO_CATS = ['💼 求职','💪 健身','📖 阅读','🎵 音乐','📊 学习','📈 股市','🍽️ 饮食','👔 穿搭','🎮 游戏','🎬 动漫','🎥 影视','✈️ 旅游','📝 其他'];
+var TODO_CATS = ['🏠 生活','💼 求职','💪 健身','📖 阅读','🎵 音乐','📊 学习','📈 股市','🍽️ 饮食','👔 穿搭','🎮 游戏','🎬 动漫','🎥 影视','✈️ 旅游','📝 其他'];
 var TODO_PRIORITIES = ['P0','P1','P2','P3'];
 var PRIORITY_COLORS = {P0:'var(--red)',P1:'var(--orange)',P2:'var(--blue)',P3:'var(--text3)'};
 
-var DEFAULT_TODOS = [
-  {text:'💼 BOSS直聘打招呼5家经营分析岗位',cat:'💼 求职',pri:'P0',deadline:'10:00',done:false},
-  {text:'💼 猎聘投递3家用户增长岗位',cat:'💼 求职',pri:'P0',deadline:'11:00',done:false},
-  {text:'💪 按训练计划完成今日健身（见健身区）',cat:'💪 健身',pri:'P1',deadline:'',done:false},
-  {text:'📊 阅读机器之心+量子位今日AI资讯',cat:'📊 学习',pri:'P1',deadline:'',done:false},
-  {text:'📈 关注猫笔刀今日推送+扫财联社电报',cat:'📈 股市',pri:'P1',deadline:'09:00',done:false},
-  {text:'🍽️ 饮水2.5L+按食谱吃一日六餐',cat:'🍽️ 饮食',pri:'P2',deadline:'',done:false},
-  {text:'📖 今日阅读：推进1章新小说',cat:'📖 阅读',pri:'P3',deadline:'',done:false},
-  {text:'🎵 打开网易云每日推荐，收藏3首新歌',cat:'🎵 音乐',pri:'P3',deadline:'',done:false},
-];
+var DEFAULT_TODOS = []; // 只由本人添加任务，旧浏览器数据原样沿用
 
 function loadTodos(){
   var saved = localStorage.getItem('zhongrui_todos');
-  if(saved){ try{return JSON.parse(saved);}catch(e){} }
+  if(saved){ try{return JSON.parse(saved);}catch(e){return [];} }
   // First time: use defaults. Never auto-reset on new day.
   var todos = JSON.parse(JSON.stringify(DEFAULT_TODOS));
   saveTodos(todos);
@@ -1813,6 +1803,8 @@ function saveTodos(todos){
 }
 
 function renderTodos(){
+  if(window.ZR) return ZR.tasks();
+  if(document.readyState==='loading')return;
   var todos = loadTodos();
   var html = '';
   todos.forEach(function(t, i){
@@ -1906,6 +1898,13 @@ function clearDoneTodos(){
 
 // ===== Todo Detail View (pure DOM, no innerHTML) =====
 function buildTodoDetailView(){
+  if(window.ZR){
+    document.getElementById('sectionDetailContent').innerHTML='<div class="zr-ui z-task" id="zrTasksFull"></div>';
+    document.getElementById('sectionView').classList.add('active');
+    document.getElementById('breadcrumb').style.display='none';
+    document.getElementById('sectionDetailSub').textContent='本机保存 · 可按分类查看';
+    ZR.tasks(); window.location.hash='dashboard'; window.scrollTo(0,0); return;
+  }
   var el=document.getElementById('sectionDetailContent');
   el.innerHTML='';
   // Date header
@@ -2673,7 +2672,10 @@ function renderCalendar(){
   if(typeof CALENDAR_EVENTS!=='undefined'){
     if(up)up.textContent='· '+CALENDAR_EVENTS.updated;
     CALENDAR_EVENTS.items.forEach(function(it){
-      h+='<div style="display:flex;gap:8px;align-items:baseline;padding:4px 0;border-bottom:1px solid var(--border);font-size:12px;line-height:1.6"><span style="flex-shrink:0;font-weight:700;color:var(--accent);min-width:96px">'+it.date+'</span><span>'+it.text+'</span></div>';
+      var calDate=(CALENDAR_EVENTS.updated||'').slice(0,4)+'-'+it.date.slice(0,5).replace('/','-');
+      if(it.date.includes('–'))calDate=calDate.slice(0,-2)+it.date.split('–')[1];
+      if(/^\d{4}-\d\d-\d\d$/.test(calDate)&&calDate<new Date(Date.now()+28800000).toISOString().slice(0,10))return;
+      h+='<div style="display:flex;gap:8px;align-items:baseline;padding:4px 0;border-bottom:1px solid var(--border);font-size:12px;line-height:1.6"><span style="flex-shrink:0;font-weight:700;color:var(--accent);min-width:96px">'+it.date+'</span><span>'+it.text+(it.url&&/^https:\/\//.test(it.url)?' <a href="'+escHtml(it.url)+'" target="_blank" rel="noopener">来源 ↗</a>':'')+'</span></div>';
     });
   }
   // 本地个人事件（带删除）
@@ -2718,86 +2720,7 @@ function zh_extractDates(txt){
   return out;
 }
 function zh_renderUpdateAudit(){
-  var box=document.getElementById('zhAuditBox');
-  if(!box) return;
-  var now=new Date();
-  var today=now.getFullYear()+'-'+String(now.getMonth()+1).padStart(2,'0')+'-'+String(now.getDate()).padStart(2,'0');
-  var wd=['周日','周一','周二','周三','周四','周五','周六'][now.getDay()];
-
-  // ---- A. 日期字段一致性 ----
-  var fields=[];
-  try{ fields.push(['今日要闻', DAILY_BRIEFING&&DAILY_BRIEFING.date]); }catch(e){}
-  try{ fields.push(['每日一词', DAILY_VOCAB&&DAILY_VOCAB.date]); }catch(e){}
-  try{ fields.push(['小白课堂', LEARN_PATHS&&LEARN_PATHS.updated]); }catch(e){}
-  try{ fields.push(['市场情绪', MARKET_SENTIMENT&&MARKET_SENTIMENT.updated]); }catch(e){}
-  try{ fields.push(['今日待办', DAILY_DECISIONS&&DAILY_DECISIONS.updated]); }catch(e){}
-  try{ fields.push(['机会雷达', OPPORTUNITY_RADAR&&OPPORTUNITY_RADAR.updated]); }catch(e){}
-  try{ fields.push(['判断台账', AI_JUDGMENTS&&AI_JUDGMENTS.updated]); }catch(e){}
-  try{ fields.push(['工具链雷达', TOOLCHAIN_RADAR&&TOOLCHAIN_RADAR.updated]); }catch(e){}
-  try{ if(DAILY_DATA&&DAILY_DATA.movie) fields.push(['影视数据', DAILY_DATA.movie.updated]); }catch(e){}
-
-  var secRows=[];
-  try{
-    Object.keys(INSIGHTS||{}).forEach(function(k){
-      var s=INSIGHTS[k];
-      var blob=(s.summary||'')+' '+(s.trend||'')+' '+(s.tip||'');
-      var ds=zh_extractDates(blob);
-      var newest=null;
-      ds.forEach(function(p){
-        var d=new Date(now.getFullYear(), p[0]-1, p[1]);
-        if(!newest||d>newest) newest=d;
-      });
-      var lag = newest? Math.round((new Date(today)-newest)/86400000) : null;
-      secRows.push({k:k, updated:zh_iso(s.updated), newest:newest, lag:lag});
-    });
-  }catch(e){}
-
-  // ---- 统计 ----
-  var dateBad=[], dateOk=0;
-  fields.forEach(function(f){ var v=zh_iso(f[1]); if(v===today) dateOk++; else dateBad.push(f[0]+'='+(f[1]||'空')); });
-  var lagBad=[], lagOk=0;
-  secRows.forEach(function(r){ if(r.lag===null||r.lag<=0) lagOk++; else lagBad.push(r.k+'（内容最新 '+(r.newest.getMonth()+1)+'月'+r.newest.getDate()+'日，落后 '+r.lag+' 天）'); });
-
-  var allOk = !dateBad.length && !lagBad.length;
-
-  // ---- 渲染 ----
-  var h='';
-  h+='<div class="card" style="padding:16px 18px;border-left:4px solid '+(allOk?'#059669':'#dc2626')+'">';
-  h+='<div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:10px">';
-  h+='<span style="font-size:15px;font-weight:800;color:'+(allOk?'#059669':'#dc2626')+'">'+(allOk?'✅ 更新核查全部通过':'❌ 发现 '+(dateBad.length+lagBad.length)+' 项异常')+'</span>';
-  h+='<span class="tag" style="background:var(--accent);color:#fff">今天 '+today+' '+wd+'</span>';
-  h+='</div>';
-  h+='<div style="font-size:12px;color:var(--text2);line-height:1.9">';
-  h+='· 日期字段：<b style="color:'+(dateBad.length?'#dc2626':'#059669')+'">'+dateOk+'/'+fields.length+'</b> 与今天一致'+(dateBad.length?'（异常：'+dateBad.join('、')+'）':'')+'<br>';
-  h+='· 内容新鲜度：<b style="color:'+(lagBad.length?'#dc2626':'#059669')+'">'+lagOk+'/'+secRows.length+'</b> 个分区的内容日期不落后'+(lagBad.length?'（滞后：'+lagBad.join('；')+'）':'')+'<br>';
-  h+='· 这张表是<b>页面打开时用脚本现算的</b>（读你电脑的时钟 + 抽取页面上真实显示的内容日期），不是写死的结论——所以它无法虚标。';
-  h+='</div>';
-  h+='<details class="acc" style="margin-top:12px"><summary>展开逐分区明细（'+secRows.length+' 个分区）</summary><div class="accbody">';
-  h+='<table class="data-table"><tr><th>分区</th><th>标注更新时间</th><th>内容里的最新日期</th><th>状态</th></tr>';
-  secRows.forEach(function(r){
-    var st = (r.lag===null) ? '<span style="color:var(--text3)">无日期</span>' : (r.lag<=0 ? '<span style="color:#059669">✅ 最新</span>' : '<span style="color:#dc2626">❌ 落后 '+r.lag+' 天</span>');
-    var nd = r.newest ? (r.newest.getMonth()+1)+'月'+r.newest.getDate()+'日' : '—';
-    var upOk = r.updated===today;
-    h+='<tr><td>'+r.k+'</td><td style="color:'+(upOk?'#059669':'#dc2626')+'">'+(r.updated||'—')+'</td><td>'+nd+'</td><td>'+st+'</td></tr>';
-  });
-  h+='</table>';
-  h+='<div style="font-size:12px;color:var(--text2);margin-top:9px;line-height:1.8">';
-  h+='<b>怎么用这张表：</b>「内容里的最新日期」是从该分区正文中自动抽取的——如果某分区写着 9月6日 而今天是 9月14日，说明它的内容没真正刷新（哪怕「标注更新时间」写的是今天）。<br>';
-  h+='<b>自己复核的方法：</b>点进该分区，看正文里提到的最近日期是不是今天前后。</div>';
-  h+='</div></details>';
-  h+='</div>';
-  box.innerHTML=h;
-
-  /* 同步更新 Hero 徽章 */
-  var pDate=document.getElementById('zhDatePill');
-  if(pDate) pDate.textContent='📅 今天 '+today;
-  var pAudit=document.getElementById('zhAuditPill');
-  if(pAudit){
-    pAudit.textContent = allOk ? '✅ 今日更新已核查（'+fields.length+' 项 + '+secRows.length+' 分区）' : '❌ 更新核查异常 '+(dateBad.length+lagBad.length)+' 项';
-    pAudit.style.background = allOk ? 'rgba(16,185,129,.42)' : 'rgba(220,38,38,.45)';
-    pAudit.style.cursor = 'pointer';
-    pAudit.onclick = function(){ var s=document.getElementById('update-audit'); if(s) s.scrollIntoView({behavior:'smooth',block:'start'}); };
-  }
+  if(window.ZR) ZR.audit();
 }
 
 var vocabShuffled = [];
@@ -2961,7 +2884,7 @@ function buildToolsSectionView(key){
 
 // ===== 首页三模式切换（今日/内容/作品）=====
 var ZH_HOME_MODES = {
-  today:  {name:'今日', hint:'今天要看的核心', sections:['dashboard','daily-vocab','zh-growth','daily-quiz','ai-assistant']},
+  today:  {name:'今日', hint:'今天要看的核心', sections:['dashboard','daily-vocab','ai-assistant']},
   content:{name:'内容', hint:'全部每日更新的板块', sections:['dashboard','daily-vocab','zh-growth','daily-quiz','guide','optimization','ai-assistant']},
   work:   {name:'作品', hint:'求职作品集展示视角', sections:['dashboard','growth-workbench','zh-growth','ai-assistant']}
 };
@@ -3093,7 +3016,7 @@ function zh_renderGrowth(){
 // ===== E：AI 增长工作台（求职作品集 · 增长案例 + 数据看板 + 投递进度）=====
 var ZH_GROWTH_CASES = [
   {emoji:"🚀", title:"自动化求职增长引擎", desc:"AI 简历匹配器 + 投递作战台 + 行业观察周更——把求职从『盲目投』升级为『数据驱动』", metric:"7 家目标公司 · 投递进度实时可视化", status:"已落地"},
-  {emoji:"📈", title:"AI 个人网站增长体系", desc:"17 个板块每日自动更新 + 三模式切换 + 成长热力图——自己就是 AI 增长的最佳实验田", metric:"每日自动更新 · 持续迭代", status:"进行中"},
+  {emoji:"📈", title:"AI 个人网站增长体系", desc:"各板块每日自动更新 + 三模式切换 + 成长热力图——自己就是 AI 增长的最佳实验田", metric:"每日自动更新 · 持续迭代", status:"进行中"},
   {emoji:"🧠", title:"AI 安全治理研究", desc:"GPT-6 Astra 事件深度观察——写进《AI安全与能力如何平衡》，体现持续行业追踪", metric:"300字行业观察 · 每周沉淀", status:"已沉淀"}
 ];
 function zh_renderGrowthWorkbench(){
@@ -3288,6 +3211,7 @@ function zh_renderJudgments(){
 }
 
 function showView(viewName, categoryKey){
+  if(window.ZR) queueMicrotask(function(){ZR.view(viewName,categoryKey)});
   // 工具全视图（career/life-hacks 等被移入 detail 的板块）切到其他视图前先归还
   restoreMovedTool();
   // Hide all views
@@ -3357,7 +3281,7 @@ function showView(viewName, categoryKey){
     if(typeof renderTodos==='function') renderTodos();
     if(typeof renderTracker==='function') renderTracker();
     if(typeof renderInterviews==='function') renderInterviews();
-    window.location.hash = 'home';
+    if(location.hash!=='#home')window.location.hash = 'home';
     var ht = document.querySelector('.mobile-tabbar a[data-nav=\"home\"]');
     if(ht) ht.classList.add('active');
   } else if(viewName==='category' && categoryKey){
@@ -3416,7 +3340,7 @@ function showView(viewName, categoryKey){
     // #81: stock 详情视图也显示市场情绪条（首页隐藏+详情视图缺失的问题）
     if(categoryKey==='stock' && typeof MARKET_SENTIMENT!=='undefined' && MARKET_SENTIMENT.items){
       var sent = MARKET_SENTIMENT;
-      var sH = '<div style="font-size:12px;color:var(--text3);margin-bottom:4px">📊 市场情绪（'+sent.updated+' · 当日）</div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">';
+      var sH = '<div style="font-size:12px;color:var(--text3);margin-bottom:4px">📊 市场情绪（'+sent.updated+'）</div><div style="display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px">';
       sent.items.forEach(function(it){
         sH += '<div style="flex:1;min-width:100px;padding:8px 10px;background:var(--bg2);border-radius:8px;text-align:center">';
         sH += '<div style="font-size:12px;color:var(--text3)">'+it.label+'</div>';
@@ -3428,27 +3352,18 @@ function showView(viewName, categoryKey){
       detailHtml = sH + detailHtml;
     }
 
-    // Today's update summary tags (#33)
-    if(typeof INSIGHTS_TODAY_UPDATED!=='undefined' && INSIGHTS_TODAY_UPDATED.length>0){
-      var tagColors = {'stock':'#d97706','ai-track':'#7c3aed','movie':'#e11d48','learning':'#059669','career':'#0284c7','news':'#d97706','gaming':'#7c3aed','novel':'#e11d48','music':'#d97706','anime':'#7c3aed'};
-      detailHtml += '<div style="margin-bottom:10px;font-size:12px;color:var(--text3)">📌 今日更新: ';
-      INSIGHTS_TODAY_UPDATED.forEach(function(sid, i){
-        var tc = tagColors[sid] || 'var(--accent)';
-        var isActive = sid === categoryKey;
-        detailHtml += '<span onclick="event.stopPropagation();showView(\'section-detail\',\''+sid+'\')" style="display:inline-block;margin:2px 3px;padding:2px 8px;border-radius:12px;font-size:12px;cursor:pointer;'+(isActive?'background:'+tc+';color:#fff;font-weight:700':'background:var(--bg2);color:var(--text2)')+'">'+(isActive?'● ':'')+sid+'</span>';
-        if(i < INSIGHTS_TODAY_UPDATED.length-1) detailHtml += '';
-      });
-      detailHtml += '</div>';
-    }
-
     // Insight callout (full)
     if(typeof INSIGHTS!=='undefined' && INSIGHTS[categoryKey]){
       var ins = INSIGHTS[categoryKey];
       // 结论先行：verdict 高亮置顶（如果有）
       if(ins.verdict){
-        detailHtml += '<div style=\"background:linear-gradient(135deg,#fef3c7,#fef9c3);border:1px solid #f59e0b;border-radius:10px;padding:12px 16px;margin-bottom:14px;font-size:12px;line-height:1.9;color:#1c1917\">'+ins.verdict+'</div>';
+        detailHtml += '<details class="zr-note"><summary>判断与背景 · '+(ins.verdictDate || '原文日期见下方')+'</summary>'+ins.verdict+'</details>';
       }
-      detailHtml += '<div class=\"callout info\" style=\"margin-bottom:16px\"><strong>📊 今日分析（'+ins.updated+'更新）</strong><br>'+ins.summary+'<br><span style=\"font-size:12px;color:var(--text2)\">'+ins.trend+'</span><br><strong style=\"color:var(--accent)\">'+ins.tip+'</strong></div>';
+      detailHtml += '<article class="zr-analysis"><div class="z-caption">分区动态　'+(ins.updated||'日期待核')+'</div><p>'+ins.summary+'</p>';
+      if(ins.trend) detailHtml += '<p class="z-trend">'+ins.trend+'</p>';
+      if(ins.tip) detailHtml += '<div class="z-tip">'+ins.tip+'</div>';
+      detailHtml += '</article>';
+
       // #35: Hot tags extracted from trend text (**keyword**)
       var trendText = ins.trend || '';
       var hotTagMatches = trendText.match(/\*\*(.+?)\*\*/g);
@@ -3488,9 +3403,9 @@ function showView(viewName, categoryKey){
         detailHtml += '<span class=\"pick-icon\">'+p.icon+'</span>';
         detailHtml += '<span class="pick-info"><div class="pick-title">'+p.title+'</div><div class="pick-desc">'+p.desc+'</div>';
         var tl=(p.title||'').toLowerCase(),dd=(p.desc||'').toLowerCase();
-        if(tl.indexOf('今日')>=0||dd.indexOf('今日')>=0||tl.indexOf('预售')>=0||dd.indexOf('开播')>=0){
+        if(p.updated && p.updated===zh_iso(new Date().toLocaleDateString('zh-CN')) && (tl.indexOf('今日')>=0||dd.indexOf('今日')>=0||tl.indexOf('预售')>=0||dd.indexOf('开播')>=0)){
           detailHtml += '<span style="display:inline-block;margin-top:2px;padding:1px 6px;border-radius:8px;font-size:12px;font-weight:700;background:#fee2e2;color:#dc2626">🔥 今日</span>';
-        } else if(tl.indexOf('明日')>=0||dd.indexOf('明天')>=0||dd.indexOf('倒计时')>=0){
+        } else if(p.updated && p.updated===zh_iso(new Date().toLocaleDateString('zh-CN')) && (tl.indexOf('明日')>=0||dd.indexOf('明天')>=0||dd.indexOf('倒计时')>=0)){
           detailHtml += '<span style="display:inline-block;margin-top:2px;padding:1px 6px;border-radius:8px;font-size:12px;font-weight:700;background:#fef3c7;color:#d97706">⏰ 即将</span>';
         }
         detailHtml += '</span>';
@@ -3522,7 +3437,7 @@ function showView(viewName, categoryKey){
       }
       // Non-career: full DETAIL content
       if(typeof DETAIL!=='undefined' && DETAIL[categoryKey]){
-        detailHtml += '<div style=\"margin-top:16px\">'+DETAIL[categoryKey]+'</div>';
+        detailHtml += '<div class="zr-reading">'+DETAIL[categoryKey]+'</div>';
       }
     }
     // 兜底：无分析/推荐/详情的板块（guide/optimization/opportunity等），复制首页板块内容，避免空白
@@ -3541,14 +3456,7 @@ function showView(viewName, categoryKey){
     if(categoryKey==='stock'){
       try { renderMarketDashboard(); } catch(e) { console.error('market panel(sd):', e.message); }
     }
-    // ⚡ 今日行动转化条：在 section-detail 视图顶部注入（主路径），把「知道」变成「做到」
-    if(categoryKey && typeof INSIGHTS!=='undefined' && INSIGHTS[categoryKey] && INSIGHTS[categoryKey].tip){
-      var _tip = INSIGHTS[categoryKey].tip;
-      var _sd = document.getElementById('sectionDetailContent');
-      if(_sd){
-        _sd.insertAdjacentHTML('afterbegin','<div style="margin:0 0 14px;background:linear-gradient(135deg,var(--accent),var(--accent2));color:#fff;border-radius:12px;padding:13px 16px;font-size:12px;line-height:1.9"><div style="font-size:13px;font-weight:700;margin-bottom:5px">⚡ 今日行动</div>'+_tip+'</div>');
-      }
-    }
+
     // 学习区全屏详情：今日新知 + 今日学习分析 + 小白课堂置顶（点进学习区的重点内容）
     if(categoryKey==='learning'){
       var sdL = document.getElementById('sectionDetailContent');
@@ -3556,12 +3464,7 @@ function showView(viewName, categoryKey){
       // 今日新知（复用首页容器内容）
       var tkEl = document.getElementById('todayKnowledge');
       if(tkEl && tkEl.innerHTML){ prependHtml += '<div style="margin-bottom:8px">'+tkEl.innerHTML+'</div>'; }
-      // 今日学习分析
-      if(typeof INSIGHTS!=='undefined' && INSIGHTS.learning){
-        var li = INSIGHTS.learning;
-        if(li.verdict) prependHtml += '<div style="background:linear-gradient(135deg,#fef3c7,#fef9c3);border:1px solid #f59e0b;border-radius:10px;padding:12px 16px;margin-bottom:8px;font-size:12px;line-height:1.9;color:#1c1917">'+li.verdict+'</div>';
-        if(li.summary) prependHtml += '<div class="card" style="padding:12px 14px;margin-bottom:8px"><strong style="font-size:13px">📖 今日可学</strong> <span style="font-size:12px;color:var(--text3)">(更新于'+li.updated+')</span><br><span style="font-size:12px;color:var(--text2);line-height:1.9">'+li.summary+'</span></div>';
-      }
+
       // 小白课堂预览
       var lmEl = document.getElementById('learnPathMini');
       if(lmEl && lmEl.innerHTML){ prependHtml += '<div style="margin-bottom:8px">'+lmEl.innerHTML+'</div>'; }
@@ -3810,6 +3713,7 @@ document.addEventListener('keydown',function(e){
   if(e.key==='Enter' && e.target.id==='careerPwd') unlockCareer();
 });
 function goBackFromSection(){
+  if(window.ZR){ ZR.back(); return; }
   var hash = window.location.hash.replace('#','');
   // Find which category this section belongs to
   var foundCat = null;
@@ -3826,6 +3730,7 @@ function navigateTo(view, key){
 
 // Handle back/forward browser buttons
 window.addEventListener('hashchange', function(){
+  if(window.ZR && ZR.at(location.hash.slice(1))) return;
   var hash = window.location.hash.replace('#','');
   if(!hash || hash==='home'){
     showView('home');
@@ -3835,7 +3740,7 @@ window.addEventListener('hashchange', function(){
     setTimeout(function(){ var el=document.getElementById('ai-assistant'); if(el) el.scrollIntoView({behavior:'smooth',block:'start'}); },120);
   } else if(hash.startsWith('category-')){
     showView('category', hash.replace('category-',''));
-  } else if(hash && document.getElementById(hash)){
+  } else if(hash && (hash==='learn-path'||document.getElementById(hash))){
     // Direct section hash → section detail view
     showView('section-detail', hash);
   }
@@ -4695,7 +4600,7 @@ function applyLearningFold(containerId){
 function renderTodayKnowledge(){
   var el = document.getElementById('todayKnowledge');
   if(!el) return;
-  var h = '<div class="highlight-box" style="margin-bottom:8px"><strong style="font-size:13px">📌 今日新知 · 全站新知识速览</strong><span style="font-size:12px;color:var(--text3);margin-left:6px">自动汇总各板块今日更新 + 小白课堂</span></div>';
+  var h = '<div class="highlight-box" style="margin-bottom:8px"><strong style="font-size:13px">📌 各区新知速览</strong><span style="font-size:12px;color:var(--text3);margin-left:6px">自动汇总各板块今日更新 + 小白课堂</span></div>';
   var items = [];
   // 1. 从各板块 INSIGHTS 提取（优先 verdict，其次 summary）
   var order = ['stock','ai-track','career','news','learning','anime','movie','gaming','music','novel','car','house','diet','fitness','fashion'];
@@ -4703,9 +4608,10 @@ function renderTodayKnowledge(){
     order.forEach(function(k){
       var ins = INSIGHTS[k];
       if(!ins) return;
-      var text = ins.verdict ? ins.verdict.replace(/^🎯[^：]*：/,'').substring(0,60) : (ins.summary||'').substring(0,60);
+      var raw = (ins.summary || ins.verdict || '').replace(/<[^>]*>|\*\*/g,'').trim();
+      var text = escHtml(raw.slice(0,76))+(raw.length>76?'…':'');
       if(!text) return;
-      items.push({icon:'📊', tag:k, text:text, link:k});
+      items.push({icon:'📊', tag:(window.ZR?ZR.label(k):k)+' · '+(ins.updated||'未标日期'), text:text, link:k});
     });
   }
   // 2. 小白课堂前2条
@@ -4722,10 +4628,10 @@ function renderTodayKnowledge(){
   }
   if(items.length===0){ el.style.display='none'; return; }
   items = items.slice(0,8);
-  h += '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:6px">';
+  h += '<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:6px">';
   items.forEach(function(it){
     var link = it.link==='dashboard' ? 'onclick="showView(\'home\')"' : "onclick=\"navigateTo('section-detail','"+it.link+"')\"";
-    h += '<div class="pick-card" style="cursor:pointer;'+link+'">';
+    h += '<div class="pick-card" style="cursor:pointer" '+link+'>';
     h += '<span class="pick-icon">'+it.icon+'</span>';
     h += '<span class="pick-info"><div class="pick-title" style="white-space:normal">'+it.text+'</div><div class="pick-desc">来源：'+it.tag+'</div></span>';
     h += '<span class="pick-arrow">→</span></div>';
@@ -5345,7 +5251,7 @@ document.addEventListener('click', function(e){
 });
 
 // Init with error isolation
-[startBannerRotation,fetchRSSNews,fetchWeather,function(){var run=function(){try{renderMarketDashboard()}catch(e){console.error('market:',e.message)}};if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run)}else{run()}},function(){showView('home');}].forEach(function(fn){
+[fetchRSSNews,fetchWeather,function(){var run=function(){try{renderMarketDashboard()}catch(e){console.error('market:',e.message)}};if(document.readyState==='loading'){document.addEventListener('DOMContentLoaded',run)}else{run()}},function(){if(!location.hash||location.hash==='#home')showView('home');}].forEach(function(fn){
   try{fn()}catch(e){console.error("Init:",e.message)}
 });
 setInterval(fetchRSSNews,1800000);
@@ -5375,7 +5281,7 @@ function checkUpdateStatus(){
   return isUpdated;
 }
 // Auto-check + sync todos on load
-setTimeout(function(){ checkUpdateStatus(); if(typeof renderTodos==='function') renderTodos(); }, 1500);
+setTimeout(function(){ checkUpdateStatus(); if(!window.ZR && typeof renderTodos==='function') renderTodos(); }, 1500);
 
 // Manual refresh
 function manualRefresh(){
@@ -5390,11 +5296,12 @@ function manualRefresh(){
 
 </script>
 
-<script defer src="detail_content.js?v=1.8.59"></script>
-<script defer src="personal_config.js?v=1.8.59"></script>
-<script defer src="img_style.js?v=1.8.59"></script>
-<script defer src="daily_data.js?v=1.8.59"></script>
-<script defer src="market_data.js?v=1.8.59"></script>
+<script defer src="detail_content.js?v=1.9.0"></script>
+<script defer src="personal_config.js?v=1.9.0"></script>
+<script defer src="img_style.js?v=1.9.0"></script>
+<script defer src="daily_data.js?v=1.9.0"></script>
+<script defer src="market_data.js?v=1.9.0"></script>
+<script defer src="today.js?v=1.9.0"></script>
 
 <script>
 // 图片加载完成后淡入（避免灰块闪烁）
