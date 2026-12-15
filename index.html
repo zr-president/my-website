@@ -471,7 +471,7 @@ body::after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;opac
 .card.clickable:hover,.card:not(.no-fx):hover{transition:transform .2s cubic-bezier(.4,0,.2,1),box-shadow .2s}
 @media(max-width:620px){.zh-hero h1{font-size:20px}.zh-cta{font-size:12px;padding:8px 12px}.zh-rows{grid-template-columns:1fr}}
 </style>
-<link rel="stylesheet" href="today.css?v=1.9.3">
+<link rel="stylesheet" href="today.css?v=1.9.4">
 </head>
 <body>
 
@@ -3799,6 +3799,7 @@ function renderModelComparison(){
     tableHTML += '<th style="padding:6px 4px;text-align:center">上下文</th>';
     tableHTML += '<th style="padding:6px 4px;text-align:left">调价标注</th>';
     tableHTML += '<th style="padding:6px 4px;text-align:left">最适合场景</th>';
+    tableHTML += '<th style="padding:6px 4px;text-align:center">十项全能<br>(分数/开销)</th>';
     tableHTML += '</tr></thead><tbody>';
 
     data.models.forEach(function(m, i){
@@ -3821,6 +3822,7 @@ function renderModelComparison(){
       tableHTML += '<td style="padding:8px 4px;text-align:center;font-size:12px">' + (m.context||'') + '</td>';
       tableHTML += '<td style="padding:8px 4px;font-size:12px;max-width:180px">' + (m.price_note||'') + '</td>';
       tableHTML += '<td style="padding:8px 4px;font-size:12px;max-width:150px">' + (m.best_for||'').split('·').map(function(s){ return '<div style="margin:1px 0">' + s.trim() + '</div>'; }).join('') + '</td>';
+      tableHTML += '<td style="padding:8px 4px;text-align:center;font-size:12px">' + (m.decathlon||'—') + '</td>';
       tableHTML += '</tr>';
     });
 
@@ -5296,12 +5298,12 @@ function manualRefresh(){
 
 </script>
 
-<script defer src="detail_content.js?v=1.9.3"></script>
-<script defer src="personal_config.js?v=1.9.3"></script>
-<script defer src="img_style.js?v=1.9.3"></script>
-<script defer src="daily_data.js?v=1.9.3"></script>
-<script defer src="market_data.js?v=1.9.3"></script>
-<script defer src="today.js?v=1.9.3"></script>
+<script defer src="detail_content.js?v=1.9.4"></script>
+<script defer src="personal_config.js?v=1.9.4"></script>
+<script defer src="img_style.js?v=1.9.4"></script>
+<script defer src="daily_data.js?v=1.9.4"></script>
+<script defer src="market_data.js?v=1.9.4"></script>
+<script defer src="today.js?v=1.9.4"></script>
 
 <script>
 // 图片加载完成后淡入（避免灰块闪烁）
