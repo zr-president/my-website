@@ -1,4 +1,4 @@
-var SITE_VERSION = "1.9.1";
+var SITE_VERSION = "1.9.2";
 
 var DAILY_DATA = {
     "update_time": "2026-12-15T18:55:00+08:00",
@@ -41,7 +41,7 @@ var MARKET_SENTIMENT = {
   ]
 };
 
-var DAILY_BRIEFING = {"date": "2026-12-15", "checkedAt": "2026-12-15 18:49", "notice": "本期新增：基础教育政策、G20 峰会进展、苹果国行 AI 与 DeepSeek 新版本、12/15 A股收盘、年度票房 330 亿、广州持续阴雨与 19-20 日降温、广州两场展览。其余条目沿用早版，日期与来源见各条原文。", "highlights": [{"priority": 1, "icon": "🏫", "tag": "宏观政策", "date": "12月15日", "headline": "中办国办印发文件，部署基础教育高质量发展（面向 2035）", "fact": "中共中央办公厅、国务院办公厅近日印发《关于深入推进基础教育高质量发展的意见》，面向到 <b>2035 年</b>建成教育强国的目标，对深入推进基础教育高质量发展作出全面系统部署；提出到 2035 年基本公共教育服务能力进一步提升，基础教育普及水平和质量稳居世界前列。", "why": "这类文件定的是未来十年的投入结构。注意它的时间尺度是 2035 年——属于<b>长期部署</b>，不要读成下个季度就见效的措施。", "source": "玉溪市人民政府网（转载新华社）", "sourceUrl": "https://www.yuxi.gov.cn/yxszfxxgk/jygz/20261215/1694013.html", "sources": [{"name": "玉溪市人民政府网（转载新华社）", "url": "https://www.yuxi.gov.cn/yxszfxxgk/jygz/20261215/1694013.html", "date": "2026-12-15"}], "act": "从意见里挑与数字教育、职业教育相关的段落读，判断是否与你关注的方向有关"}, {"priority": 1, "icon": "🌐", "tag": "国际", "date": "12月15日", "headline": "习近平出席 G20 第二十一次峰会并发表重要讲话", "fact": "12 月 15 日，习近平在迈阿密出席二十国集团领导人第二十一次峰会并发表重要讲话，期间会见法国总统。峰会聚焦经济增长与全球治理。", "why": "多边峰会的成果要等正式文件。会前议题不等于最终承诺——涉及贸易或增长的判断，等成果文件出来再看有没有<b>明确时间表</b>更可靠。", "source": "央视《中国新闻》", "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEMFTqlO51UBdxMLYmksu5261215.shtml", "sources": [{"name": "央视《中国新闻》12:00", "url": "https://tv.cctv.com/2026/12/15/VIDEWscQvMyyCAGUPP9R6h8V261215.shtml", "date": "2026-12-15"}], "act": "记下与贸易/增长相关的具体承诺与时间表，对照会前报道"}, {"priority": 1, "icon": "🤖", "tag": "科技与 AI", "date": "12月15日", "headline": "苹果国行 Apple 智能上线；DeepSeek 发 V4.1 Flash-1214", "fact": "12 月 15 日，苹果国行 <b>Apple 智能正式上线</b>，iPhone、iPad、Mac 均可调用千问。12 月 14 日晚，DeepSeek 发布 <b>V4.1 Flash-1214</b>，由英伟达 GPU 与华为昇腾 950DT <b>联合训练</b>，网页端、App 与 API 同步切换，API 调用方式和价格不变，重点强化模型<b>自主操作电脑</b>的 Agent 能力。", "why": "同一周出现三个方向性信号：端侧 AI 进入系统级入口、国产模型用国产算力联合训练、模型能力从「对话」转向「操作电脑」。对你的作品集含义：能<b>把多步任务交给模型并验证结果</b>，比会写提示词更值钱。", "source": "搜狐（IT之家转载）", "sourceUrl": "https://www.sohu.com/a/1114897533_413980", "sources": [{"name": "搜狐科技（IT之家转载）", "url": "https://www.sohu.com/a/1114897533_413980", "date": "2026-12-15"}, {"name": "搜狐早报", "url": "https://news.sohu.com/a/1114880983_413981", "date": "2026-12-15"}], "act": "用 DeepSeek 新版本跑一次多步任务（读页面→点击→复核），记录成功率"}, {"priority": 2, "icon": "📉", "tag": "A股", "date": "12月15日", "headline": "沪指微跌 0.14% 报 3627.56，成交额缩回 1.4 万亿以下", "fact": "12 月 15 日（周二）收盘：沪指 <b>-0.14%</b> 报 <b>3627.56</b>，深证成指 +0.21%，创业板指 +0.28%，<b>科创50 +0.8%</b>；两市成交额<b>不足 1.4 万亿元</b>，超 <b>3200 只</b>个股下跌；机器人、半导体板块领涨，汽车、电子活跃。年内：沪指 -8.6%、创业板指 -27.29%、科创50 -0.03%。", "why": "昨天成交 1.71 万亿，今天降到 <b>1.4 万亿以下</b>——放量没有延续。指数跌得不多但超 3200 只个股下跌，说明这是<b>结构性行情</b>（机器人、半导体领涨）而不是普涨。", "source": "新华财经", "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261215/4509236_1.html", "sources": [{"name": "新华财经收评", "url": "https://www.cnfin.com/yw-lb/detail/20261215/4509236_1.html", "date": "2026-12-15"}, {"name": "上海证券报", "url": "https://www.cnstock.com/commonDetail/842958", "date": "2026-12-15"}], "act": "记住一个组合：成交额 < 1.4 万亿 + 超 3200 只下跌，赚钱难度远大于指数跌幅"}, {"priority": 2, "icon": "🎬", "tag": "文娱", "date": "12月15日", "headline": "年度总票房破 330 亿，贺岁档破 7 亿", "fact": "截至 12 月 15 日，2026 年度电影总票房（含预售）突破 <b>330 亿元</b>；贺岁档票房突破 <b>7 亿元</b>，观影人次超千万、放映场次超 800 万场。年度票房前五均为国产片：《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》。", "why": "昨天记录是 5 亿 / 327 亿，今天是 7 亿 / 330 亿——<b>两天增加 2 亿</b>，贺岁档进入放量阶段；年度前五全是国产片，进口片份额继续下滑。", "source": "央视新闻 / 新浪财经", "sourceUrl": "https://finance.sina.cn/2026-12-15/detail-inkeezzr9701182.d.html", "sources": [{"name": "新浪财经（引央视新闻）", "url": "https://finance.sina.cn/2026-12-15/detail-inkeezzr9701182.d.html", "date": "2026-12-15"}], "act": "本月要去看电影的话，优先从年度前五里挑"}], "briefs": [{"icon": "🌡️", "text": "广州：<b>19-20 日</b>受中等偏强冷空气影响，小到中雨、气温明显下降，市区最低 <b>8℃</b>；<b>21-22 日</b>最低 <b>7-9℃</b>；16-18 日多阴雨；15-17 日广东海面 6-8 级大风", "source": "广东省人民政府网（转羊城晚报）", "sourceUrl": "https://www.gd.gov.cn/zwfw/bmts/content/post_4993922.html"}, {"icon": "🏛️", "text": "民政部、财政部联合印发《关于积极发展服务类社会救助的指导意见》", "source": "民政部网站（转载）", "sourceUrl": "http://xxgk.zezhou.gov.cn/xzfgzbm/mzj/fdzdgknr/gzdt/202612/t20261215_2423040.shtml"}, {"icon": "🌍", "text": "甘肃会宁 5.8 级地震：完成两轮次排查，<b>搜救任务基本结束</b>", "source": "央视《中国新闻》", "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEWscQvMyyCAGUPP9R6h8V261215.shtml"}, {"icon": "🕊️", "text": "俄国防部宣布：岁末年初俄乌交火线<b>停火 3 次</b>", "source": "央视《今日环球》", "sourceUrl": "https://tv.cctv.cn/2026/12/15/VIDEIn4Op3KotMyKKk7D9QX2261215.shtml"}, {"icon": "🖼️", "text": "广州海事博物馆「桦生向海——宋代海上丝绸之路的众人与远方」<b>12 月 11 日至 2027 年 10 月 31 日</b>", "source": "广州文旅发布", "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIxMzAwNzYxNg==&mid=2651138963&idx=3&sn=64a7b1fb0673466ee573e1433fde355a"}, {"icon": "🎨", "text": "广州艺术博物院（广州美术馆）「格物·会通」<b>12 月 20 日开幕</b>，展至 2027 年 2 月 20 日", "source": "广东省文化和旅游厅", "sourceUrl": "https://whly.gd.gov.cn/service_new/hdyg/content/mpost_4987192.html"}, {"icon": "💻", "text": "甲骨文第二财季营收同比增长 <b>38%</b>，云基础设施收入同比增长 <b>146%</b>", "source": "搜狐（全球科技早参）", "sourceUrl": "https://www.sohu.com/a/1114871791_115362"}, {"icon": "🌊", "text": "伊朗称彻底放弃对美谈判乐观幻想；霍尔木兹海峡商船遇袭事件频发", "source": "央视《中国新闻》", "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEMFTqlO51UBdxMLYmksu5261215.shtml"}]};
+var DAILY_BRIEFING = {"date": "2026-12-15", "checkedAt": "2026-12-15 18:49", "notice": "本期新增：基础教育政策、G20 峰会进展、苹果国行 AI 与 DeepSeek 新版本、12/15 A股收盘、年度票房 330 亿、广州持续阴雨与 19-20 日降温、广州两场展览。其余条目沿用早版，日期与来源见各条原文。 · 18:59 补：《复联5》12/16 上映、白银之城 12/14 公测、2027 年 1 月新番定档、广州两场演唱会许可、模型对比表与 Agent 组合表重整。", "highlights": [{"priority": 1, "icon": "🏫", "tag": "宏观政策", "date": "12月15日", "headline": "中办国办印发文件，部署基础教育高质量发展（面向 2035）", "fact": "中共中央办公厅、国务院办公厅近日印发《关于深入推进基础教育高质量发展的意见》，面向到 <b>2035 年</b>建成教育强国的目标，对深入推进基础教育高质量发展作出全面系统部署；提出到 2035 年基本公共教育服务能力进一步提升，基础教育普及水平和质量稳居世界前列。", "why": "这类文件定的是未来十年的投入结构。注意它的时间尺度是 2035 年——属于<b>长期部署</b>，不要读成下个季度就见效的措施。", "source": "玉溪市人民政府网（转载新华社）", "sourceUrl": "https://www.yuxi.gov.cn/yxszfxxgk/jygz/20261215/1694013.html", "sources": [{"name": "玉溪市人民政府网（转载新华社）", "url": "https://www.yuxi.gov.cn/yxszfxxgk/jygz/20261215/1694013.html", "date": "2026-12-15"}], "act": "从意见里挑与数字教育、职业教育相关的段落读，判断是否与你关注的方向有关"}, {"priority": 1, "icon": "🌐", "tag": "国际", "date": "12月15日", "headline": "习近平出席 G20 第二十一次峰会并发表重要讲话", "fact": "12 月 15 日，习近平在迈阿密出席二十国集团领导人第二十一次峰会并发表重要讲话，期间会见法国总统。峰会聚焦经济增长与全球治理。", "why": "多边峰会的成果要等正式文件。会前议题不等于最终承诺——涉及贸易或增长的判断，等成果文件出来再看有没有<b>明确时间表</b>更可靠。", "source": "央视《中国新闻》", "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEMFTqlO51UBdxMLYmksu5261215.shtml", "sources": [{"name": "央视《中国新闻》12:00", "url": "https://tv.cctv.com/2026/12/15/VIDEWscQvMyyCAGUPP9R6h8V261215.shtml", "date": "2026-12-15"}], "act": "记下与贸易/增长相关的具体承诺与时间表，对照会前报道"}, {"priority": 1, "icon": "🤖", "tag": "科技与 AI", "date": "12月15日", "headline": "苹果国行 Apple 智能上线；DeepSeek 发 V4.1 Flash-1214", "fact": "12 月 15 日，苹果国行 <b>Apple 智能正式上线</b>，iPhone、iPad、Mac 均可调用千问。12 月 14 日晚，DeepSeek 发布 <b>V4.1 Flash-1214</b>，由英伟达 GPU 与华为昇腾 950DT <b>联合训练</b>，网页端、App 与 API 同步切换，API 调用方式和价格不变，重点强化模型<b>自主操作电脑</b>的 Agent 能力。", "why": "同一周出现三个方向性信号：端侧 AI 进入系统级入口、国产模型用国产算力联合训练、模型能力从「对话」转向「操作电脑」。对你的作品集含义：能<b>把多步任务交给模型并验证结果</b>，比会写提示词更值钱。", "source": "搜狐（IT之家转载）", "sourceUrl": "https://www.sohu.com/a/1114897533_413980", "sources": [{"name": "搜狐科技（IT之家转载）", "url": "https://www.sohu.com/a/1114897533_413980", "date": "2026-12-15"}, {"name": "搜狐早报", "url": "https://news.sohu.com/a/1114880983_413981", "date": "2026-12-15"}], "act": "用 DeepSeek 新版本跑一次多步任务（读页面→点击→复核），记录成功率"}, {"priority": 2, "icon": "📉", "tag": "A股", "date": "12月15日", "headline": "沪指微跌 0.14% 报 3627.56，成交额缩回 1.4 万亿以下", "fact": "12 月 15 日（周二）收盘：沪指 <b>-0.14%</b> 报 <b>3627.56</b>，深证成指 +0.21%，创业板指 +0.28%，<b>科创50 +0.8%</b>；两市成交额<b>不足 1.4 万亿元</b>，超 <b>3200 只</b>个股下跌；机器人、半导体板块领涨，汽车、电子活跃。年内：沪指 -8.6%、创业板指 -27.29%、科创50 -0.03%。", "why": "昨天成交 1.71 万亿，今天降到 <b>1.4 万亿以下</b>——放量没有延续。指数跌得不多但超 3200 只个股下跌，说明这是<b>结构性行情</b>（机器人、半导体领涨）而不是普涨。", "source": "新华财经", "sourceUrl": "https://www.cnfin.com/yw-lb/detail/20261215/4509236_1.html", "sources": [{"name": "新华财经收评", "url": "https://www.cnfin.com/yw-lb/detail/20261215/4509236_1.html", "date": "2026-12-15"}, {"name": "上海证券报", "url": "https://www.cnstock.com/commonDetail/842958", "date": "2026-12-15"}], "act": "记住一个组合：成交额 < 1.4 万亿 + 超 3200 只下跌，赚钱难度远大于指数跌幅"}, {"priority": 2, "icon": "🎬", "tag": "文娱", "date": "12月15日", "headline": "年度总票房破 330 亿，贺岁档破 7 亿", "fact": "截至 12 月 15 日，2026 年度电影总票房（含预售）突破 <b>330 亿元</b>；贺岁档票房突破 <b>7 亿元</b>，观影人次超千万、放映场次超 800 万场。年度票房前五均为国产片：《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》。", "why": "昨天记录是 5 亿 / 327 亿，今天是 7 亿 / 330 亿——<b>两天增加 2 亿</b>，贺岁档进入放量阶段；年度前五全是国产片，进口片份额继续下滑。", "source": "央视新闻 / 新浪财经", "sourceUrl": "https://finance.sina.cn/2026-12-15/detail-inkeezzr9701182.d.html", "sources": [{"name": "新浪财经（引央视新闻）", "url": "https://finance.sina.cn/2026-12-15/detail-inkeezzr9701182.d.html", "date": "2026-12-15"}], "act": "本月要去看电影的话，优先从年度前五里挑"}], "briefs": [{"icon": "🎬", "text": "<b>《复仇者联盟5》12 月 16 日中国内地领先全球上映</b>（早北美 12/18 两天），2D/3D/CINITY/IMAX/中国巨幕/杜比影院；系列前四部内地累计票房超 88 亿元", "source": "上海证券报", "sourceUrl": "https://www.cnstock.com/commonDetail/842767"}, {"icon": "🌡️", "text": "广州：<b>19-20 日</b>受中等偏强冷空气影响，小到中雨、气温明显下降，市区最低 <b>8℃</b>；<b>21-22 日</b>最低 <b>7-9℃</b>；16-18 日多阴雨；15-17 日广东海面 6-8 级大风", "source": "广东省人民政府网（转羊城晚报）", "sourceUrl": "https://www.gd.gov.cn/zwfw/bmts/content/post_4993922.html"}, {"icon": "🏛️", "text": "民政部、财政部联合印发《关于积极发展服务类社会救助的指导意见》", "source": "民政部网站（转载）", "sourceUrl": "http://xxgk.zezhou.gov.cn/xzfgzbm/mzj/fdzdgknr/gzdt/202612/t20261215_2423040.shtml"}, {"icon": "🌍", "text": "甘肃会宁 5.8 级地震：完成两轮次排查，<b>搜救任务基本结束</b>", "source": "央视《中国新闻》", "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEWscQvMyyCAGUPP9R6h8V261215.shtml"}, {"icon": "🕊️", "text": "俄国防部宣布：岁末年初俄乌交火线<b>停火 3 次</b>", "source": "央视《今日环球》", "sourceUrl": "https://tv.cctv.cn/2026/12/15/VIDEIn4Op3KotMyKKk7D9QX2261215.shtml"}, {"icon": "🖼️", "text": "广州海事博物馆「桦生向海——宋代海上丝绸之路的众人与远方」<b>12 月 11 日至 2027 年 10 月 31 日</b>", "source": "广州文旅发布", "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzIxMzAwNzYxNg==&mid=2651138963&idx=3&sn=64a7b1fb0673466ee573e1433fde355a"}, {"icon": "🎨", "text": "广州艺术博物院（广州美术馆）「格物·会通」<b>12 月 20 日开幕</b>，展至 2027 年 2 月 20 日", "source": "广东省文化和旅游厅", "sourceUrl": "https://whly.gd.gov.cn/service_new/hdyg/content/mpost_4987192.html"}, {"icon": "💻", "text": "甲骨文第二财季营收同比增长 <b>38%</b>，云基础设施收入同比增长 <b>146%</b>", "source": "搜狐（全球科技早参）", "sourceUrl": "https://www.sohu.com/a/1114871791_115362"}, {"icon": "🌊", "text": "伊朗称彻底放弃对美谈判乐观幻想；霍尔木兹海峡商船遇袭事件频发", "source": "央视《中国新闻》", "sourceUrl": "https://tv.cctv.com/2026/12/15/VIDEMFTqlO51UBdxMLYmksu5261215.shtml"}]};
 
 var PICKS = {
   anime: [
@@ -284,27 +284,31 @@ var PICKS = {
   movie: [
     {
       "icon": "🎬",
-      "title": "贺岁档破 5 亿，年度总票房破 327 亿 🎬",
-      "desc": "2026 贺岁档（11/27-12/31）票房突破 5 亿元，观影人次超 1000 万、场次超 630 万；年度总票房破 327 亿。慢热型档期，靠长尾而非首日爆发。",
-      "link": "https://news.qq.com/rain/a/20261210A0E3UL00"
+      "title": "贺岁档破 7 亿、年度 330 亿；《复联5》12/16 领先全球上映 🎬",
+      "desc": "截至 12/15：年度总票房突破 330 亿元、贺岁档突破 7 亿元（观影人次超千万、场次超 800 万）。《复仇者联盟5》12 月 16 日中国内地领先全球上映（早北美 12/18 两天），会挤占同周其他影片排片。",
+      "link": "https://www.cnstock.com/commonDetail/842767",
+      "updated": "2026-12-15"
     },
     {
       "icon": "🍿",
       "title": "选片方法：看「上映 10 天后还有没有排片」 🍿",
       "desc": "首日排片是资本行为（发行方抢的），第 10 天的排片才是口碑行为。这条比任何评分都稳，因为影院经理只看上座率。",
-      "link": "https://piaofang.maoyan.com/"
+      "link": "https://piaofang.maoyan.com/",
+      "updated": "2026-12-15"
     },
     {
       "icon": "📊",
       "title": "近 70 部影片挤五周：这是「供给过剩」而不是「需求爆发」 📊",
       "desc": "5 亿 / 70 部 ≈ 单片平均 700 万，绝大多数片子拿不到排片。对观众的启示：今年贺岁档别指望「随便挑一部都不错」，要主动筛。",
-      "link": "https://www.endata.com.cn/"
+      "link": "https://www.endata.com.cn/",
+      "updated": "2026-12-15"
     },
     {
       "icon": "🎟️",
       "title": "跨年档是价格最高点，提前一天看能省 30% 🎟️",
       "desc": "12/31 与元旦当天的票价通常是全年峰值。同一部片提前一天（12/30）看，票价与选座都好得多——错峰的价值比会员折扣大。",
-      "link": "https://www.taopiaopiao.com/"
+      "link": "https://www.taopiaopiao.com/",
+      "updated": "2026-12-15"
     }
   ],
   "life-tips": [
@@ -411,19 +415,19 @@ var INSIGHTS = {
   
   },
   anime: {
-    summary: "12月14日（周一）距离 <b>12月31日</b> 物语系列跨年播出还有 <b>17 天</b>；冬季新番档期陆续公布。",
-    trend: "12月14日（周一）这次是「跨年特番」不是常规季番，播出时段与长度都会影响讨论节奏——特番通常一集讲完一个完整段落，和季番的「每集留钩子」不同，观感会更像一部电影。",
-    tip: "12月14日（周一）动作：把 12/31 那晚留出来；之前把前作补到当前进度，别到那天边看边查设定。",
-    updated: "2026-12-14",
-    "sources": [{"name": "官方播出公告", "url": "https://www.aniplex.co.jp/", "date": "2026-12-14"}]
+    summary: "12 月 14 日公布：2027 年冬季新番陆续定档——<b>《茉莉花官吏伝》</b> 2027 年 1 月 5 日开播（TOKYO MX / MBS / 电视爱知 / BS11）；<b>《Mera x Death》</b> 2027 年 1 月 5 日开播。",
+    trend: "冬季新番的定档与 PV 集中在 12 月中下旬发布，现在开始可以看到 1 月的主番阵容；距离 12 月 31 日物语系列跨年特番还有 16 天。",
+    tip: "在等 12/31 物语的同时，可以先把 1/5 这两部加入追番清单。",
+    updated: "2026-12-15",
+    "sources": [{"name": "ABEMA TIMES", "url": "https://times.abema.tv/articles/-/10297214", "date": "2026-12-15"}, {"name": "esportstw", "url": "https://esportstw.com/2026/12/730066/story/", "date": "2026-12-15"}]
   
   },
   music: {
-    "summary": "广州红线女大剧院有一场电影与游戏主题交响音乐会。市文广旅局公示的演出日期为 12 月 20 日，名称为《星际远征BOSS之夜》。",
-    "trend": "行政许可确认了申报的演出安排。是否开票、场次是否调整，还要查看剧院或主办方公告。",
-    "tip": "找一段熟悉的游戏原声，对比管弦乐版和游戏实录，听听配器怎么改变气氛。",
-    "updated": "2026-12-14",
-    "sources": [{"name": "广州文广旅局 · 演出许可第 15 项", "url": "https://wglj.gz.gov.cn/zwgk/xyxxsgs/xzxk/content/post_11122017.html", "date": "2026-12-14"}]
+    "summary": "12 月 15 日广州演出许可公示：<b>周杰伦</b>「时光机广州嘉年华 2026」世界巡回演唱会，广州天河体育中心，<b>2026 年 12 月 31 日至 2027 年 1 月 3 日</b>；<b>林忆莲</b>《回响：终章》2026 巡回演唱会-广州站，广州大学城体育中心体育场，<b>12 月 19 日至 20 日</b>。（许可信息，实际以官方售票为准）",
+    "trend": "这两场是跨年档期最值得注意的线下演出；许可公示不代表已开售票，票价与开票时间仍以主办方公告为准。",
+    "tip": "想看的话，先关注官方票务（大麦）的开票提醒；12/31-1/3 跨年场通常最贵也最难抢。",
+    "updated": "2026-12-15",
+    "sources": [{"name": "广州市文化广电旅游局（行政许可）", "url": "http://wglj.gz.gov.cn/gkmlpt/content/11/11144/post_11144030.html", "date": "2026-12-15"}, {"name": "全国文化市场技术监管平台（许可）", "url": "https://whsc.mr.mct.gov.cn/qrcode/showActivity?id=6d2e3dcc375a5b4346150fed7da30e7c", "date": "2026-12-15"}]
   
   },
   novel: {
@@ -435,11 +439,11 @@ var INSIGHTS = {
   
   },
   gaming: {
-    summary: "12月14日（周一）米哈游《星布谷地》已于 <b>12月4日 9:00</b> 在 PC / Android / iOS 公测，预下载此前已开放；GTA6 主机版已发售 25 天。",
-    trend: "12月14日（周一）星布谷地属「生活模拟」品类，公测首周表现决定它能否接住动森类用户。看它别看画面，看<b>每日循环是否有意义</b>——「一天不做任务会不会掉进度」是这类游戏留存的分水岭。",
-    tip: "12月14日（周一）动作：如果试玩，只测两件事：① 一天不做任务是否掉进度 ② 社交是否强制加好友。两条都不过关就不必投入时间。",
-    updated: "2026-12-14",
-    "sources": [{"name": "HoYoverse 官方公告", "url": "https://planet.hoyoverse.com/zh-cn/news?detail=167464", "date": "2026-12-14"}]
+    summary: "12 月 14 日，国产新作《<b>白银之城</b>》开启全球同步公测，登陆 PC / PS5 / 安卓 / iOS，预下载 12/11 开启；《星布谷地》12/4 已公测。",
+    trend: "12 月档期密集：《白银之城》12/14 公测，会与《星布谷地》分走玩家时间。新游公测前两周是「排队与热修」高发期，看口碑宜等到 12 月下旬。",
+    tip: "想试《白银之城》，先看公测首周（12/14-20）的稳定性评价，再决定是否长期玩。",
+    updated: "2026-12-15",
+    "sources": [{"name": "360 游戏", "url": "http://360game.360.cn/article/content?id=6b1548a2a3431b1d981ff9cf", "date": "2026-12-15"}]
   
   },
   learning: {
@@ -519,17 +523,17 @@ var INSIGHTS = {
   
   },
   movie: {
-    summary: "截至 12 月 15 日，2026 年度电影总票房（含预售）突破 <b>330 亿元</b>；贺岁档票房突破 <b>7 亿元</b>，观影人次超千万、放映场次超 800 万场。年度票房前五均为国产片：《飞驰人生3》《欢迎来龙餐馆》《功夫女足》《八仙！》《给阿嬷的情书》。",
-    trend: "昨天 5 亿 / 327 亿，今天 7 亿 / 330 亿——两天增加 2 亿，贺岁档进入放量阶段；年度榜前五全是国产片。",
-    tip: "本月选片可从年度前五里挑；看片仍用「上映 10 天后仍有排片」这条标准。",
+    summary: "<b>12 月 16 日</b>，《复仇者联盟 5》（Avengers: Doomsday）在中国内地<b>领先全球上映</b>（早北美 12/18 两天），2D/3D/CINITY/IMAX/中国巨幕/杜比影院制式同步；截至 12 月 15 日，2026 年度总票房突破 <b>330 亿元</b>、贺岁档突破 <b>7 亿元</b>；复联系列前四部内地累计票房超 <b>88 亿元</b>。",
+    trend: "复联5 的 12/16 中国内地超前上映是贺岁档最值得注意的一件——它会挤占同周其他影片排片。订票前先看首日的排片与上座率：如果它排片超过 40%，同周其他片子大概率被边缘化。",
+    tip: "想看复联5：优先选 12/16-17 的工作日场（人少）；不想看的话，同周选一部「上映 10 天后仍有排片」的。",
     updated: "2026-12-15",
-    "sources": [{"name": "新浪财经（引央视新闻）", "url": "https://finance.sina.cn/2026-12-15/detail-inkeezzr9701182.d.html", "date": "2026-12-15"}]
+    "sources": [{"name": "腾讯新闻（环球网）", "url": "https://news.qq.com/rain/a/20261211A0AISB00", "date": "2026-12-15"}, {"name": "上海证券报", "url": "https://www.cnstock.com/commonDetail/842767", "date": "2026-12-15"}]
   
   },
   "ai-track": {
     verdictDate: "2026-10-18",
     verdict: "🎯 <b>10/18 三条结论（AI 动态）</b>：<br><br>① <b>REA（Reverse Engineer Anything）</b>——GitHub 周榜第一（29 万星·周增 24.9 万），本质是 <b>MCP 服务器</b>，把应用/网页/二进制的逆向分析能力交给 Agent。<b>结论：理解优先，使用谨慎</b>——它不属于你的场景，但是「Agent 能力扩展」最好的教学案例。<br><br>② <b>DeepSeek-V4.1-Flash-1017</b>（10/17 上线）——<b>你正在用的就是它</b>（模型名仍是 deepseek-flash，旧调用自动升级）。代码与 Agent 基准大幅提升，且同时降延迟与输出长度。<br><br>③ <b>Meta Muse Wonder / Full</b>（10/12）——AA 智能指数 56（六周涨 8 分），SWE-Marathon 57.5% 超越 Opus 5.5 与 GPT-6 Astra，幻觉率仅 23%。<b>前沿模型重回三强格局</b>。",
-    summary: "12 月 15 日：① 苹果国行 <b>Apple 智能正式上线</b>，iPhone/iPad/Mac 可调用千问；② 12 月 14 日晚 DeepSeek 发布 <b>V4.1 Flash-1214</b>，由英伟达 GPU 与华为昇腾 950DT <b>联合训练</b>，网页端/App/API 同步切换、价格与调用方式不变，重点强化模型<b>自主操作电脑</b>的 Agent 能力。",
+    summary: "12 月 15 日：① 苹果国行 <b>Apple 智能正式上线</b>，iPhone/iPad/Mac 可调用千问；② 12 月 14 日晚 DeepSeek 发布 <b>V4.1 Flash-1214</b>（英伟达 GPU + 华为昇腾 950DT 联合训练，强化自主操作电脑）；③ <b>模型对比表与 Agent×模型组合表已按最新版本重整</b>：每家厂商只保留最新 2-3 款，新增 GPT-6.3 Astra / Claude Fable 5.2 / Gemini 4 Neon·Carbon·Hydrogen / Grok 4.7 / Qwen4-35B-A3B / 豆包 Seed 2.2 Preview。",
     trend: "同一周出现三个信号：端侧 AI 进入系统入口、国产模型用国产算力联合训练、模型能力从「对话」转向「操作电脑」。对你作品集的含义：把多步任务交给模型并验证结果，比会写提示词更值钱。",
     tip: "用 DeepSeek 新版本跑一次多步任务（读页面→点击→复核），记录成功率和失败环节。",
     reasoning: "为什么这三件事值得一起看，而 REA 值得优先理解：<br><br><b>① 它们分别代表三个不同层面的变化。</b>DeepSeek 的更新是<b>模型层</b>（同一个模型更强、更快、更省）；Meta Muse Wonder 是<b>竞争格局层</b>（前沿模型从两家独大回到三家竞争，且各有明确长板）；REA 是<b>工具/接入层</b>（Agent 能做什么，取决于它能调用什么工具、怎么组织流程）。只看模型会误判——因为模型能力已经足够，瓶颈正在往「工具与流程」移动。<br><br><b>② GitHub 周榜是比发布会更早的信号。</b>前十名里有五个是 Agent 工具链项目（REA、skills、context-mode、claude-plugins-official、diagram-design）。一次发布会说明「某家公司打算做什么」，而榜单说明「开发者已经在用什么」。对求职者来说，后者的信息量更大——面试官问的往往是「你实际用过什么、怎么组织的」。<br><br><b>③ 为什么 REA 优先于 Jev。</b>Jev 的适用前提是「你有一个带后端的、判断密集的系统」，你现在没有；而 REA 揭示的<b>三层分工</b>是任何 AI 产品都要面对的架构问题，你即便不装它，也必须理解它——这正是我上次说的「理解的价值 &gt; 使用的价值」，只是这一次 REA 的理解价值更高、学习成本更低。<br><br><b>④ 一个容易被忽略的共同点：都在强调「证据」。</b>REA 强制输出证据与未知项；Muse Wonder 用「不确定就拒答」把幻觉率压到 23%；DeepSeek 把「减少输出长度」作为与分数提升并列的目标。三件事指向同一个方向：<b>AI 产品的评价标准，正在从「答案看起来对不对」转向「这个答案凭什么可信」</b>。理解这一条，比记住任何单个版本号都有用。",
@@ -556,59 +560,12 @@ var INSIGHTS = {
 
 // Today's updated INSIGHTS sections (for optimization #33)
 var INSIGHTS_TODAY_UPDATED = Object.keys(INSIGHTS).filter(function(k){return INSIGHTS[k].updated===DAILY_BRIEFING.date;});
-var DAILY_REVIEW = {"date": "2026-12-15", "changed": ["news", "stock", "ai-track", "movie", "life-tips", "fashion", "travel", "learning", "fitness"], "same": [], "pending": ["anime", "music", "novel", "gaming", "beer", "diet", "career", "car", "house"]};
+var DAILY_REVIEW = {"date": "2026-12-15", "changed": ["movie", "gaming", "anime", "music", "ai-track"], "same": ["news", "stock", "life-tips", "fashion", "travel", "learning", "fitness"], "pending": ["novel", "beer", "diet", "career", "car", "house"]};
 
 // ===== AI工具链雷达（用户专用）=====
 // 每日更新时必填：只关注钟锐正在用的工具链（Claude Code + DeepSeek + Harness + 其他模型）
 // 每个条目回答 4 个问题：发生了什么 → 对我意味着什么 → 价格/性价比变化 → 我要不要行动
-var TOOLCHAIN_RADAR = {
-  updated: "2026-11-28",
-  headline: "DeepSeek V4.1 Flash 发布(9/10)——多个benchmark超Claude Opus 5/GPT-5.6 Sol·原生视觉·MIT开源·API大降价：开源追平闭源旗舰",
-  items: [
-    {
-      topic: "【重磅】DeepSeek V4.1 Flash 发布（9/10）——你的主力模型该换了",
-      type: "模型更新",
-      summary: "DeepSeek 9月10日发布 V4.1 Flash：新架构家族最小模型，5520亿参数MoE(激活输入80亿/输出160亿)，原生支持视觉理解。多个benchmark超过 Claude Opus 5 与 GPT-5.6 Sol；AutomationBench-AA 事务Agent性能超 GPT-6 Astra 拿第一；Artificial Analysis 智能指数 v4.3 得40分(超GPT-5.6 Luna)。KV缓存token降至V4-Flash的1/3.9(显存1/4·存储1/8)，API峰值输入$0.3/缓存$0.006/输出$1.2(非峰值半价)，MIT开源可下载部署。",
-      impact: "对你的实际影响：①**性能升级**——V4.1 Flash 在多个测试超闭源旗舰，日常主力能力显著提升；②**原生视觉**——终于能用它看图(网站截图/穿搭图/海报分析)——之前DeepSeek不支持图片是你的工具链短板；③**成本再降**——KV缓存降至1/3.9+API降价，Agent/大规模任务的成本门槛进一步降低；④**本地部署**——MIT开源可下载，隐私数据不出域的方案更有竞争力；⑤**风险**——输出token偏多(单任务成本看场景)，速度略逊Gemini 3.8 Flash。",
-      action: "**本周务必实测（这是最高优先级）**：①获取(官网API / HuggingFace下载 / ModelScope)；②用 Harness+V4.1 Flash 跑你的高频任务(写码/中文分析/**看图**)；③对比 V4-Flash 的性能+成本；④把过程记录成「模型选型实测」→既是工具升级也是求职作品；⑤若视觉能力好用，可让它分析你的网站截图做UI评审(多模态工作流)"
-    },
-    {
-      topic: "Agent 成为主战场——OpenAI Agents API + Agent-Native 模型",
-      type: "生态观察",
-      summary: "OpenAI 推出 Agents API 公开测试版(Agent开发标准化)；国内无问芯穹与基元律动联合发布行业首个 Agent-Native 模型 NeoHorse；DeepSeek V4.1 Flash 在 AutomationBench-AA(事务/财务/人事Agent)拿第一",
-      impact: "对你的实际影响：①Agent从『概念演示』进入『标准化开发』→AI Agent产品岗需求上升(你的AI产品/运营方向直接受益)；②Agent-Native模型出现→产品设计要理解Agent原生架构(而非把模型硬套进旧流程)；③AutomationBench是新的评测维度→面试聊Agent别只聊概念，要聊『自动化任务完成率/成本』",
-      action: "①写进行业观察：Agent从概念到标准化的演进；②求职搜索词加『AI Agent产品』『Agent应用』；③理解Agent-Native概念(为Agent场景原生设计)——面试加分"
-    },
-    {
-      topic: "AI 治理立法化——加州签署AI安全法案",
-      type: "生态观察",
-      summary: "美国加州州长 Newsom 签署 AI 安全法案(获 Anthropic、OpenAI 支持)——AI安全从企业自律走向立法监管",
-      impact: "对你的实际影响：①AI安全/治理/合规从『学术话题』变『法规要求』→相关岗位(安全评估/红队测试/合规)需求将上升；②企业需要能讲清『模型风险+安全评估流程』的人→这是你的差异化加分项；③政策风险提示：未来模型使用/数据合规要求会更严",
-      action: "①简历技能栏补『AI安全/治理认知』；②了解红队测试/安全评估/关键资安能力等术语；③关注国内AI监管政策(工信部人工智能+软件专项等)"
-    },
-    {
-      topic: "政策：工信部《人工智能+软件》专项行动",
-      type: "生态观察",
-      summary: "9/11 工信部发布专项行动实施方案：到2028年软件和信息技术服务业智能化水平显著提升、累计组织实施100项软件企业智能化技改项目，部署智能编程与算力协同；同日A股AI硬件(覆铜板/元件/MLCC)逆势走强",
-      impact: "对你的实际影响：①政策驱动『软件智能化改造』→既懂业务又懂AI的人才需求上升(你的复合背景适配)；②智能编程/算力协同是政策方向→相关产品岗机会；③A股AI硬件逆势走强→AI硬件/算力岗位热度上升(投资+求职双联动)",
-      action: "①关注『AI+软件』政策受益方向(智能编程/算力协同)；②把政策写进行业观察(体现宏观视角)；③A股AI硬件回踩可关注(覆铜板涨价链)"
-    },
-    {
-      topic: "英伟达 FY27 Q2 财报持续发酵 + Anthropic 350亿算力协议",
-      type: "生态观察",
-      summary: "英伟达FY27 Q2营收翻倍+FY28指引+70%，Vera Rubin引爆算力供给革命；Anthropic 350亿美元算力协议(与Nvidia投资Lambda)——AI资本开支周期持续扩张",
-      impact: "算力需求远未见顶→你用的DeepSeek/讯飞等模型厂商算力底座稳固→A股AI硬件(光模块/PCB/覆铜板)中期逻辑不变，回调即关注",
-      action: "①A股AI硬件回调至支撑位可关注；②把『算力景气度』写进投资认知笔记"
-    },
-    {
-      topic: "国产开源阵营：Qwen3.8-Max / GLM-5.3 / 讯飞端侧",
-      type: "模型更新",
-      summary: "国产开源持续扩容：Qwen3.8-Max(2.4万亿·27B笔记本可跑)、GLM-5.3-Flash(多模态·1/40价格)、科大讯飞端侧模型(离线推理)——叠加V4.1 Flash，国产开源已是工具链绝对主力",
-      impact: "工具链选型自由度极高：云端重活用V4.1 Flash/Qwen/GLM，端侧离线用讯飞，隐私任务本地部署(全部可免费/低成本)",
-      action: "本周实测组合：Harness+V4.1 Flash(日常主力) / Harness+Qwen3.8-27B(本地) / GLM-5.3-Flash(多模态) → 用数据定主力"
-    }
-  ]
-};
+var TOOLCHAIN_RADAR = {"updated": "2026-12-15", "headline": "DeepSeek V4.1 Flash 发布(9/10)——多个benchmark超Claude Opus 5/GPT-5.6 Sol·原生视觉·MIT开源·API大降价：开源追平闭源旗舰", "items": [{"topic": "GPT-6.3 Astra（12/12）+ DeepSeek V4.1-Flash-1214（12/14）：两家都在抢「能自己干活的 Agent」", "type": "模型更新", "summary": "GPT-6.3 Astra 持久模式最长 24h、原生音视频、1.05M 上下文，价格不变（$8/$40）；DeepSeek V4.1-Flash-1214 强化自主操作电脑，官方支持 Harness / Codex / Claude Code / OpenCode，价格不变。", "impact": "主力与重活组合都该重测一遍：把同一个多步任务分别给两家跑，比较完成质量与单任务成本"}, {"topic": "【重磅】DeepSeek V4.1 Flash 发布（9/10）——你的主力模型该换了", "type": "模型更新", "summary": "DeepSeek 9月10日发布 V4.1 Flash：新架构家族最小模型，5520亿参数MoE(激活输入80亿/输出160亿)，原生支持视觉理解。多个benchmark超过 Claude Opus 5 与 GPT-5.6 Sol；AutomationBench-AA 事务Agent性能超 GPT-6 Astra 拿第一；Artificial Analysis 智能指数 v4.3 得40分(超GPT-5.6 Luna)。KV缓存token降至V4-Flash的1/3.9(显存1/4·存储1/8)，API峰值输入$0.3/缓存$0.006/输出$1.2(非峰值半价)，MIT开源可下载部署。", "impact": "对你的实际影响：①**性能升级**——V4.1 Flash 在多个测试超闭源旗舰，日常主力能力显著提升；②**原生视觉**——终于能用它看图(网站截图/穿搭图/海报分析)——之前DeepSeek不支持图片是你的工具链短板；③**成本再降**——KV缓存降至1/3.9+API降价，Agent/大规模任务的成本门槛进一步降低；④**本地部署**——MIT开源可下载，隐私数据不出域的方案更有竞争力；⑤**风险**——输出token偏多(单任务成本看场景)，速度略逊Gemini 3.8 Flash。", "action": "**本周务必实测（这是最高优先级）**：①获取(官网API / HuggingFace下载 / ModelScope)；②用 Harness+V4.1 Flash 跑你的高频任务(写码/中文分析/**看图**)；③对比 V4-Flash 的性能+成本；④把过程记录成「模型选型实测」→既是工具升级也是求职作品；⑤若视觉能力好用，可让它分析你的网站截图做UI评审(多模态工作流)"}, {"topic": "Agent 成为主战场——OpenAI Agents API + Agent-Native 模型", "type": "生态观察", "summary": "OpenAI 推出 Agents API 公开测试版(Agent开发标准化)；国内无问芯穹与基元律动联合发布行业首个 Agent-Native 模型 NeoHorse；DeepSeek V4.1 Flash 在 AutomationBench-AA(事务/财务/人事Agent)拿第一", "impact": "对你的实际影响：①Agent从『概念演示』进入『标准化开发』→AI Agent产品岗需求上升(你的AI产品/运营方向直接受益)；②Agent-Native模型出现→产品设计要理解Agent原生架构(而非把模型硬套进旧流程)；③AutomationBench是新的评测维度→面试聊Agent别只聊概念，要聊『自动化任务完成率/成本』", "action": "①写进行业观察：Agent从概念到标准化的演进；②求职搜索词加『AI Agent产品』『Agent应用』；③理解Agent-Native概念(为Agent场景原生设计)——面试加分"}, {"topic": "AI 治理立法化——加州签署AI安全法案", "type": "生态观察", "summary": "美国加州州长 Newsom 签署 AI 安全法案(获 Anthropic、OpenAI 支持)——AI安全从企业自律走向立法监管", "impact": "对你的实际影响：①AI安全/治理/合规从『学术话题』变『法规要求』→相关岗位(安全评估/红队测试/合规)需求将上升；②企业需要能讲清『模型风险+安全评估流程』的人→这是你的差异化加分项；③政策风险提示：未来模型使用/数据合规要求会更严", "action": "①简历技能栏补『AI安全/治理认知』；②了解红队测试/安全评估/关键资安能力等术语；③关注国内AI监管政策(工信部人工智能+软件专项等)"}, {"topic": "政策：工信部《人工智能+软件》专项行动", "type": "生态观察", "summary": "9/11 工信部发布专项行动实施方案：到2028年软件和信息技术服务业智能化水平显著提升、累计组织实施100项软件企业智能化技改项目，部署智能编程与算力协同；同日A股AI硬件(覆铜板/元件/MLCC)逆势走强", "impact": "对你的实际影响：①政策驱动『软件智能化改造』→既懂业务又懂AI的人才需求上升(你的复合背景适配)；②智能编程/算力协同是政策方向→相关产品岗机会；③A股AI硬件逆势走强→AI硬件/算力岗位热度上升(投资+求职双联动)", "action": "①关注『AI+软件』政策受益方向(智能编程/算力协同)；②把政策写进行业观察(体现宏观视角)；③A股AI硬件回踩可关注(覆铜板涨价链)"}, {"topic": "英伟达 FY27 Q2 财报持续发酵 + Anthropic 350亿算力协议", "type": "生态观察", "summary": "英伟达FY27 Q2营收翻倍+FY28指引+70%，Vera Rubin引爆算力供给革命；Anthropic 350亿美元算力协议(与Nvidia投资Lambda)——AI资本开支周期持续扩张", "impact": "算力需求远未见顶→你用的DeepSeek/讯飞等模型厂商算力底座稳固→A股AI硬件(光模块/PCB/覆铜板)中期逻辑不变，回调即关注", "action": "①A股AI硬件回调至支撑位可关注；②把『算力景气度』写进投资认知笔记"}, {"topic": "国产开源阵营：Qwen3.8-Max / GLM-5.3 / 讯飞端侧", "type": "模型更新", "summary": "国产开源持续扩容：Qwen3.8-Max(2.4万亿·27B笔记本可跑)、GLM-5.3-Flash(多模态·1/40价格)、科大讯飞端侧模型(离线推理)——叠加V4.1 Flash，国产开源已是工具链绝对主力", "impact": "工具链选型自由度极高：云端重活用V4.1 Flash/Qwen/GLM，端侧离线用讯飞，隐私任务本地部署(全部可免费/低成本)", "action": "本周实测组合：Harness+V4.1 Flash(日常主力) / Harness+Qwen3.8-27B(本地) / GLM-5.3-Flash(多模态) → 用数据定主力"}]};
 
 // ===== 今日决策单（信息→行动）=====
 // 每日更新时必填：从所有板块提炼 3-5 条今天真正要做的决策/行动
@@ -1880,114 +1837,7 @@ var LEARN_PATHS = {
 // ===== Agent × 大模型 组合评分（为你量身推荐）=====
 // 评分维度：编程能力 / 性价比 / 中文能力 / 生态成熟度 / 速度，各100分制
 // 综合 = 编程40% + 性价比25% + 中文15% + 生态10% + 速度10%
-var AGENT_STACKS = {
-  updated: "2026-11-28",
-  description: "常用 Agent（Claude Code / Codex / DeepSeek Harness）+ 大模型的组合评分 · 针对钟锐的实际使用场景（日常编程+求职+AI学习） · 9/6更新：GPT-6 Astra发布(闭源·不入组合·开源阵营路线不变)+国家AI基金注资可灵14亿(国产AI商业化放量)+金九银十求职季｜11/28 复评：评分口径与组合不变，仅同步日期（黄仁勋已回归，治理反复印证「表态≠结论」）",
-  stacks: [
-    {agent:"Claude Code", model:"DeepSeek V4-Flash", emoji:"⚡",
-      score:{编程:86, 性价比:95, 中文:90, 生态:80, 速度:95}, 综合:89,
-      monthly_cost:"¥0-30（涨价前）", monthly_cost_note:"涨价后预计¥60-120/月",
-      pros:"速度极快·成本极低·中文流畅·Claude Code的Agent能力+DeepSeek的性价比=日常首选",
-      cons:"复杂多步任务偶尔退化·8/17涨价后成本翻4.5倍需重新评估·长上下文性能下降",
-      best_for:"日常编程·学习答疑·中文任务·高频低难度任务·预算敏感场景",
-      verdict:"当前最推荐·涨价前锁定预算，涨价后高峰时段切Qwen"},
-    {agent:"Claude Code", model:"Claude Sonnet 4.6", emoji:"🎵",
-      score:{编程:90, 性价比:70, 中文:80, 生态:92, 速度:80}, 综合:84,
-      monthly_cost:"$20/月订阅",
-      monthly_cost_note:"API $3/$15 另计",
-      pros:"官方原生配对·Agent工具使用最流畅·代码审查质量高·生态最成熟",
-      cons:"中文弱于国产模型·API成本是DeepSeek数倍·速度中等",
-      best_for:"复杂代码审查·架构设计·需要稳定输出的生产级任务",
-      verdict:"代码质量要求高时切换·日常高频用DeepSeek省钱"},
-    {agent:"Claude Code", model:"Claude Opus 5", emoji:"👑",
-      score:{编程:95, 性价比:45, 中文:75, 生态:95, 速度:60}, 综合:79,
-      monthly_cost:"$100/月 Max",
-      monthly_cost_note:"最贵组合之一",
-      pros:"推理深度业界顶尖·复杂架构/数学/算法最强·长文档精准理解",
-      cons:"贵·慢·不适合高频·中文一般",
-      best_for:"高难度算法·复杂架构设计·安全关键代码·深度研究",
-      verdict:"重活专用·低频使用·日常别用它烧钱"},
-    {agent:"Codex", model:"GPT-5.6 Luna", emoji:"🌙",
-      score:{编程:82, 性价比:88, 中文:85, 生态:85, 速度:88}, 综合:84,
-      monthly_cost:"免费（网页）/API $0.2+$1.2",
-      monthly_cost_note:"降价80%后很划算",
-      pros:"免费可用·降价后性价比高·OpenAI生态整合好",
-      cons:"Codex Agent能力弱于Claude Code·复杂任务需Sol·免费版限流",
-      best_for:"日常问答·原型验证·轻量代码任务·不花钱的方案",
-      verdict:"免费备胎·不花一分钱也能干活"},
-    {agent:"Codex", model:"GPT-5.6 Sol", emoji:"☀️",
-      score:{编程:90, 性价比:50, 中文:82, 生态:88, 速度:70}, 综合:80,
-      monthly_cost:"$20/月 Plus",
-      monthly_cost_note:"API $5/$30 较贵",
-      pros:"推理强·金融/法律/医疗精度高·五级推理可调",
-      cons:"贵·慢·Codex生态不如Claude Code成熟",
-      best_for:"深度推理·专业文档·复杂Agent编排",
-      verdict:"特定专业场景使用·日常性价比不如DeepSeek"},
-    {agent:"DeepSeek Harness", model:"DeepSeek V4-Flash", emoji:"🐋",
-      score:{编程:88, 性价比:96, 中文:95, 生态:72, 速度:93}, 综合:91,
-      monthly_cost:"¥0-30（涨价前）", monthly_cost_note:"涨价后预计¥60-120/月",
-      pros:"官方全家桶·原生适配零配置·缓存命中率最高（同厂KV缓存复用·重复任务成本趋近0）·中文最强·插件生态（一切皆插件）持续扩充·速度与Flash匹配",
-      cons:"生态比Claude Code年轻·插件数量少·复杂多步任务尚待打磨·8/17涨价后成本翻4.5倍",
-      best_for:"中文优先任务·日常编程+学习答疑·隐私敏感场景（本地部署）·想尝鲜国产Agent生态",
-      verdict:"⭐ 若你主要在中文环境+隐私敏感，Harness+V4-Flash 优于 Claude Code+V4-Flash——原生适配+缓存命中省下的钱可能抵消Claude Code的生态优势"},
-    {agent:"DeepSeek Harness", model:"DeepSeek V4.1 Flash", emoji:"🐳",
-      score:{编程:91, 性价比:97, 中文:95, 生态:78, 速度:92}, 综合:93,
-      monthly_cost:"¥0-20（API大幅降价）/ 本地部署免费",
-      monthly_cost_note:"峰值输入$0.3/输出$1.2·非峰值半价·MIT开源可本地跑",
-      pros:"9/10新架构旗舰·多个benchmark超Opus5/GPT-5.6 Sol·原生视觉(能看图/截图)·AutomationBench-AA超GPT-6 Astra·KV缓存token降至1/3.9(成本再降)·MIT开源本地部署·官方Harness原生适配",
-      cons:"输出token偏多(单任务成本看场景)·生态适配还在完善·比Gemini 3.8 Flash略慢",
-      best_for:"⭐ 新的日常主力首选·多模态(看图/截图分析)·Agent自动化·隐私任务本地部署·成本敏感",
-      verdict:"⭐ 强推升级：V4.1 Flash 全面超越 V4-Flash(视觉+性能+成本)，Harness+V4.1 Flash 成为中文/多模态/Agent场景的最优解——建议本周实测替换"},
-    {agent:"DeepSeek Harness", model:"DeepSeek V4-Pro", emoji:"🐳",
-      score:{编程:86, 性价比:84, 中文:95, 生态:72, 速度:78}, 综合:85,
-      monthly_cost:"开源免费（本地部署）",
-      monthly_cost_note:"V4-Pro-0813 开源可本地部署",
-      pros:"中文最强·开源可私有化·插件生态起步快（一切皆插件）·本地部署数据不出域·同厂缓存命中高",
-      cons:"生态年轻（对标Claude Cowork中）·插件数量少·复杂任务尚待打磨·Pro速度慢于Flash",
-      best_for:"中文优先任务·隐私敏感场景·本地部署·深度推理+中文兼顾",
-      verdict:"值得持续关注·插件生态成熟后可能成为你的主力·重活（复杂推理）用Pro·日常用Flash"},
-    {agent:"DeepSeek Harness", model:"Qwen3.8-Max", emoji:"🐬",
-      score:{编程:86, 性价比:90, 中文:94, 生态:75, 速度:72}, 综合:86,
-      monthly_cost:"$2/$6（27B已开源免费部署）",
-      monthly_cost_note:"8/15已开源27B权重·Max预计陆续开放可私有部署",
-      pros:"2.4T参数旗舰·27B已开源可部署·$2/$6性价比极高·1M超长上下文·PaperBench 93分",
-      cons:"Max尚未正式开源·真实软件工程稳定性待验证·Harness生态还需磨合",
-      best_for:"涨价后的最佳平替·长文档·多模态·私有化部署",
-      verdict:"27B已开源先下载部署测试·Max开放后强烈推荐试用·DeepSeek涨价后的主力候选"},
-    {agent:"Cursor", model:"DeepSeek V4-Flash", emoji:"🖱️",
-      score:{编程:85, 性价比:90, 中文:88, 生态:85, 速度:92}, 综合:87,
-      monthly_cost:"$20/月订阅",
-      monthly_cost_note:"IDE集成体验最好",
-      pros:"IDE内编辑体验最好·多模型切换方便·适合边看边改",
-      cons:"订阅费固定·重度使用还是走API划算·Agent任务不如Claude Code",
-      best_for:"日常IDE内开发·多模型对比·不想离开编辑器的场景",
-      verdict:"如果你用VS Code多，Cursor+DeepSeek是顺手选择"},
-    {agent:"Claude Code", model:"Qwen3.8-Max", emoji:"🎯",
-      score:{编程:87, 性价比:88, 中文:92, 生态:75, 速度:70}, 综合:85,
-      monthly_cost:"$2/$6（27B已开源免费部署）",
-      monthly_cost_note:"跨生态组合·27B已可本地部署",
-      pros:"Claude Code编排能力+Qwen性价比·27B已开源可私有部署·中文好",
-      cons:"非官方配对需配置·生态支持依赖社区·速度中等",
-      best_for:"DeepSeek涨价后的主力替代·中文+编程兼顾",
-      verdict:"涨价后最优解之一·值得配置·先下27B实测"},
-    {agent:"Claude Code", model:"Kimi K3", emoji:"🔥",
-      score:{编程:83, 性价比:78, 中文:93, 生态:70, 速度:75}, 综合:82,
-      monthly_cost:"$3/$15",
-      monthly_cost_note:"K3发布时涨了3-4倍",
-      pros:"国产旗舰中文最强·长上下文256K·开源生态活跃",
-      cons:"英文弱·生态不如Claude/GPT·涨过价",
-      best_for:"中文长文档·学术研究·国产替代",
-      verdict:"中文场景的好备选·综合不如Qwen即将开源的性价比"},
-    {agent:"—（GPT-6 闭源·不入组合）", model:"GPT-6 Astra", emoji:"🚀",
-      score:{编程:97, 性价比:20, 中文:96, 生态:30, 速度:60}, 综合:60,
-      monthly_cost:"未公开(API未开放)", monthly_cost_note:"闭源无API·无法用于当前工具链",
-      pros:"9/4发布·总裁称AGI时代到来·史上最强·多项智能体任务接近人类专家·可作『AGI』概念与AI安全治理的讨论素材",
-      cons:"闭源+API未开放定价→完全无法接入Claude Code/Codex/Harness·AI安全治理争议大(安全评分仅52)·成本/速度未知·无本地部署",
-      best_for:"前沿能力参考·AI安全治理面试谈资·『AGI』判断——不作日常工具链",
-      verdict:"⚠️ 当前组合不采用——闭源无API，你的开源/本地部署(DeepSeek/Qwen/GLM)路线不受影响。但对求职与行业认知是必学话题"}
-  ],
-  recommendation: "💡 结论（9/6更新）：日常主力对比——① Harness + V4-Flash：官方全家桶，缓存命中率高+中文强+零配置，中文/隐私环境首选；② Harness + Qwen3.8-27B（本地部署）：8/15已开源+笔记本可运行+本地免费——日常高频/隐私任务用这套；③ 多模态场景：GLM-5.3-Flash（1/40价格）已入候选——看图/截图分析类任务免费平替；④ 端侧/离线场景：科大讯飞端侧模型（9/1开源）——语音/车机/离线工具场景的端侧平替；⑤ Claude Code + V4-Flash：生态更成熟，英文技术场景占优；⑥ 重活专用 = Claude Code + Sonnet 4.6 / Opus 5；⑦ 免费备胎 = Codex + Luna。9/6注：GPT-6 Astra已发布但闭源且未开放API价格，开源/本地组合路线不变，无需切换；可灵14亿注资+Manus独立说明国产Agent/视频产品化加速——组合实测可加入国产Agent对比。建议：下周择机做一次组合实测（Harness+本地Qwen / Harness+GLM / Harness+DeepSeek）的完成质量与成本，数据决定主力。"
-};
+var AGENT_STACKS = {"updated": "2026-12-15", "description": "常用 Agent（Claude Code / Codex / DeepSeek Harness / Cursor）+ 大模型的组合评分 · 针对钟锐的实际使用场景（日常编程 + 求职 + AI 学习）· <b>12/15 整理</b>：按最新模型重做组合（新增 V4.1-Flash-1214 / GPT-6.3 Astra / Sonnet 5.5 / Opus 5.5 / Fable 5.2 / Qwen4-35B-A3B / Grok 4.7），移除已下线的 V4-Flash / Sonnet 4.6 / Opus 5 / GPT-5.6 Sol / GPT-6 Astra / Qwen3.8-27B", "stacks": [{"agent": "DeepSeek Harness", "model": "DeepSeek V4.1-Flash-1214", "emoji": "🐳", "score": {"编程": 92, "性价比": 97, "中文": 96, "生态": 80, "速度": 91}, "综合": 94, "monthly_cost": "¥0-20（API）/ 本地部署免费", "monthly_cost_note": "12/14 更新·价格与调用方式不变·官方 Harness 原生适配", "pros": "12/14 版强化自主操作电脑（Computer Use）·支持 Harness / Codex / Claude Code / OpenCode·CUA 后端 DSH CUA / Codex CUA / Trycua·5520亿 MoE·1M 上下文·缓存便宜", "cons": "长上下文性能下降·多步任务本代才强化，需自己实测", "best_for": "⭐ 日常主力·多步 Agent / 电脑操作·成本敏感·中文环境", "verdict": "⭐ 主力升级：官方全家桶 + 12/14 新能力，建议本周实测替换"}, {"agent": "Codex", "model": "GPT-6.3 Astra", "emoji": "🚀", "score": {"编程": 94, "性价比": 80, "中文": 84, "生态": 92, "速度": 88}, "综合": 93, "monthly_cost": "ChatGPT Plus/Pro（API $8/$40）", "monthly_cost_note": "标准 $8/$40；>272K 输入 $16/$60；Fast 2 倍", "pros": "持久模式最长 24h（Codex / Responses API）·原生音视频输入·1.05M 上下文·API 提速 25%", "cons": "贵·长上下文费率翻倍·安全护栏偏严", "best_for": "长程任务·音视频多模态·长时迭代", "verdict": "⭐ 重活与长程任务的首选；日常高频仍用 Flash"}, {"agent": "Claude Code", "model": "Claude Sonnet 5.5", "emoji": "🟠", "score": {"编程": 90, "性价比": 88, "中文": 82, "生态": 92, "速度": 88}, "综合": 89, "monthly_cost": "$20/月（Claude Pro）/ API $2/$10", "monthly_cost_note": "中端价格·代码能力强", "pros": "Terminal-Bench 4.0 高·1M 上下文·生态最成熟", "cons": "价格仍是 Flash 的几十倍", "best_for": "代码质量要求高的日常主力", "verdict": "稳定选择：预算够就上"}, {"agent": "DeepSeek Harness", "model": "Qwen4-35B-A3B", "emoji": "🔷", "score": {"编程": 80, "性价比": 97, "中文": 90, "生态": 78, "速度": 88}, "综合": 90, "monthly_cost": "开源免费（本地部署）", "monthly_cost_note": "12/4 开源·350亿 MoE·30亿激活·1M 上下文", "pros": "本地/隐私·笔记本可跑·原生多模态", "cons": "35B 级别能力上限低于旗舰", "best_for": "本地 / 隐私任务·成本优先", "verdict": "值得配一套本地备选"}, {"agent": "Claude Code", "model": "DeepSeek V4.1-Flash-1214", "emoji": "🐳", "score": {"编程": 88, "性价比": 97, "中文": 93, "生态": 84, "速度": 90}, "综合": 88, "monthly_cost": "按 API 用量（≈¥0-20）", "monthly_cost_note": "12/14 版官方列为 Claude Code 支持框架", "pros": "便宜·中文强·官方适配", "cons": "生态不如 Claude 原生", "best_for": "省钱主力·中文场景", "verdict": "预算有限时的主力替代"}, {"agent": "Claude Code", "model": "Claude Opus 5.5", "emoji": "🔶", "score": {"编程": 95, "性价比": 70, "中文": 82, "生态": 92, "速度": 68}, "综合": 85, "monthly_cost": "$100/月（Max）/ API $4/$20", "monthly_cost_note": "重活专用", "pros": "AA 59.1·长任务知识工作强", "cons": "慢·贵", "best_for": "重活专用·低频使用", "verdict": "重活专用，日常别烧钱"}, {"agent": "Claude Code", "model": "Claude Fable 5.2", "emoji": "🎭", "score": {"编程": 96, "性价比": 55, "中文": 82, "生态": 92, "速度": 62}, "综合": 80, "monthly_cost": "按 API 用量（$8/$40）", "monthly_cost_note": "单任务成本 $49.98（Terminal-Bench 4.1）", "pros": "AA 64.8 榜首", "cons": "最贵", "best_for": "最难任务·一次性深度分析", "verdict": "只在真的难时用"}, {"agent": "DeepSeek Harness", "model": "DeepSeek V4-Pro", "emoji": "🧠", "score": {"编程": 86, "性价比": 86, "中文": 93, "生态": 78, "速度": 74}, "综合": 86, "monthly_cost": "开源免费（本地部署）", "monthly_cost_note": "1.6T MoE / 49B 激活", "pros": "复杂推理·本地私有化", "cons": "慢·需要硬件", "best_for": "重活（复杂推理）·本地部署", "verdict": "重活备选"}, {"agent": "Codex", "model": "DeepSeek V4.1-Flash-1214", "emoji": "🐳", "score": {"编程": 88, "性价比": 97, "中文": 93, "生态": 82, "速度": 90}, "综合": 87, "monthly_cost": "按 API 用量（≈¥0-20）", "monthly_cost_note": "12/14 版官方列 Codex 为支持框架", "pros": "便宜·Codex 官方支持", "cons": "生态不如 GPT 原生", "best_for": "省钱·Codex 用户", "verdict": "省钱替代"}, {"agent": "Codex", "model": "GPT-5.6 Luna", "emoji": "🌙", "score": {"编程": 82, "性价比": 90, "中文": 80, "生态": 88, "速度": 88}, "综合": 84, "monthly_cost": "免费（网页）/ API 低", "monthly_cost_note": "免费备胎", "pros": "不用花钱", "cons": "能力上限有限", "best_for": "免费备胎·轻量任务", "verdict": "免费备胎"}, {"agent": "Cursor", "model": "Grok 4.7", "emoji": "⚡", "score": {"编程": 88, "性价比": 90, "中文": 84, "生态": 86, "速度": 88}, "综合": 87, "monthly_cost": "$2/$6（API）或 Cursor 订阅", "monthly_cost_note": "500K 上下文·可配置推理", "pros": "便宜·工具调用强·第三方支持广", "cons": "安全评分偏低", "best_for": "Cursor 里做主力", "verdict": "Cursor 用户可试"}, {"agent": "Cursor", "model": "DeepSeek V4.1-Flash-1214", "emoji": "🐳", "score": {"编程": 88, "性价比": 97, "中文": 93, "生态": 80, "速度": 90}, "综合": 87, "monthly_cost": "$20/月（Cursor）/ API 用量", "monthly_cost_note": "VS Code 用户顺手", "pros": "便宜·中文强", "cons": "Cursor 集成需配置", "best_for": "VS Code / Cursor 用户", "verdict": "顺手选择"}, {"agent": "Claude Code", "model": "Kimi K3", "emoji": "🌙", "score": {"编程": 82, "性价比": 84, "中文": 92, "生态": 78, "速度": 75}, "综合": 84, "monthly_cost": "$3/$15", "monthly_cost_note": "2.8T·1M 上下文·开放权重", "pros": "中文好·长上下文", "cons": "综合不如 Qwen4/DeepSeek", "best_for": "中文备选", "verdict": "备选"}, {"agent": "DeepSeek Harness", "model": "Qwen3.8-Max", "emoji": "🔷", "score": {"编程": 84, "性价比": 86, "中文": 90, "生态": 80, "速度": 72}, "综合": 85, "monthly_cost": "阿里云 API 用量", "monthly_cost_note": "2.4T MoE / 95B 激活·1M 上下文", "pros": "阿里生态·1M 上下文", "cons": "上一代（Qwen4 已开源）", "best_for": "阿里生态备选", "verdict": "可留作对照"}], "recommendation": "💡 结论（12/15）：① <b>日常主力</b> = DeepSeek Harness × V4.1-Flash-1214（官方原生适配 + 12/14 的电脑操作能力 + 价格不变，综合 94）；② <b>长程/重活</b> = Codex × GPT-6.3 Astra（持久模式最长 24h，综合 93）；③ <b>代码质量要求高</b> = Claude Code × Sonnet 5.5（$20/月，综合 89）；④ <b>完全免费</b> = 本地 Qwen4-35B-A3B（12/4 开源，1M 上下文）；⑤ <b>最难任务</b> = Claude Code × Fable 5.2 / Opus 5.5；⑥ <b>免费备胎</b> = Codex × Luna。建议：本周实测 Harness+V4.1-Flash-1214 与 Codex+Astra，对比完成质量与成本，数据决定主力。"};
 
 var OPTIMIZATION_LOG = {
   date: "2026-10-20",
@@ -2115,7 +1965,7 @@ var OPTIMIZATION_LOG = {
 
 var WEBSITE_GUIDE = {
   updated: "2026-12-14",
-  summary: "版本1.9.1。首页汇总最新要闻、生活分区和每日待办。点开标题读原文与背景，点书签存到稍后读，也能用加号转为待办。电脑宽屏可并排显示，手机从底部进入分区和待办。设置里可以切换主题、查看更新记录和备份。",
+  summary: "版本1.9.2。首页汇总最新要闻、生活分区和每日待办。点开标题读原文与背景，点书签存到稍后读，也能用加号转为待办。电脑宽屏可并排显示，手机从底部进入分区和待办。设置里可以切换主题、查看更新记录和备份。",
   features: [
     {icon:"🏠", title:"首页仪表盘", desc:"一屏总览所有板块精华。分类卡片快速导航、实时股市/天气/新闻一目了然。点击分类卡片进入分类页。"},
     {icon:"📂", title:"分类浏览", desc:"点击侧边栏分类标题(👤关于/🎮娱乐/🏃生活/📊财经/🤖工具)，进入分类页集中浏览该类别所有板块。"},
@@ -2227,265 +2077,7 @@ var DAILY_QUIZ = {
 
 var DAILY_VOCAB = {"date": "2026-12-15", "words": [{"emoji": "📉", "category": "金融", "word": "量价背离", "definition": "价格与成交量的方向不一致（价涨量缩、价跌量缩）。", "example": "12 月 15 日沪指微跌 0.14%，成交额从 1.71 万亿缩到不足 1.4 万亿。", "why_matters": "成交量代表「多少人参与」，价格代表「结果」。缩量上涨多是存量资金推动，持续性差；看指数必须同时看成交额。"}, {"emoji": "🤖", "category": "AI", "word": "混合专家模型（MoE）", "definition": "模型把参数分成多个「专家」，每次推理只激活其中一部分。", "example": "DeepSeek V4.1 Flash-1214 采用 MoE：总参数很大，但每次只调用一小部分。", "why_matters": "它解释了「大模型为什么能便宜」：总参数决定能力上限，激活参数决定算力成本。"}, {"emoji": "📊", "category": "数据", "word": "辛普森悖论", "definition": "各组内部都占优，合并后的总体反而落后。", "example": "每个渠道的转化率都高于对手，总转化率却更低——因为高转化渠道占比小。", "why_matters": "看整体数据前先按来源拆分。这也是「口径决定结论」的经典例子。"}, {"emoji": "💼", "category": "职场", "word": "PIP（绩效改进计划）", "definition": "公司给绩效未达标员工设定的限期改进方案，通常带量化目标与跟踪。", "example": "「3 个月目标 + 每周复盘」是最常见的 PIP 形式。", "why_matters": "收到 PIP 不一定是裁员信号，但它意味着「用结果说话」。此时应把目标量化到可验收。"}, {"emoji": "💪", "category": "健身", "word": "渐进超负荷", "definition": "逐步增加训练负荷（重量、次数或密度），让肌肉持续获得新刺激。", "example": "卧推每周加 2.5kg，或同一重量多做 1 次，都是渐进超负荷。", "why_matters": "增肌靠持续增加刺激，但幅度要小到能恢复；每周加太多就是拉伤。"}, {"emoji": "⚖️", "category": "法律", "word": "竞业限制", "definition": "离职后一定期限内不得去竞争对手，公司需按月支付补偿。", "example": "两年竞业 + 每月按约定比例支付补偿，是最常见的形式。", "why_matters": "入职时看懂竞业条款比涨薪更重要：它决定你几年后能去哪。"}, {"emoji": "🌡️", "category": "气象", "word": "体感温度", "definition": "人体实际感受到的冷热，受风速与湿度影响。", "example": "广州 8℃ + 阴雨 + 风 = 体感更低；同样温度，干冷和湿冷完全不同。", "why_matters": "穿衣看体感不看气温；湿冷天加一层防风，比单纯加厚有效。"}, {"emoji": "🧠", "category": "心理", "word": "损失厌恶", "definition": "同样金额，损失带来的痛苦大于获得带来的快乐。", "example": "亏 100 元的难受，通常大于赚 100 元的开心。", "why_matters": "它解释了为什么人死扛亏损单。应对方法是提前写好止损规则并执行。"}, {"emoji": "🏢", "category": "商业", "word": "边际成本", "definition": "多生产一单位产品所增加的成本。", "example": "软件的边际成本接近 0；多卖一套和管理成本几乎不变。", "why_matters": "它解释了为什么 AI 服务能做订阅制，以及为什么规模能摊薄固定成本。"}, {"emoji": "🎓", "category": "学习", "word": "费曼技巧", "definition": "用最简单的语言把知识讲给别人听，讲不清的地方就是没懂。", "example": "用 3 句话向新同事解释你的分析结论，讲不清就回去重读。", "why_matters": "它把「以为自己懂」变成「可验证的懂」，是最便宜的自我检测。"}]};
 
-var AI_MODEL_COMPARISON = {
-  updated: "2026-11-28",
-  description: "主流大模型全维度对比 · 同系列区分(Flash/Pro/Luna/Sol/Max/27B/V4.1/Muse/Argon) · 百分制评分 · 综合加权评分 · 最新价格(含调价标注) · 每日更新 · <b>10/18 补录 9 个新版本</b>：① Claude Opus 5.5(9/22·AA智能指数58榜首·降价20%) ② Claude Sonnet 5.5(9/30·Terminal-Bench 70.6% 反超旗舰·价格一半) ③ Gemini 4 Argon(10/13·限时五折·转向「干活」) ④ GPT-6.1 Sol Ultrafast(10/9·速度优先) ⑤ Reflection Beam(10/16·501B开放权重) ⑥ DeepSeek-V4.1-Flash-1017(10/17) ⑦ Meta Muse Wonder / Full(10/12) ⑧ Claude Fable 5.1。评分含推算值（官方未公布分数的模型已标注），口径见 scoring_guide",
-  models: [
-    // ===== DeepSeek 系列 =====
-    {name:"DeepSeek V4-Flash", emoji:"⚡", provider:"DeepSeek", series:"V4轻量高频版", tier:"性价比之王",
-     input_price:"¥1.00($0.14)", output_price:"¥2.00($0.28)", cost_per_task:"$0.03",
-     intelligence:78, speed:95,性价比:98, 安全:85, 综合:88,
-     context:"1M", params:"284B(MoE/13B激活)",
-     strengths:"速度极快(40s完成GPT需107s的任务)·全球Token消耗量第一·缓存命中仅¥0.02/1M·支持2500并发·Agent基准碾压同级",
-     weaknesses:"长上下文(>128K)性能下降·多步复杂Agent任务退化·不支持图片输入·知识截止至2025",
-     best_for:"高频API调用·成本敏感场景·简单到中等Agent任务·大规模批处理·原型验证",
-     price_note:"⚠️ 8/17涨价生效：高峰时段输出涨至¥27/百万tokens(约4.5倍)·部分场景最高涨12倍·空闲时段为高峰一半·涨价前价格锁定预算",
-     free_tier:"✅ 完全免费(chat.deepseek.com)"
-    },
-    {name:"DeepSeek V4.1-Flash-1017", emoji:"🐳", provider:"DeepSeek", series:"V4.1 迭代版(10/17)", tier:"🆕 开源旗舰·Agent优化",
-     input_price:"¥1.00/¥2.00(缓存未命中)", output_price:"¥4.00/¥8.00(闲时/高峰)", cost_per_task:"≈$0.02",
-     intelligence:87, speed:92,性价比:97, 安全:86, 综合:91,
-     context:"1M(输出上限384K)", params:"5520亿MoE(激活:输入80亿/输出160亿)",
-     strengths:"10/17 上线·代码/Agent/视觉全面提升：Terminal-Bench 4.0 42.3(+11.1)·ProgramBench 29.1(+8.8)·HLE 42.6(+5.8)·DeepSWE v1.1 77.0·Automation-Bench 60.5·NL2Repo 68.2·官方称为“性能—费用帕累托改进”(同时降延迟与输出长度)·“许愿式编程”带自反馈RL可端到端生成可运行项目·原生视觉·1M上下文+384K输出·MIT开源",
-     weaknesses:"基准为官方自测(harmess 不同不可直接拼排名)·知识广度仍是短板·中文长文写作未验证·输出仍偏长·生态适配仍在完善",
-     best_for:"日常主力(替代V4-Flash)·仓库级代码修改·多步Agent任务·多模态编程·联网检索流程·成本敏感+隐私场景·本地部署",
-     price_note:"🆕 10/17 上线：模型名仍为 deepseek-flash，旧名 deepseek-v4-flash 自动路由到新版。闲时输入¥1/输出¥4·高峰(工作日9-12/14-18)输入¥2/输出¥8·缓存命中输入¥0.02/¥0.04。MIT开源可本地部署",
-     free_tier:"✅ MIT开源·HuggingFace/ModelScope可下载·官网免费"
-    },
-    {name:"DeepSeek V4-Pro", emoji:"🎯", provider:"DeepSeek", series:"V4旗舰深度版", tier:"旗舰(已开源)",
-     input_price:"¥3.00($0.44)", output_price:"¥6.00($0.87)", cost_per_task:"预计$0.08-0.15",
-     intelligence:86, speed:74,性价比:86, 安全:83, 综合:85,
-     context:"1M", params:"1.6T(MoE/49B激活)",
-     strengths:"8/13已开源V4-Pro-0813(增强Agent能力)·复杂推理深度远超Flash·长上下文性能稳定·多步Agent链式任务·支持本地部署·Harness官方配套模型",
-     weaknesses:"速度比Flash慢·Agent基准低于Flash正式版·生态仍在建设·涨价后成本上升",
-     best_for:"复杂推理任务·深度代码审查·多步Agent编排·Harness+Pro组合·本地私有化部署",
-     price_note:"🆕 8/13开源V4-Pro-0813·受8/17涨价影响·本地部署可绕开API成本",
-     free_tier:"✅ 开源权重免费下载(本地部署)"
-    },
-
-    // ===== OpenAI 系列 =====
-    {name:"GPT-5.6 Luna", emoji:"🌙", provider:"OpenAI", series:"免费默认·轻量高效", tier:"免费/入门",
-     input_price:"$0.20", output_price:"$1.20", cost_per_task:"≈$0.15",
-     intelligence:82, speed:88,性价比:85, 安全:78, 综合:84,
-     context:"256K", params:"未公开(推测~400B)",
-     strengths:"错误率比GPT-5.5降62%·免费用户无限文字聊天·Think按钮开启深度推理·速度快",
-     weaknesses:"复杂推理不如Sol·多模态受限(免费用户)·文件上传限制·API不公开给免费用户",
-     best_for:"日常对话·写作辅助·学习问答·代码辅助·信息检索",
-     price_note:"🟢 7月30日降价80%!输入$1.00→$0.20 输出$6.00→$1.20·8月6日默认升级为免费模型",
-     free_tier:"✅ 完全免费·无限文字聊天·网页版/App"
-    },
-    {name:"GPT-5.6 Sol", emoji:"☀️", provider:"OpenAI", series:"付费旗舰·深度推理", tier:"旗舰",
-     input_price:"$5.00", output_price:"$30.00", cost_per_task:"$1.86",
-     intelligence:92, speed:70,性价比:58, 安全:74, 综合:77,
-     context:"256K", params:"未公开(推测~2T+)",
-     strengths:"68%更少事实错误·五级推理滑块·Fast模式(2.5倍速@2倍价)·金融/医疗/法律精度极高·GPU内核自优化降本20%",
-     weaknesses:"昂贵(比Luna贵25倍输入)·速度慢(非Fast模式)·需Plus/Pro订阅($20/$200月)",
-     best_for:"高精度专业任务·法律/金融/医疗咨询·深度研究·复杂Agent编排·长篇创作",
-     price_note:"🟡 7月30日API未降价(维持$5/$30)·新Fast模式$10/$60(2.5x速度)·订阅价未变",
-     free_tier:"❌ 需Plus($20/月)或Pro($200/月)"
-    },
-    {name:"GPT-6 Astra", emoji:"🚀", provider:"OpenAI", series:"里程碑旗舰·AGI争议", tier:"最新旗舰",
-     input_price:"未公开(API暂未开放)", output_price:"未公开", cost_per_task:"—",
-     intelligence:97, speed:64,性价比:40, 安全:52, 综合:72,
-     context:"未公开(预计>1M)", params:"未公开",
-     strengths:"9/4正式发布·总裁称『AGI时代已到来』·被广泛评为史上最强·多项智能体任务接近人类专家·8月因『关键资安能力』(可自主策划网络攻击)暂停研发一月后放行",
-     weaknesses:"闭源且API未开放定价·无法用于当前工具链·AI安全治理争议大(安全评分仅52)·速度/成本未知·本地部署不可行",
-     best_for:"前沿能力参考·AI安全治理讨论素材·『AGI』概念判断——暂不作为日常工具链(闭源无API)",
-     price_note:"🚨 9/4发布即引发『AI安全vs能力释放』全球讨论·因网络安全风险曾暂停研发一个月·闭源+无API=你的开源/本地部署路线不受影响",
-     free_tier:"❌ 闭源·未开放免费/API(至少在可预见期内)"
-    },
-    {name:"GPT-6.1 Sol Ultrafast", emoji:"⚡", provider:"OpenAI", series:"Sol 超快版", tier:"🆕 速度优先(10/9)",
-     input_price:"未公开", output_price:"未公开", cost_per_task:"—",
-     intelligence:92, speed:93,性价比:76, 安全:78, 综合:87,
-     strengths:"10/9 由 OpenAI 开发者侧推出·定位是 GPT-6.1 Sol 的<b>超快版本</b>，在保留 Sol 推理能力的前提下拉高吞吐·适合延迟敏感的批量任务",
-     weaknesses:"官方未公布基准与定价·docs 信息极少·闭源，无法本地部署·「Ultrafast」通常意味着单 token 更贵、但按任务算可能更省",
-     best_for:"延迟敏感场景·高吞吐批处理·需要 Sol 级推理但要更快返回的工作流",
-     price_note:"🆕 10/9 发布·价格未公开·关注点应是「单任务总成本」而不是单 token 价格",
-     free_tier:"❌ 未开放免费"
-    },
-
-    // ===== Anthropic Claude 系列 =====
-    {name:"Claude Sonnet 5.5", emoji:"🎵", provider:"Anthropic", series:"中端·代码反超旗舰", tier:"🆕 中杯打大杯(9/30)",
-     input_price:"$2.00", output_price:"$10.00", cost_per_task:"≈$0.20",
-     intelligence:86, speed:88,性价比:92, 安全:89, 综合:88,
-     context:"1M", params:"未公开",
-     strengths:"9/30 发布·Terminal-Bench 4.0 达 70.6% <b>反超 Opus 5.5(66.4%)</b>，上代 Sonnet 5 仅 10.3%·GDPval-AA 1844 Elo(Opus 5.5 为 1846)·OSWorld 2.1 80.1%·工具调用少约 1/3、Shell 运行次数近乎减半·Base44 实测平均 3.6 轮达到 Opus 5 需 7.7 轮的效果·首个仅看截图通关《宝可梦·红》的 Sonnet·真实成本最高再降 30%、速度 +30%",
-     weaknesses:"复杂开放式长判断仍不如 Opus 5.5·通用智能指数非榜首·1M 上下文实际长文表现待验证",
-     best_for:"日常 Coding·修 Bug·写文档/PPT/表格·边界明确的工程任务·性价比敏感的生产环境",
-     price_note:"🆕 9/30 发布：$2/$10 每百万 token（正好是 Opus 5.5 的一半）·缓存读取 $0.20 不变·Anthropic 强调「同样钱能干多少活」：Terminal-Bench 只开 Medium 已超 Sonnet 5 最好成绩，成本不到 1/10",
-     free_tier:"✅ 免费档可用（限量）"
-    },
-    {name:"Claude Opus 5.5", emoji:"👑", provider:"Anthropic", series:"旗舰·深度推理(9/22)", tier:"🆕 智能指数榜首",
-     input_price:"$4.00", output_price:"$20.00", cost_per_task:"≈$1.00",
-     intelligence:95, speed:68,性价比:78, 安全:92, 综合:85,
-     context:"1M", params:"未公开",
-     strengths:"9/22 发布·<b>AA 智能指数 58 分(榜上最高)</b>·HLE 61.4%(前纪录 59.1%)·SciCode 66.9%·Terminal-Bench 4.0 59.6% 与 GPT-6 Astra 持平(+11 高于 Opus 5)·AA-Briefcase 1822 Elo(+143)·GDPval-AA 1846 Elo·十项评测中六项领先·五档 effort(low/medium/high/xhigh/max)·长任务知识工作第一",
-     weaknesses:"输出 token 偏多(约 119k/任务，Opus 5 为 73k)·CritPt / AA-LCR / GDP.pdf 三项落后·速度中等·贵于 Sonnet 5.5 一倍",
-     best_for:"高难度推理·复杂开放式长任务·专业交付物(报告/分析)·需要判断力的 Agent 工作·安全关键场景",
-     price_note:"🆕 9/22 发布即降价 20%：$4/$20（Opus 5 为 $5/$25）·缓存写入 $5/1M(5分钟TTL)·<b>缓存读取 $0.20/1M（较 Opus 5 降 60%，等于未缓存输入的 95% 折扣）</b>·max effort 也在性价比前沿",
-     free_tier:"❌ 需 Pro($20/月)或 Max"
-    },
-    {name:"Claude Opus 5", emoji:"👑", provider:"Anthropic", series:"旗舰·深度推理", tier:"顶级旗舰",
-     input_price:"$5.00", output_price:"$25.00", cost_per_task:"≈$1.50",
-     intelligence:94, speed:55,性价比:55, 安全:92, 综合:74,
-     context:"200K", params:"未公开",
-     strengths:"推理深度业界顶尖·数学/逻辑/代码最强之一·长文档精准理解·安全对齐最佳",
-     weaknesses:"最贵模型之一·速度慢·不适合高频调用·创意性任务不如Fable",
-     best_for:"高难度推理·数学证明·复杂代码架构·安全关键应用·深度研究",
-     price_note:"稳定·近期无调价",
-     free_tier:"❌ 需Pro($20/月)或Max($100/200)"
-    },
-    {name:"Claude Fable 5.1", emoji:"✨", provider:"Anthropic", series:"创意·写作旗舰", tier:"顶级旗舰",
-     input_price:"$10.00", output_price:"$50.00", cost_per_task:"$3.15",
-     intelligence:92, speed:52,性价比:42, 安全:85, 综合:68,
-     context:"200K", params:"未公开",
-     strengths:"创意写作业界最强·叙事质量极高·角色扮演/对话生成一流·长篇连贯性卓越·5.1 版此前是 HLE 纪录保持者(59.1%，后被 Opus 5.5 的 61.4% 打破)",
-     weaknesses:"所有模型中最贵(每任务$3.15)·速度慢·数学推理不如Opus·性价比极低对比DeepSeek",
-     best_for:"创意写作·剧本/小说·角色对话·内容创作·需要文采的任务",
-     price_note:"稳定·近期无调价·Anthropic最贵产品线",
-     free_tier:"❌ 需Pro或Max订阅"
-    },
-
-    // ===== Kimi 系列 =====
-    {name:"Kimi K3", emoji:"🔥", provider:"Moonshot(月之暗面)", series:"国产开源·全能旗舰", tier:"旗舰",
-     input_price:"$3.00", output_price:"$15.00", cost_per_task:"$0.86",
-     intelligence:87, speed:75,性价比:80, 安全:76, 综合:83,
-     context:"256K", params:"未公开(推测~1T+)",
-     strengths:"国产最强全能模型·中文能力顶尖·开源生态活跃·256K长上下文·价格适中",
-     weaknesses:"英文能力不如Claude/GPT·生态不如OpenAI·速度中等",
-     best_for:"中文任务·长文档处理·国产替代首选·学术研究·企业私有化部署",
-     price_note:"🟡 7月K3发布时输入涨3倍+输出涨4倍(对比K2.5)·告别低价策略·但仍是国产旗舰中性价比最优",
-     free_tier:"✅ 有限免费(kimi.moonshot.cn)"
-    },
-
-    // ===== Grok 系列 =====
-    {name:"Grok 4.6", emoji:"🚀", provider:"xAI(马斯克)", series:"月更迭代·实时信息", tier:"旗舰",
-     input_price:"$2.00", output_price:"$6.00", cost_per_task:"≈$0.40",
-     intelligence:84, speed:82,性价比:86, 安全:62, 综合:84,
-     context:"500K", params:"1.5T",
-     strengths:"500K最长上下文·实时X平台信息接入·月更迭代速度快·价格极具竞争力($2/$6)·4.7(2.1T参数)数周后来",
-     weaknesses:"推理深度不如Claude/GPT旗舰·生态最小·企业功能少·基准跑分不公开",
-     best_for:"实时信息获取·超长文档处理·多模态理解(X平台图片)·性价比旗舰体验",
-     price_note:"🟢 Grok 4.6同价Grok 4.5(升级不涨价)·输入$2输出$6·≥200K tokens加倍·批处理5折",
-     free_tier:"✅ 有限免费(x.com/grok)"
-    },
-
-
-    // ===== 通义千问 Qwen 系列 =====
-    {name:"Qwen3.8-27B", emoji:"🐬", provider:"阿里云(通义千问)", series:"3.8开源版·轻量旗舰", tier:"开源版(8/15已上线)",
-     input_price:"本地部署免费", output_price:"本地部署免费", cost_per_task:"¥0(本地部署·电费除外)",
-     intelligence:78, speed:85,性价比:95, 安全:88, 综合:88,
-     context:"256K", params:"27B",
-     strengths:"8/15正式开源·270亿参数全面开放(含Base/Instruct)·ModelScope/HuggingFace可下载·支持本地部署/微调/商用·中文能力出色·轻量跑得快",
-     weaknesses:"能力弱于旗舰Max(2.4T)·复杂推理/长文档不如Max·需本地算力(消费级GPU可跑量化版)",
-     best_for:"DeepSeek涨价后的免费平替·日常编程/学习答疑·隐私敏感场景(本地部署)·中小团队私有化",
-     price_note:"🆕 8/15正式开源·完全免费(本地部署)·API走官方通道另计",
-     free_tier:"✅ 完全开源免费(权重下载)"
-    },
-    {name:"Qwen3.8-Max", emoji:"🐬", provider:"阿里云(通义千问)", series:"3.8旗舰·MoE·视觉原生", tier:"旗舰(27B已开源·Max陆续开放)",
-     input_price:"$2.00(¥12)", output_price:"$6.00(¥36)", cost_per_task:"≈$0.35",
-     intelligence:88, speed:72,性价比:86, 安全:84, 综合:85,
-     context:"1M", params:"2.4T(MoE/95B激活)",
-     strengths:"Arena综合全球第5·PaperBench 93.0创纪录·Vision Arena全球第2·OSWorld终端操作86.1主流第一·1M超长上下文·自主编程16天从零构建项目",
-     weaknesses:"SWE-bench Pro仅67.7(落后Fable 5的80.0)·真实软件工程修改稳定性不足·代码能力弱于GLM 5.2·交付需拆细才能执行到位",
-     best_for:"科研编程(PaperBench)·多模态理解·长文档分析(200页PDF)·国产Agent替代·法律/金融/医疗专业办公·自主Agent长周期任务",
-     price_note:"🆕 8月3日发布·$2/$6国际定价(仅Opus5的24%)·夜间5折·Token Plan ¥150/月起·8/18-19正式开源Max(2.4T)权重+27B笔记本可运行版本(ModelScope/HuggingFace已可下载)",
-     free_tier:"✅ 有限免费(chat.qwen.ai)·新用户1亿Tokens"
-    },
-    // ===== Google Gemini 系列 =====
-    {name:"Gemini 3.6 Flash", emoji:"💎", provider:"Google", series:"轻量高速·多模态", tier:"入门/中端",
-     input_price:"$0.30", output_price:"$2.50", cost_per_task:"≈$0.20",
-     intelligence:80, speed:90,性价比:88, 安全:75, 综合:84,
-     context:"128K", params:"未公开",
-     strengths:"多模态原生支持(图/音/视频)·速度极快·Google生态整合·价格低·全球CDN加速",
-     weaknesses:"推理深度不足·代码能力弱于Claude/GPT·Agent工具链不成熟·中文弱于国产模型",
-     best_for:"多模态任务·图片/视频理解·快速原型·Google Workspace集成·轻量Agent",
-     price_note:"稳定·Gemini系列价格分层清晰·Flash/Fast/Pro/Ultra四级",
-     free_tier:"✅ 有限免费(gemini.google.com)"
-    },
-    {name:"Gemini 4 Argon", emoji:"🔷", provider:"Google", series:"Gemini 4 系列首发", tier:"🆕 前沿(10/13)",
-     input_price:"限时五折(官方价未统一)", output_price:"限时五折", cost_per_task:"视任务",
-     intelligence:88, speed:82,性价比:87, 安全:85, 综合:87,
-     context:"未公开(长上下文重点)", params:"未公开(官方刻意不强调参数)",
-     strengths:"10/13 DeepMind 上线·Gemini 4 系列首个前沿模型·定位从「炫技」转向「干活」：软件工程 / 企业知识工作 / 网络防御三大场景·<b>API 限时五折</b>·macOS 版整合智能体编程界面·主打多模态 + 智能体 + 长上下文三合一",
-     weaknesses:"官方未公布具体评测分数·生态刚上线·中文场景待验证·「限时五折」结束后的实际成本未知",
-     best_for:"软件工程·企业知识管理·安全防御类任务·Google 生态(Workspace/macOS)·多模态 + Agent 组合场景",
-     price_note:"🆕 10/13 发布·API 限时五折（信号是推理成本快速下降）·官方未强调参数量，评价标准转向「能不能把活干好」",
-     free_tier:"✅ Gemini 应用可用"
-    },
-
-    // ===== Meta Muse 系列（2026-10-12 新增）=====
-    {name:"Meta Muse Wonder", emoji:"🌀", provider:"Meta", series:"Muse · 标准版", tier:"🆕 长任务编程新秀",
-     input_price:"$4.00(¥28)", output_price:"$20.00(¥140)", cost_per_task:"≈$0.08",
-     intelligence:80, speed:78,性价比:68, 安全:85, 综合:76,
-     context:"1M", params:"未公开",
-     strengths:"SWE-Marathon 53.1%·DeepSWE v1.1 78.8%(超GPT-6 Astra 74.1%)·Terminal-Bench 4.0 57%·Coding Agents Index 63·Active Memory(长会话记住偏好与约束)·Active Focus(遇阻主动换策略并自检)·原生多模态(文本/高分辨率图/超长视频/连续音频)·1M上下文不加价",
-     weaknesses:"AA知识指数偏低(约30)·幻觉率23%的代价是拒答变多·API价格中上($4/$20)·中文场景未验证·生态刚起步·总量数据均来自第三方测评",
-     best_for:"长任务编程·多文件仓库修改·需反复运行验证的Agent工作·专业工作(金融/法律)·超长上下文分析",
-     price_note:"2026-10-12 发布·输入$4/输出$20 每百万token·缓存输入$0.20·1M上下文不额外加价·Meta Model API 与 Muse Code 均已上线",
-     free_tier:"❌ 无免费额度"},
-    {name:"Meta Muse Wonder Full", emoji:"🌌", provider:"Meta", series:"Muse · 高配版", tier:"专业工作旗舰",
-     input_price:"订阅制($50/$200每月)", output_price:"含在订阅内", cost_per_task:"按订阅折算",
-     intelligence:84, speed:72,性价比:60, 安全:88, 综合:74,
-     context:"1M", params:"未公开",
-     strengths:"AA智能指数56(与Claude Sonnet 5.5并列·上代Spark 1.3为48·六周涨8分)·SWE-Marathon 57.5%(超Opus 5.5 11.2pt)·Harvey法律LAB-AA 13.1分(Opus 5.5的3.1倍)·幻觉率仅23%(Astra 51%/Opus 59%)·ProofBench输出token少40%(450万→270万)·解题步骤120→62·Vals综合64.57排第五(超所有OpenAI模型)",
-     weaknesses:"无独立API(仅 Muse Code 订阅)·知识广度低于Astra(43)与Opus(46)·订阅制无法按量弹性·$50/月起门槛·价格折算成本高",
-     best_for:"高置信度专业工作(法律/合规/金融)·超长任务软件开发·对幻觉零容忍的场景·需要少token完成复杂推理",
-     price_note:"⚠️ 仅通过 Muse Code 订阅开放：Power $50/月(基础档20倍用量) / Maximum $200/月(80倍)·独立API未公布时间表",
-     free_tier:"❌ 无免费额度"}
-  ,
-    // ===== Reflection（2026-10-16 新增·开放权重）=====
-    {name:"Reflection Beam", emoji:"🔭", provider:"Reflection AI", series:"开放权重旗舰", tier:"🆕 开源阵营(10/16)",
-     input_price:"开放权重(自托管)", output_price:"开放权重(自托管)", cost_per_task:"自托管成本",
-     intelligence:62, speed:80,性价比:90, 安全:80, 综合:75,
-     strengths:"10/16 发布·<b>501B 参数开放权重</b>·AA 智能指数 30，<b>美国开放权重模型中排第 2</b>·定位对标中国开源模型·可本地部署",
-     weaknesses:"智能指数 30 与闭源前沿(Opus 5.5 的 58)差距明显·501B 自托管门槛高（需要多卡）·生态与工具链尚早",
-     best_for:"需要完全自主可控的部署·美国合规背景下的开源替代·研究与微调基座",
-     price_note:"🆕 10/16 发布·开放权重，无 API 价格；实际成本是自托管的算力，501B 规模不适合个人",
-     free_tier:"✅ 开放权重可下载"}
-  ],
-  scoring_guide: {
-    intelligence: "基于Artificial Analysis Intelligence Index+Agent基准+代码能力综合评估·满分100·90+:顶级推理·80-89:旗舰水平·70-79:优秀中端·<70:入门/轻量",
-   性价比: "综合考虑每美元可获得的智能水平+速度+上下文长度+生态完善度·满分100·90+:极致性价比·80-89:高性价比·70-79:合理·<70:品牌溢价/专业溢价",
-   speed: "基于实际API响应速度(TTFT+生成速度)·满分100·90+:极快(<1s首Token)·80-89:快·70-79:中等·<70:慢(深度推理模型常态)",
-    综合: "智能50%+性价比35%+速度15%加权·满分100·90+:全能王者·80-89:综合优秀·70-79:偏科型·<70:特定场景专用·可选权益权重(生态/多模态/开源)替换性价比→见scoring_guide末尾",
-    安全: "开源透明度+安全围栏+红队测试+对齐投入·满分100·≥85绿(安全标杆:Claude/DeepSeek开源/Qwen开源)·70-84琥珀(有安全措施但透明度不足)·<70灰(安全投入不足:xAI)",
-     // #41: 可选权益维度细则（生态/多模态/开源）——替换性价比参与综合评分时使用
-     生态: "生态成熟度=开发者社区+工具链+第三方集成+文档质量·满分100·90+:完整生态(OpenAI/Claude·海量SDK/插件/教程)·80-89:成熟生态(DeepSeek/Gemini)·70-79:成长中(国产新旗舰)·<70:早期(新发布/小众)",
-     多模态: "多模态能力=图像输入+音频+视频理解+生成·满分100·90+:全模态旗舰(GPT-5.6/Gemini/Qwen3.8-Max)·80-89:视觉+音频强(Claude/GPT)·70-79:仅图像输入·<70:纯文本(DeepSeek V4系列)",
-     开源: "开源程度=权重公开+许可证宽松度+社区贡献+可私有部署·满分100·90+:完全开源可商用部署(DeepSeek/Qwen开源版·本地部署)·80-89:开源但有限制·70-79:部分开源(仅小模型)·<70:闭源(OpenAI/Anthropic/xAI)",
-     权益权重用法: "综合(权益版) = 智能50% + 权益维度25%(生态/多模态/开源三选一或加权) + 速度15% + 性价比10%。示例：看重开源→综合=智能50%+开源25%+速度15%+性价比10%；看重多模态→综合=智能50%+多模态25%+速度15%+性价比10%",
-   updated: "2026-11-28"
-  },
-  key_takeaways: [
-    "👑 智能指数榜首易主: Claude Opus 5.5(9/22) 拿下 AA 智能指数 58 分——HLE 61.4%·SciCode 66.9%·十项评测六项领先，且同时降价 20%($4/$20)·缓存读取降 60%",
-    "🎵 中杯反超大杯: Claude Sonnet 5.5(9/30) Terminal-Bench 4.0 达 70.6%，<b>高于 Opus 5.5 的 66.4%</b>，价格只有一半($2/$10)·工具调用少 1/3、Shell 次数近乎减半",
-    "🔷 谷歌重回前沿: Gemini 4 Argon(10/13) 刻意不谈参数量，只讲「软件工程/企业知识/网络防御」三个场景·API 限时五折·竞争从跑分转向落地",
-    "🔭 开源追赶到哪了: Reflection Beam(10/16) 501B 开放权重，AA 智能指数 30，是美国开放权重第 2——但与闭源前沿(58)仍有代差",
-    "📊 评价标准变了: 从「谁的跑分高」转向「完成一个任务要花多少钱」——Sonnet 5.5 只开 Medium 就超 Sonnet 5 最好成绩且成本 1/10；Opus 5.5 输出 token 是 Astra 的 4 倍但单任务成本持平",
-    "🐳 国产性价比: DeepSeek V4.1-Flash-1017 综合 91 分仍最高——Terminal-Bench 42.3·DeepSWE 77.0(接近 Opus 5.5 的 79.0 区间)·闲时价格再减半",
-    "🌌 幻觉率与知识广度是两件事: Meta Muse Wonder Full 幻觉率 23%(Opus 5.5 系 59%)但知识指数仅 30——高置信度场景选它，广度问答仍选 Opus/Astra",
-    "🎯 选型策略: 日常主力 DeepSeek V4.1-Flash-1017(91)·性价比 Coding 用 Claude Sonnet 5.5(88)·高难度长任务用 Opus 5.5(85)·多模态用 Gemini 4 Argon/GLM-5.3-Flash·本地隐私 Qwen3.8-27B / Reflection Beam"
-  ],
-  price_adjustments: [
-    {model:"Claude Opus 5.5", date:"2026-09-22", change:"🆕 发布 + 降价 20%（$5/$25 → $4/$20）+ 缓存读取降 60%（$0.50 → $0.20）", reason:"AA 智能指数 58 分登顶·HLE 61.4%·SciCode 66.9%·Terminal-Bench 4.0 59.6% 与 GPT-6 Astra 持平·十项评测六项领先·五档 effort 中四档在性价比前沿", impact:"智能与成本同时改善·缓存读取相当于未缓存输入的 95% 折扣·长会话/重复上下文的 Agent 场景成本大幅下降"},
-    {model:"Claude Sonnet 5.5", date:"2026-09-30", change:"🆕 中端模型代码能力反超旗舰，价格仅一半", reason:"Terminal-Bench 4.0 70.6%（Opus 5.5 为 66.4%，上代 Sonnet 5 仅 10.3%）·GDPval-AA 1844·OSWorld 2.1 80.1%·工具调用少 1/3、Shell 次数近乎减半", impact:"「中杯打大杯」成为现实：日常 Coding 不必再上旗舰·真实成本最高再降 30%、速度 +30%·Anthropic 开始用「单任务成本」而非单价做卖点"},
-    {model:"Gemini 4 Argon", date:"2026-10-13", change:"🆕 Gemini 4 系列首发 + API 限时五折", reason:"DeepMind 不再强调参数规模，聚焦软件工程/企业知识工作/网络防御三类真实任务·macOS 版整合智能体编程界面", impact:"前沿模型竞争从「炫技」转向「干活」·限时五折预示推理成本持续下行·多模态+Agent+长上下文三合一路线"},
-    {model:"GPT-6.1 Sol Ultrafast", date:"2026-10-09", change:"🆕 推出 Sol 的超快版本", reason:"OpenAI 开发者侧发布·在保留 Sol 推理能力前提下拉高吞吐·面向延迟敏感场景", impact:"官方未公布基准与定价·需以「单任务总成本」而非单 token 价格评估"},
-    {model:"Reflection Beam", date:"2026-10-16", change:"🆕 501B 参数开放权重模型", reason:"Reflection AI 首个模型·AA 智能指数 30·美国开放权重模型第 2·定位对标中国开源生态", impact:"开源阵营继续追赶但与闭源前沿(58)仍有代差·501B 自托管门槛高，个人用户不现实"},
-    {model:"DeepSeek V4.1-Flash-1017", date:"2026-10-17", change:"🆕 上线·代码/Agent/视觉全面提升且同时降延迟与输出长度", reason:"官方称「性能—费用帕累托改进」：Terminal-Bench 4.0 42.3(+11.1)、ProgramBench 29.1(+8.8)、HLE 42.6(+5.8)、DeepSWE 77.0；带自反馈RL支持「许愿式编程」", impact:"模型名不变(deepseek-flash)旧调用自动升级·1M上下文+384K输出·MIT开源；竞争焦点从榜单分数转向「完成任务的时间/输出/工具调用数」"},
-    {model:"Meta Muse Wonder / Full", date:"2026-10-12", change:"🆕 发布·AA智能指数56(Wonder Full)·六周自48涨8分", reason:"Meta 投入吉瓦级算力的 Prometheus 数据中心·14个月基础设施重构·用长周期多文件真实编程任务强化训练·搭载 Active Memory 与 Active Focus", impact:"SWE-Marathon 57.5% 超越 Claude Opus 5.5(46.3%)与 GPT-6 Astra(42.5%)·幻觉率23%(Astra 51%/Opus 59%)·Full 仅订阅制 $50/$200 每月·前沿模型竞争重回三强格局"},
-    {model:"REA (morluto/rea)", date:"2026-10-11", change:"🆕 v6.4.0·GitHub 周榜第一(29万星·周增24.9万)", reason:"Reverse Engineer Anything：用 MCP 把应用/网页/二进制分析能力交给 Agent，本地运行、结果含证据与未知项", impact:"Agent 工具生态的分层范式落地(MCP工具/Skill流程/CLI直用)·逆向分析门槛大幅降低·同时带来授权与隐私边界问题(结果会进入Agent上下文)"},
-    {model:"GLM-5.3-Flash", date:"2026-08-29", change:"🆕 正式开源多模态模型·定价仅为Claude Opus 4.8的1/40", reason:"智谱AI开源多模态模型·全国产算力卡承载·对标主流旗舰性能", impact:"多模态能力（图像理解）进入白菜价时代·补齐DeepSeek无多模态短板·国产开源三足鼎立格局确立·多模态场景免费平替落地"},
-    {model:"Qwen3.8-Max", date:"2026-08-18/19", change:"🆕 正式开源2.4万亿旗舰权重+27B笔记本可运行版本", reason:"阿里回应Meta AI挑战·押注开源路线·全球最大开源模型之一·千问旗舰首次开源", impact:"本地部署门槛大降·开源旗舰时代来临·DeepSeek涨价后的主力平替彻底落地·国产模型三足鼎立格局强化"},
-    {model:"Qwen3.8-27B", date:"2026-08-15", change:"🆕 正式开源270亿参数权重(8/15)+笔记本可运行版", reason:"阿里千问3.8系列首发开源·旗舰Max(2.4T)紧随其后·国产开源潮延续", impact:"DeepSeek涨价后的免费平替落地·本地部署成本趋近0·中国开源模型全球下载第一(41%)"},
-    {model:"GPT-5.6 Luna", date:"2026-07-30", change:"输入↓80%($1.00→$0.20) 输出↓80%($6.00→$1.20)", reason:"应对DeepSeek/Kimi竞争·提升免费用户体验·GPT-5.6 GPU自优化降本20%", impact:"免费用户默认升级·API成本大幅下降·对DeepSeek的性价比优势缩小但未消除"},
-    {model:"DeepSeek全系", date:"2026-08-17生效", change:"高峰时段输出涨至¥27/百万tokens(约4.5倍)·部分场景最高涨12倍·空闲时段为高峰一半", reason:"V4-Flash单日80亿Token致容量告急·从烧钱换规模转向价值定价·创始人:'继续降价不会带来更多需求'", impact:"中国AI低价时代终结·开发者需重新评估成本·涨价后仍将是全球最便宜旗舰模型·8/14官方公布调价方案"},
-    {model:"DeepSeek V4-Pro-0813", date:"2026-08-13", change:"🆕 开源V4-Pro-0813权重(增强Agent能力)", reason:"Harness框架发布·开源V4-Pro支持本地部署·对标Claude Cowork", impact:"Agent场景能力增强·本地部署可绕开API涨价成本·Harness官方配套模型"},
-    {model:"Kimi K3", date:"2026年7月", change:"输入涨3倍+输出涨4倍(vs K2.5)", reason:"K3模型能力大幅提升·从价格战转向品质竞争·中国AI行业集体提价趋势", impact:"仍保持国产旗舰性价比最优·中文任务首选地位未变"},
-    {model:"Grok 4.6", date:"2026-08-07", change:"不涨价(同Grok 4.5价格)", reason:"Post-training升级·参数量不变·xAI以价格竞争力争取市场份额", impact:"$2/$6的旗舰模型定价极具竞争力·500K上下文+月更速度是差异化优势"}
-  ]
-};
+var AI_MODEL_COMPARISON = {"updated": "2026-12-15", "description": "主流大模型全维度对比 · <b>每家厂商只保留最新 2-3 款</b>（12/15 整理）· 百分制评分 · 综合加权 · 最新价格（含调价标注）。<b>12/15 更新</b>：新增 GPT-6.3 Astra（$8/$40·1.05M·持久模式 24h）、Claude Fable 5.2（AA 64.8 榜首）、Gemini 4 Neon/Carbon/Hydrogen（Argon 12/1 在 API 弃用，12/15 起自动转 Carbon）、Grok 4.7（500K·$2/$6）、Qwen4-35B-A3B（12/4 开源）、豆包 Seed 2.2 Preview（12/14）；移除长期未更新与已弃用的型号（GPT-6 Astra / GPT-5.6 Sol / Claude Opus 5 / Claude Fable 5.1 / Gemini 3.6 Flash / Gemini 4 Argon / Grok 4.6 / Qwen3.8-27B / Meta Muse Wonder / Reflection Beam / DeepSeek V4-Flash）", "models": [{"name": "GPT-6.3 Astra", "emoji": "🚀", "provider": "OpenAI", "series": "Astra 系 · 12/12 发布", "tier": "🆕 最新旗舰 · 持久模式", "input_price": "$8", "output_price": "$40", "cost_per_task": "$4.40（Terminal-Bench 4.1）", "intelligence": 97, "speed": 88, "性价比": 80, "安全": 70, "综合": 90, "context": "1.05M（输出 128K）", "params": "未公开", "strengths": "1.05M 上下文·<b>持久模式最长 24h</b>（Codex / Responses API）·原生<b>音视频输入</b>·API 提速 25%·AA 指数 64.0·Terminal-Bench 4.1 67.3%·Vals Code Migration 89.6%", "weaknesses": "标准 $8/$40 偏贵·输入 >272K 整单按 $16/$60·网络安全等级 Critical（护栏可能误拦）·知识截止 2026-05-18", "best_for": "长程编程 Agent·音视频多模态分析·深度研究·Codex 主力", "price_note": "标准 $8/$40；>272K $16/$60；Batch 半价、Fast 2 倍", "free_tier": "❌ 无免费层（Plus/Pro/Business 有额度）"}, {"name": "GPT-6.1 Sol Ultrafast", "emoji": "⚡", "provider": "OpenAI", "series": "Sol 超快版", "tier": "🆕 速度优先(10/9)", "input_price": "未公开", "output_price": "未公开", "cost_per_task": "—", "intelligence": 92, "speed": 93, "性价比": 76, "安全": 78, "综合": 87, "strengths": "10/9 由 OpenAI 开发者侧推出·定位是 GPT-6.1 Sol 的<b>超快版本</b>，在保留 Sol 推理能力的前提下拉高吞吐·适合延迟敏感的批量任务", "weaknesses": "官方未公布基准与定价·docs 信息极少·闭源，无法本地部署·「Ultrafast」通常意味着单 token 更贵、但按任务算可能更省", "best_for": "延迟敏感场景·高吞吐批处理·需要 Sol 级推理但要更快返回的工作流", "price_note": "🆕 10/9 发布·价格未公开·关注点应是「单任务总成本」而不是单 token 价格", "free_tier": "❌ 未开放免费"}, {"name": "GPT-5.6 Luna", "emoji": "🌙", "provider": "OpenAI", "series": "免费默认·轻量高效", "tier": "免费/入门", "input_price": "$0.20", "output_price": "$1.20", "cost_per_task": "≈$0.15", "intelligence": 82, "speed": 88, "性价比": 85, "安全": 78, "综合": 84, "context": "256K", "params": "未公开(推测~400B)", "strengths": "错误率比GPT-5.5降62%·免费用户无限文字聊天·Think按钮开启深度推理·速度快", "weaknesses": "复杂推理不如Sol·多模态受限(免费用户)·文件上传限制·API不公开给免费用户", "best_for": "日常对话·写作辅助·学习问答·代码辅助·信息检索", "price_note": "🟢 7月30日降价80%!输入$1.00→$0.20 输出$6.00→$1.20·8月6日默认升级为免费模型", "free_tier": "✅ 完全免费·无限文字聊天·网页版/App"}, {"name": "Claude Fable 5.2", "emoji": "🎭", "provider": "Anthropic", "series": "Claude 5.2", "tier": "🆕 AA 智能指数榜首", "input_price": "$8", "output_price": "$40", "cost_per_task": "$49.98", "intelligence": 98, "speed": 62, "性价比": 52, "安全": 90, "综合": 78, "context": "1M（输出 128K）", "params": "未公开", "strengths": "<b>AA 智能指数 64.8</b>（OpenAI 公布表中最高）·FrontierCode-AA 48.8·自适应思考（始终开启）·default effort high·长程 agentic 工作", "weaknesses": "最贵档（$8/$40）·单任务成本高·延迟中等", "best_for": "最难推理任务·长程 agentic·预算不敏感", "price_note": "$8/$40 · 缓存写 $10", "free_tier": "❌ 无免费层"}, {"name": "Claude Opus 5.5", "emoji": "👑", "provider": "Anthropic", "series": "旗舰·深度推理(9/22)", "tier": "🆕 智能指数榜首", "input_price": "$4.00", "output_price": "$20.00", "cost_per_task": "≈$1.00", "intelligence": 95, "speed": 68, "性价比": 78, "安全": 92, "综合": 85, "context": "1M", "params": "未公开", "strengths": "9/22 发布·<b>AA 智能指数 58 分(榜上最高)</b>·HLE 61.4%(前纪录 59.1%)·SciCode 66.9%·Terminal-Bench 4.0 59.6% 与 GPT-6 Astra 持平(+11 高于 Opus 5)·AA-Briefcase 1822 Elo(+143)·GDPval-AA 1846 Elo·十项评测中六项领先·五档 effort(low/medium/high/xhigh/max)·长任务知识工作第一", "weaknesses": "输出 token 偏多(约 119k/任务，Opus 5 为 73k)·CritPt / AA-LCR / GDP.pdf 三项落后·速度中等·贵于 Sonnet 5.5 一倍", "best_for": "高难度推理·复杂开放式长任务·专业交付物(报告/分析)·需要判断力的 Agent 工作·安全关键场景", "price_note": "🆕 9/22 发布即降价 20%：$4/$20（Opus 5 为 $5/$25）·缓存写入 $5/1M(5分钟TTL)·<b>缓存读取 $0.20/1M（较 Opus 5 降 60%，等于未缓存输入的 95% 折扣）</b>·max effort 也在性价比前沿", "free_tier": "❌ 需 Pro($20/月)或 Max"}, {"name": "Claude Sonnet 5.5", "emoji": "🎵", "provider": "Anthropic", "series": "中端·代码反超旗舰", "tier": "🆕 中杯打大杯(9/30)", "input_price": "$2.00", "output_price": "$10.00", "cost_per_task": "≈$0.20", "intelligence": 86, "speed": 88, "性价比": 92, "安全": 89, "综合": 88, "context": "1M", "params": "未公开", "strengths": "9/30 发布·Terminal-Bench 4.0 达 70.6% <b>反超 Opus 5.5(66.4%)</b>，上代 Sonnet 5 仅 10.3%·GDPval-AA 1844 Elo(Opus 5.5 为 1846)·OSWorld 2.1 80.1%·工具调用少约 1/3、Shell 运行次数近乎减半·Base44 实测平均 3.6 轮达到 Opus 5 需 7.7 轮的效果·首个仅看截图通关《宝可梦·红》的 Sonnet·真实成本最高再降 30%、速度 +30%", "weaknesses": "复杂开放式长判断仍不如 Opus 5.5·通用智能指数非榜首·1M 上下文实际长文表现待验证", "best_for": "日常 Coding·修 Bug·写文档/PPT/表格·边界明确的工程任务·性价比敏感的生产环境", "price_note": "🆕 9/30 发布：$2/$10 每百万 token（正好是 Opus 5.5 的一半）·缓存读取 $0.20 不变·Anthropic 强调「同样钱能干多少活」：Terminal-Bench 只开 Medium 已超 Sonnet 5 最好成绩，成本不到 1/10", "free_tier": "✅ 免费档可用（限量）"}, {"name": "DeepSeek V4.1-Flash-1214", "emoji": "🐳", "provider": "DeepSeek", "series": "V4.1 Flash · 12/14", "tier": "🆕 自主操作电脑（Agent）", "input_price": "¥1/¥2（闲时/高峰）", "output_price": "¥4/¥8", "cost_per_task": "≈$0.02", "intelligence": 89, "speed": 91, "性价比": 97, "安全": 86, "综合": 92, "context": "1M", "params": "5520亿 MoE（激活 80亿 / 160亿）", "strengths": "12/14 更新：长程<b>自主操作电脑</b>（Computer Use）·支持 <b>DeepSeek Harness / Codex / Claude Code / OpenCode</b>·CUA 后端 DSH CUA / Trycua / Codex CUA·价格与调用方式不变", "weaknesses": "长上下文（>128K）性能下降·复杂多步任务本代才强化，需自己实测", "best_for": "日常主力·多步 Agent / 电脑操作·成本敏感场景", "price_note": "价格与调用方式不变（12/14 更新说明）", "free_tier": "✅ 网页 / App 免费"}, {"name": "DeepSeek V4.1-Flash-1017", "emoji": "🐳", "provider": "DeepSeek", "series": "V4.1 迭代版(10/17)", "tier": "🆕 开源旗舰·Agent优化", "input_price": "¥1.00/¥2.00(缓存未命中)", "output_price": "¥4.00/¥8.00(闲时/高峰)", "cost_per_task": "≈$0.02", "intelligence": 87, "speed": 92, "性价比": 97, "安全": 86, "综合": 91, "context": "1M(输出上限384K)", "params": "5520亿MoE(激活:输入80亿/输出160亿)", "strengths": "10/17 上线·代码/Agent/视觉全面提升：Terminal-Bench 4.0 42.3(+11.1)·ProgramBench 29.1(+8.8)·HLE 42.6(+5.8)·DeepSWE v1.1 77.0·Automation-Bench 60.5·NL2Repo 68.2·官方称为“性能—费用帕累托改进”(同时降延迟与输出长度)·“许愿式编程”带自反馈RL可端到端生成可运行项目·原生视觉·1M上下文+384K输出·MIT开源", "weaknesses": "基准为官方自测(harmess 不同不可直接拼排名)·知识广度仍是短板·中文长文写作未验证·输出仍偏长·生态适配仍在完善", "best_for": "日常主力(替代V4-Flash)·仓库级代码修改·多步Agent任务·多模态编程·联网检索流程·成本敏感+隐私场景·本地部署", "price_note": "🆕 10/17 上线：模型名仍为 deepseek-flash，旧名 deepseek-v4-flash 自动路由到新版。闲时输入¥1/输出¥4·高峰(工作日9-12/14-18)输入¥2/输出¥8·缓存命中输入¥0.02/¥0.04。MIT开源可本地部署", "free_tier": "✅ MIT开源·HuggingFace/ModelScope可下载·官网免费"}, {"name": "DeepSeek V4-Pro", "emoji": "🎯", "provider": "DeepSeek", "series": "V4旗舰深度版", "tier": "旗舰(已开源)", "input_price": "¥3.00($0.44)", "output_price": "¥6.00($0.87)", "cost_per_task": "预计$0.08-0.15", "intelligence": 86, "speed": 74, "性价比": 86, "安全": 83, "综合": 85, "context": "1M", "params": "1.6T(MoE/49B激活)", "strengths": "8/13已开源V4-Pro-0813(增强Agent能力)·复杂推理深度远超Flash·长上下文性能稳定·多步Agent链式任务·支持本地部署·Harness官方配套模型", "weaknesses": "速度比Flash慢·Agent基准低于Flash正式版·生态仍在建设·涨价后成本上升", "best_for": "复杂推理任务·深度代码审查·多步Agent编排·Harness+Pro组合·本地私有化部署", "price_note": "🆕 8/13开源V4-Pro-0813·受8/17涨价影响·本地部署可绕开API成本", "free_tier": "✅ 开源权重免费下载(本地部署)"}, {"name": "Gemini 4 Neon", "emoji": "🟣", "provider": "Google", "series": "Gemini 4 · 11/18", "tier": "🆕 Gemini 4 系列", "input_price": "$3", "output_price": "$15", "cost_per_task": "$5.82（Terminal-Bench 4.1）", "intelligence": 96, "speed": 88, "性价比": 76, "安全": 85, "综合": 87, "context": "1M（输出 64K）", "params": "未公开", "strengths": "AA 智能指数 61.5·1M 上下文·在 OpenAI 公布表中与 Opus 5.5 接近", "weaknesses": "输出上限 64K（长输出场景受限）·单任务成本高于 Astra", "best_for": "多模态·中等预算 Agent·长上下文", "price_note": "$3/$15", "free_tier": "—（以官网为准）"}, {"name": "Gemini 4 Carbon", "emoji": "🔵", "provider": "Google", "series": "Gemini 4 · 11/18", "tier": "🆕 12/15 起 Argon 自动转到这里", "input_price": "$2", "output_price": "$10", "cost_per_task": "—（估算）", "intelligence": 94, "speed": 90, "性价比": 88, "安全": 85, "综合": 91, "context": "1M", "params": "未公开", "strengths": "Argon 在 API 弃用后（12/1）官方推荐的首选替代·价格 $2/$10（11/30 前促销）", "weaknesses": "官方未公布完整基准·促销价 11/30 结束后可能调整", "best_for": "性价比主力·长上下文·多模态", "price_note": "促销 $2/$10（截至 11/30）", "free_tier": "—（以官网为准）"}, {"name": "Gemini 4 Hydrogen", "emoji": "🟢", "provider": "Google", "series": "Gemini 4 · 11/18", "tier": "🆕 最便宜的 Gemini 4", "input_price": "$1.50", "output_price": "$7.50", "cost_per_task": "—（估算）", "intelligence": 88, "speed": 92, "性价比": 94, "安全": 84, "综合": 90, "context": "1M", "params": "未公开", "strengths": "价格最低（$1.50/$7.50）·适合高并发批量任务", "weaknesses": "基准未公布·能力弱于 Neon / Carbon", "best_for": "高并发·成本优先·批量处理", "price_note": "$1.50/$7.50", "free_tier": "—（以官网为准）"}, {"name": "Grok 4.7", "emoji": "⚡", "provider": "xAI（SpaceXAI）", "series": "Grok 4 · 9/28", "tier": "旗舰 · 工具调用", "input_price": "$2", "output_price": "$6", "cost_per_task": "≈$0.40", "intelligence": 89, "speed": 88, "性价比": 90, "安全": 64, "综合": 89, "context": "500K", "params": "未公开", "strengths": "9/28 发布·500K 上下文·$2/$6（缓存 $0.50）·Fast $4/$12·可配置推理·主打 agentic tool calling 与长程 Agent·知识截止 2026-05", "weaknesses": "上下文 500K 小于对手 1M·安全评分偏低", "best_for": "编程·实时信息·工具调用·Cursor 等第三方", "price_note": "$2/$6·缓存 $0.50·Fast $4/$12", "free_tier": "✅ Grok 网页有限免费"}, {"name": "Kimi K3", "emoji": "🔥", "provider": "Moonshot(月之暗面)", "series": "国产开源·全能旗舰", "tier": "旗舰", "input_price": "$3.00", "output_price": "$15.00", "cost_per_task": "$0.86", "intelligence": 87, "speed": 75, "性价比": 80, "安全": 76, "综合": 83, "context": "256K", "params": "未公开(推测~1T+)", "strengths": "国产最强全能模型·中文能力顶尖·开源生态活跃·256K长上下文·价格适中", "weaknesses": "英文能力不如Claude/GPT·生态不如OpenAI·速度中等", "best_for": "中文任务·长文档处理·国产替代首选·学术研究·企业私有化部署", "price_note": "🟡 7月K3发布时输入涨3倍+输出涨4倍(对比K2.5)·告别低价策略·但仍是国产旗舰中性价比最优", "free_tier": "✅ 有限免费(kimi.moonshot.cn)"}, {"name": "Qwen4-35B-A3B", "emoji": "🔷", "provider": "阿里云(通义千问)", "series": "Qwen4 · 12/4 开源", "tier": "🆕 开源（12/4）", "input_price": "开源可本地部署", "output_price": "—", "cost_per_task": "本地电费", "intelligence": 80, "speed": 88, "性价比": 96, "安全": 86, "综合": 87, "context": "1M", "params": "350亿 MoE（激活约 30亿）", "strengths": "12/4 正式开源·Qwen4 新一代架构·原生多模态·1M 上下文·笔记本可跑（30亿激活）", "weaknesses": "35B 级别，能力上限低于旗舰", "best_for": "本地 / 隐私任务·开发测试·高性价比", "price_note": "开源免费（本地）·API 价格见阿里云", "free_tier": "✅ 开源本地免费"}, {"name": "Qwen3.8-Max", "emoji": "🐬", "provider": "阿里云(通义千问)", "series": "3.8旗舰·MoE·视觉原生", "tier": "旗舰(27B已开源·Max陆续开放)", "input_price": "$2.00(¥12)", "output_price": "$6.00(¥36)", "cost_per_task": "≈$0.35", "intelligence": 88, "speed": 72, "性价比": 86, "安全": 84, "综合": 85, "context": "1M", "params": "2.4T(MoE/95B激活)", "strengths": "Arena综合全球第5·PaperBench 93.0创纪录·Vision Arena全球第2·OSWorld终端操作86.1主流第一·1M超长上下文·自主编程16天从零构建项目", "weaknesses": "SWE-bench Pro仅67.7(落后Fable 5的80.0)·真实软件工程修改稳定性不足·代码能力弱于GLM 5.2·交付需拆细才能执行到位", "best_for": "科研编程(PaperBench)·多模态理解·长文档分析(200页PDF)·国产Agent替代·法律/金融/医疗专业办公·自主Agent长周期任务", "price_note": "🆕 8月3日发布·$2/$6国际定价(仅Opus5的24%)·夜间5折·Token Plan ¥150/月起·8/18-19正式开源Max(2.4T)权重+27B笔记本可运行版本(ModelScope/HuggingFace已可下载)", "free_tier": "✅ 有限免费(chat.qwen.ai)·新用户1亿Tokens"}, {"name": "豆包 Seed 2.2 Preview", "emoji": "🫘", "provider": "字节跳动", "series": "Seed 2.2 · 12/14 Preview", "tier": "🆕 预览版", "input_price": "按订阅额度", "output_price": "按订阅额度", "cost_per_task": "0.05x 额度", "intelligence": 86, "speed": 82, "性价比": 90, "安全": 80, "综合": 87, "context": "未公开", "params": "未公开", "strengths": "12/14 上线·新增<b>音频输入</b>·多模态理解增强·Agent / 游戏开发 / Code to Video / 3D 建模突出·限时 0.05x 额度", "weaknesses": "Preview 版稳定性待观察·仅豆包工作平台可用", "best_for": "豆包生态·多模态 Agent·专业工作场景", "price_note": "限时 0.05x 倍率扣减订阅额度", "free_tier": "—"}, {"name": "Meta Muse Wonder Full", "emoji": "🌌", "provider": "Meta", "series": "Muse · 高配版", "tier": "专业工作旗舰", "input_price": "订阅制($50/$200每月)", "output_price": "含在订阅内", "cost_per_task": "按订阅折算", "intelligence": 84, "speed": 72, "性价比": 60, "安全": 88, "综合": 74, "context": "1M", "params": "未公开", "strengths": "AA智能指数56(与Claude Sonnet 5.5并列·上代Spark 1.3为48·六周涨8分)·SWE-Marathon 57.5%(超Opus 5.5 11.2pt)·Harvey法律LAB-AA 13.1分(Opus 5.5的3.1倍)·幻觉率仅23%(Astra 51%/Opus 59%)·ProofBench输出token少40%(450万→270万)·解题步骤120→62·Vals综合64.57排第五(超所有OpenAI模型)", "weaknesses": "无独立API(仅 Muse Code 订阅)·知识广度低于Astra(43)与Opus(46)·订阅制无法按量弹性·$50/月起门槛·价格折算成本高", "best_for": "高置信度专业工作(法律/合规/金融)·超长任务软件开发·对幻觉零容忍的场景·需要少token完成复杂推理", "price_note": "⚠️ 仅通过 Muse Code 订阅开放：Power $50/月(基础档20倍用量) / Maximum $200/月(80倍)·独立API未公布时间表", "free_tier": "❌ 无免费额度"}], "scoring_guide": {"intelligence": "基于Artificial Analysis Intelligence Index+Agent基准+代码能力综合评估·满分100·90+:顶级推理·80-89:旗舰水平·70-79:优秀中端·<70:入门/轻量", "性价比": "综合考虑每美元可获得的智能水平+速度+上下文长度+生态完善度·满分100·90+:极致性价比·80-89:高性价比·70-79:合理·<70:品牌溢价/专业溢价", "speed": "基于实际API响应速度(TTFT+生成速度)·满分100·90+:极快(<1s首Token)·80-89:快·70-79:中等·<70:慢(深度推理模型常态)", "综合": "智能50%+性价比35%+速度15%加权·满分100·90+:全能王者·80-89:综合优秀·70-79:偏科型·<70:特定场景专用·可选权益权重(生态/多模态/开源)替换性价比→见scoring_guide末尾 · 2026-12-15 说明：新增模型的智能分按 AA 指数换算（AA 59→95、61.5→96、64→97、64.8→98），未公布基准的为估算", "安全": "开源透明度+安全围栏+红队测试+对齐投入·满分100·≥85绿(安全标杆:Claude/DeepSeek开源/Qwen开源)·70-84琥珀(有安全措施但透明度不足)·<70灰(安全投入不足:xAI)", "生态": "生态成熟度=开发者社区+工具链+第三方集成+文档质量·满分100·90+:完整生态(OpenAI/Claude·海量SDK/插件/教程)·80-89:成熟生态(DeepSeek/Gemini)·70-79:成长中(国产新旗舰)·<70:早期(新发布/小众)", "多模态": "多模态能力=图像输入+音频+视频理解+生成·满分100·90+:全模态旗舰(GPT-5.6/Gemini/Qwen3.8-Max)·80-89:视觉+音频强(Claude/GPT)·70-79:仅图像输入·<70:纯文本(DeepSeek V4系列)", "开源": "开源程度=权重公开+许可证宽松度+社区贡献+可私有部署·满分100·90+:完全开源可商用部署(DeepSeek/Qwen开源版·本地部署)·80-89:开源但有限制·70-79:部分开源(仅小模型)·<70:闭源(OpenAI/Anthropic/xAI)", "权益权重用法": "综合(权益版) = 智能50% + 权益维度25%(生态/多模态/开源三选一或加权) + 速度15% + 性价比10%。示例：看重开源→综合=智能50%+开源25%+速度15%+性价比10%；看重多模态→综合=智能50%+多模态25%+速度15%+性价比10%", "updated": "2026-11-28"}, "key_takeaways": ["🚀 <b>GPT-6.3 Astra（12/12）</b>：价格与 6.2 Astra 相同（$8/$40），1.05M 上下文，<b>持久模式最长 24h</b>（Codex / Responses API），原生音视频输入；AA 指数 64.0，Terminal-Bench 4.1 67.3%，单任务成本 $4.40（Opus 5.5 为 $14.30、Fable 5.2 为 $49.98）", "👑 <b>智能指数</b>：Claude Fable 5.2 以 AA 64.8 略高于 Astra 64.0（OpenAI 公布表），但单任务成本高 10 倍以上——分数接近时，成本差更值钱", "🔷 <b>Gemini 4 Argon 已在 API 弃用</b>（12/1 公告，未给停用日期），12/15 起自动转 Carbon。现行三档：Neon $3/$15（AA 61.5）、Carbon $2/$10（11/30 前促销）、Hydrogen $1.50/$7.50", "⚡ <b>Grok 4.7（9/28）</b>：500K 上下文、$2/$6、可配置推理，主打工具调用与长程 Agent", "🐳 <b>DeepSeek V4.1-Flash-1214（12/14）</b>：主打自主操作电脑（Computer Use），支持 Harness / Codex / Claude Code / OpenCode，价格与调用方式不变", "🫘 <b>豆包 Seed 2.2 Preview（12/14）</b>：新增音频输入；<b>Qwen4-35B-A3B（12/4）</b> 开源、1M 上下文、30亿激活", "📌 评分说明：新增模型的智能分按公开基准换算；官方未公布基准的（Carbon / Hydrogen / Grok 4.7）为估算，已在 tier 标注"], "price_adjustments": [{"model": "GPT-6.3 Astra", "date": "2026-12-12", "change": "🆕 发布（价格与 GPT-6.2 Astra 相同：$8/$40；>272K 输入 $16/$60）", "reason": "1.05M 上下文·持久模式 24h·原生音视频输入·API 提速 25%", "impact": "单价不变但能力提升、单任务成本明显下降（$4.40 vs Opus 5.5 $14.30）"}, {"model": "Gemini 4 Argon", "date": "2026-12-01", "change": "⚠️ 在 Gemini API 弃用（未给停用日期），12/15 起自动转发到 Carbon", "reason": "官方推荐改用 Carbon 或 Neon", "impact": "用 Argon 的脚本/服务要改模型 ID；别等到自动切换才发现"}, {"model": "Claude Fable 5.2", "date": "2026-12", "change": "🆕 发布：$8/$40，1M 上下文、输出 128K", "reason": "AA 智能指数 64.8（OpenAI 公布表中最高）", "impact": "最强推理但最贵；难任务专用"}, {"model": "Grok 4.7", "date": "2026-09-28", "change": "🆕 发布：$2/$6（缓存 $0.50，Fast $4/$12）", "reason": "500K 上下文·可配置推理·agentic tool calling", "impact": "同价位里上下文和工具调用兼顾"}, {"model": "DeepSeek V4.1-Flash-1214", "date": "2026-12-14", "change": "🆕 更新：价格与调用方式不变，强化自主操作电脑", "reason": "Computer Use 能力；支持 Harness / Codex / Claude Code / OpenCode", "impact": "不加价升级能力，主力组合可直接换"}, {"model": "Gemini 4 Carbon", "date": "2026-11-30", "change": "促销价结束（$2/$10 为 11/30 前价格）", "reason": "促销期截止", "impact": "12 月后按官网现价为准"}], "checkedAt": "2026-12-15"};
 
 
 // ===== 机会雷达（新事物→该不该上车→怎么上车）=====
