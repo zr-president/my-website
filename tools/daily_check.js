@@ -43,7 +43,11 @@ function inspect(){
  console.log('北京时间 '+stamp+' | v'+v+' | 要闻 '+B.checkedAt+' | '+K.length+' 区')
  console.log('要闻 '+B.highlights.map(a=>a.tag).join('、')+' | 快讯 '+B.briefs.length)
  for(const k of K)console.log(k+' '+I[k].updated+' '+(urlList(I[k]).length?'':'[需具体来源] ')+String(I[k].summary).replace(/<[^>]+>/g,'').slice(0,42))
- console.log('日历 '+data.CALENDAR_EVENTS?.updated+' / 工具链 '+data.TOOLCHAIN_RADAR?.updated+' / 模型表 '+data.AI_MODEL_COMPARISON?.updated+' / 课堂 '+data.LEARN_PATHS?.updated+' / 单词 '+data.DAILY_VOCAB?.date)
+ console.log('日历 '+data.CALENDAR_EVENTS?.updated+' / 工具链 '+data.TOOLCHAIN_RADAR?.updated+' / 模型表 '+data.AI_MODEL_COMPARISON?.updated+' (核对 '+data.AI_MODEL_COMPARISON?.checkedAt+') / Agent组合 '+data.AGENT_STACKS?.updated+' / 课堂 '+data.LEARN_PATHS?.updated+' / 单词 '+data.DAILY_VOCAB?.date)
+ console.log('漏项自检（每区必查「未来 1-14 天」的事，只查已发生的一律填 pending）：')
+ console.log('  movie 上映/首映/预售 · gaming 公测/发售/版本 · anime 定档/开播 · music 演出许可/开票 · travel 展览开幕/闭馆')
+ console.log('  career 报名/笔试截止 · car 新车/政策到期 · house 政策/旺季 · stock 交易日/财报与会议 · life-tips 天气预警')
+ console.log('  ai-track 新模型/版本/调价（同时核对 AI_MODEL_COMPARISON 与 AGENT_STACKS）')
 }
 function run(){
  const html=read('index.html'), detail=parse('detail_content.js').DETAIL
