@@ -1,4 +1,4 @@
-var SITE_VERSION = "1.9.2";
+var SITE_VERSION = "1.9.3";
 
 var DAILY_DATA = {
     "update_time": "2026-12-15T18:55:00+08:00",
@@ -431,11 +431,11 @@ var INSIGHTS = {
   
   },
   novel: {
-    "summary": "12月14日（周一）年末是长连载的完结季与新书集中期，完结榜比平时更值得看。",
-    "trend": "12月14日（周一）选书提醒：<b>完结榜 &gt; 畅销榜</b>。完结意味着结构完整，不会在等更里烂尾；畅销榜把「已完结的经典」和「正在连载的新书」混在一起，参考价值反而低。",
-    "tip": "12月14日（周一）动作：挑一本今年完结、评分稳定的长篇，留到跨年假期读，避免在等更上消耗注意力。",
-    "updated": "2026-12-14",
-    "sources": [{"name": "阅读平台完结榜", "url": "https://www.qidian.com/", "date": "2026-12-14"}]
+    "summary": "12 月 15 日（周二）：12 月是完结潮——起点第 49 周（12/1-12/7）一批小说完结（据周榜汇总约 <b>26 本</b>）；晋江／长佩 12/1-12/6 也有多本完结（《欢迎来到噩梦游戏Ⅴ》《我知》《蝴蝶效应》等）。",
+    "trend": "月初是完结集中期（与年初开书、季末收尾的节奏有关）。想看「已完成」的长篇，这段时间的完结榜比平时的畅销榜更有参考价值。",
+    "tip": "等完结再看的，这一扫能筛出最近完结的；评分要看完结后一个月的稳定性。",
+    "updated": "2026-12-15",
+    "sources": [{"name": "知乎·2026第49周完结汇总", "url": "https://zhuanlan.zhihu.com/p/2113012099823812655", "date": "2026-12-15"}, {"name": "派派·2026年12月完结新书列表", "url": "https://paipai.fm/r8003304", "date": "2026-12-15"}]
   
   },
   gaming: {
@@ -491,27 +491,27 @@ var INSIGHTS = {
   
   },
   career: {
-    "summary": "12月14日（周一）复盘：<b>12月12-13日</b>「百万英才汇南粤」2026 秋季大型综合招聘会在深圳会展中心 1、2 号馆办完，超 <b>2000 家</b>单位、<b>8.5 万+</b> 岗位。官方口径是「1 次活动，2 场招聘」，现场以<b>咨询与代收简历</b>为主，正式投递走「粤聚英才」小程序与广东公共求职招聘服务平台。",
-    "trend": "12月14日（周一）把这次的体感转成方法：线下真正能拿到的是三样东西——<b>HC 还在不在、汇报关系、多久出结果</b>；投递本身在线上。<b>现场加微信 + 当晚补投递 + 报简历编号</b> 这个组合，比在现场排队递纸质简历有效得多。",
-    "tip": "12月14日（周一）动作：48 小时内给加过的 HR 各发一条跟进（今天日期 + 面谈位置 + 已补投递 + 简历编号）；没聊到的目标单位，用筛选表里的「查公众号」列补线上投。",
-    "updated": "2026-12-14",
-    "sources": [{"name": "广东省人民政府网", "url": "https://www.gd.gov.cn/gdywdt/zwzt/bwychnyzpzx/content/post_4984336.html", "date": "2026-12-14"}, {"name": "深圳市人民政府网", "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/mpost_13075517.html", "date": "2026-12-14"}]
+    "summary": "12 月 15 日（周二）广州市人社局公布第四季度高校毕业生招聘会计划：12 月现场 3 场（<b>12/17 从化</b>、<b>12/23 荔湾</b>、12 月广二师海珠校区），网络专场 5 个（12/1-15 文化创意类、<b>12/16-30 综合类</b>、12/20-25 从化、12/22 黄埔等）；计划表如有变动以广东公共求职招聘服务平台为准。",
+    "trend": "这几场是「高校毕业生」专场，你走社招——投递前先看岗位的学历与经验要求；现场招聘会通常也会收社招简历。网络场比现场更值得投：省时间、可批量。",
+    "tip": "在「粤就业」小程序确认 12/16-30 综合类网络专场有没有对你的岗位开放；现场场次（12/17 从化、12/23 荔湾）离市区较远，先看岗位再决定去不去。",
+    "updated": "2026-12-15",
+    "sources": [{"name": "广州市人社局（第四季度招聘会计划表）", "url": "https://rsj.gz.gov.cn/zzzq/zwdt/content/post_11076239.html", "date": "2026-12-15"}, {"name": "广州市人民政府（百万英才南粤）", "url": "https://www.gz.gov.cn/zwfw/zxfw/jyfw/content/post_11147426.html", "date": "2026-12-15"}]
   
   },
   car: {
-    "summary": "12月14日（周一）中汽协 12月10日数据：11 月新能源汽车产销分别 <b>210.9 万辆</b>和 <b>205 万辆</b>，同比 <b>+12.2% / +12.5%</b>；新能源新车销量占汽车总销量 <b>66.4%</b>。",
-    "trend": "12月14日（周一）占比 66.4% 的含义：新能源已经是主体，增量来自「替换燃油」而不是「新增需求」。所以价格战会继续，但幅度收窄——因为再降价也换不来新增购车人了，接下来拼的是配置与残值。",
-    "tip": "12月14日（周一）动作：年底冲量期（12 月中下旬）是谈总价最好的窗口，别拖到 1 月初；谈的时候只谈落地总价五项。",
-    "updated": "2026-12-14",
-    "sources": [{"name": "中汽协 / 新华社", "url": "https://36kr.com/newsflashes/4106053810275843", "date": "2026-12-14"}]
+    "summary": "12 月 15 日（周二）核对购置税口径：新能源汽车购置税<b>减半</b>政策执行到 <b>2027 年 12 月 31 日</b>（每辆新能源乘用车减税额不超过 1.5 万元），2026 年内不会到期。",
+    "trend": "这条信息的意义是「不用抢年底」——如果只是顾虑购置税政策，2027 年底前都有效。真正值得在 12 月下单的原因是经销商冲量（12 月中下旬总价优惠最松）。",
+    "tip": "年底冲量期可以慢慢谈；谈的时候只谈落地总价五项，别只看裸车优惠。",
+    "updated": "2026-12-15",
+    "sources": [{"name": "国家税务总局（购置税政策答复）", "url": "https://hubei.chinatax.gov.cn/hbsw/xxgk/zfxxgk/zdgkjbml/zcjd/zxft/3727914.htm", "date": "2026-12-15"}]
   
   },
   house: {
-    summary: "12月14日（周一）年末是租房与二手房的传统淡季：看房人少、议价空间相对大，但成交也慢。",
-    trend: "12月14日（周一）淡季议价空间的来源很具体：<b>房东不想空置过年</b>。所以年底谈价的核心筹码是「我能马上签约」，而不是「我再看看」。这个筹码在年后会迅速贬值。",
-    tip: "12月14日（周一）动作：如果近期要租房，这周去看房，并把「可立即签约」当作谈判条件——同样的房源，年后的价格通常更高。",
-    updated: "2026-12-14",
-    "sources": [{"name": "房产中介成交数据", "url": "https://gz.lianjia.com/", "date": "2026-12-14"}]
+    summary: "12 月 15 日（周二）核对广州政策：11 月 14 日市住建局、广州安居集团优化「<b>卖旧买新</b>」政策——买新房补贴时间延长、收购二手住宅支持「卖旧买新」试点时间<b>延长至明年年底</b>，试点范围<b>扩大至六个区</b>。",
+    trend: "「卖旧买新」延期与扩围主要影响置换型需求：对纯租房者影响小，对计划置换的人是一个窗口期。政策延续到明年年底意味着不必在年底前做决定。",
+    tip: "若未来一年内有换房打算，可关注六个试点区的收购二手住房细则；先看细则再决定是否参与。",
+    updated: "2026-12-15",
+    "sources": [{"name": "羊城晚报（广州卖旧买新延期）", "url": "https://www.gz.gov.cn/zwfw/zxfw/zffw/content/mpost_11119993.html", "date": "2026-12-15"}, {"name": "广州市住建局（卖旧买新优化）", "url": "https://zfcj.gz.gov.cn/zwgk/xxgkml/gzdt/content/post_11117965.html", "date": "2026-12-15"}]
   
   },
   "life-tips": {
@@ -560,7 +560,7 @@ var INSIGHTS = {
 
 // Today's updated INSIGHTS sections (for optimization #33)
 var INSIGHTS_TODAY_UPDATED = Object.keys(INSIGHTS).filter(function(k){return INSIGHTS[k].updated===DAILY_BRIEFING.date;});
-var DAILY_REVIEW = {"date": "2026-12-15", "changed": ["movie", "gaming", "anime", "music", "ai-track"], "same": ["news", "stock", "life-tips", "fashion", "travel", "learning", "fitness"], "pending": ["novel", "beer", "diet", "career", "car", "house"]};
+var DAILY_REVIEW = {"date": "2026-12-15", "changed": ["career", "car", "house", "novel"], "same": ["stock", "anime", "music", "gaming", "learning", "fashion", "fitness", "life-tips", "movie", "ai-track", "news", "travel"], "pending": ["beer", "diet"]};
 
 // ===== AI工具链雷达（用户专用）=====
 // 每日更新时必填：只关注钟锐正在用的工具链（Claude Code + DeepSeek + Harness + 其他模型）
@@ -1965,7 +1965,7 @@ var OPTIMIZATION_LOG = {
 
 var WEBSITE_GUIDE = {
   updated: "2026-12-14",
-  summary: "版本1.9.2。首页汇总最新要闻、生活分区和每日待办。点开标题读原文与背景，点书签存到稍后读，也能用加号转为待办。电脑宽屏可并排显示，手机从底部进入分区和待办。设置里可以切换主题、查看更新记录和备份。",
+  summary: "版本1.9.3。首页汇总最新要闻、生活分区和每日待办。点开标题读原文与背景，点书签存到稍后读，也能用加号转为待办。电脑宽屏可并排显示，手机从底部进入分区和待办。设置里可以切换主题、查看更新记录和备份。",
   features: [
     {icon:"🏠", title:"首页仪表盘", desc:"一屏总览所有板块精华。分类卡片快速导航、实时股市/天气/新闻一目了然。点击分类卡片进入分类页。"},
     {icon:"📂", title:"分类浏览", desc:"点击侧边栏分类标题(👤关于/🎮娱乐/🏃生活/📊财经/🤖工具)，进入分类页集中浏览该类别所有板块。"},
@@ -2317,7 +2317,7 @@ var TARGET_COMPANIES = {
 
 // ===== 我的智能日历（#100：把散落日期聚合为提醒·挂每日待办内）=====
 // 公开通用节点（每日更新时维护）；个人事件（体检复查等）由用户在页面本地 localStorage 添加，不外泄
-var CALENDAR_EVENTS = {"updated": "2026-12-15", "headline": "未来两周·广州可去处", "items": [{"date": "12/16–18", "text": "广州多阴雨，出行备伞。", "url": "https://www.gd.gov.cn/zwfw/bmts/content/post_4993922.html"}, {"date": "12/18", "text": "广东美术馆新馆《时代长安》展期最后一天。", "url": "https://www.gdmoa.org/Exhibition/Exhibitions/2026/"}, {"date": "12/19–20", "text": "广州中等偏强冷空气，小到中雨，市区最低 8℃。", "url": "https://www.gd.gov.cn/zwfw/bmts/content/post_4993922.html"}, {"date": "12/20", "text": "广州艺术博物院（广州美术馆）「格物·会通」开幕。", "url": "https://whly.gd.gov.cn/service_new/hdyg/content/mpost_4987192.html"}, {"date": "12/20", "text": "电影游戏交响音乐会许可公示日期，需核对剧院实际排期。", "url": "https://wglj.gz.gov.cn/zwgk/xyxxsgs/xzxk/content/post_11122017.html"}]};
+var CALENDAR_EVENTS = {"updated": "2026-12-15", "headline": "未来两周·广州可去处", "items": [{"date": "12/16–18", "text": "广州多阴雨，出行备伞。", "url": "https://www.gd.gov.cn/zwfw/bmts/content/post_4993922.html"}, {"date": "12/18", "text": "广东美术馆新馆《时代长安》展期最后一天。", "url": "https://www.gdmoa.org/Exhibition/Exhibitions/2026/"}, {"date": "12/19–20", "text": "广州中等偏强冷空气，小到中雨，市区最低 8℃。", "url": "https://www.gd.gov.cn/zwfw/bmts/content/post_4993922.html"}, {"date": "12/20", "text": "广州艺术博物院（广州美术馆）「格物·会通」开幕。", "url": "https://whly.gd.gov.cn/service_new/hdyg/content/mpost_4987192.html"}, {"date": "12/20", "text": "电影游戏交响音乐会许可公示日期，需核对剧院实际排期。", "url": "https://wglj.gz.gov.cn/zwgk/xyxxsgs/xzxk/content/post_11122017.html"}, {"date": "12/17", "text": "从化区高校毕业生专场招聘会（街口街河滨南路 54 号）。", "url": "https://rsj.gz.gov.cn/zzzq/zwdt/content/post_11076239.html"}, {"date": "12/16–30", "text": "“阳光就业”综合类网络专场招聘会（广东公共求职招聘服务平台）。", "url": "https://rsj.gz.gov.cn/zzzq/zwdt/content/post_11076239.html"}, {"date": "12/23", "text": "荔湾区高校毕业生专场招聘会（周门南路 20 号）。", "url": "https://rsj.gz.gov.cn/zzzq/zwdt/content/post_11076239.html"}]};
 
 // ===== AI 行业观察档案（#96：每日AI分析的沉淀，可手写追加）=====
 // 每日更新时：把当日 ai-track/news 的核心分析提炼为一条观察（date+topic+summary）加到数组头部

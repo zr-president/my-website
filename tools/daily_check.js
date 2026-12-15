@@ -48,6 +48,7 @@ function inspect(){
  console.log('  movie 上映/首映/预售 · gaming 公测/发售/版本 · anime 定档/开播 · music 演出许可/开票 · travel 展览开幕/闭馆')
  console.log('  career 报名/笔试截止 · car 新车/政策到期 · house 政策/旺季 · stock 交易日/财报与会议 · life-tips 天气预警')
  console.log('  ai-track 新模型/版本/调价（同时核对 AI_MODEL_COMPARISON 与 AGENT_STACKS）')
+ console.log('防漏检索（硬性）：① 先扫热榜（微博/百度热搜 + 猫眼/Steam/大麦等分区榜） ② 每区至少一次专属查询（不可合并）③ pending 上限 5 个，超过 = 检索不到位，必须补查')
 }
 function run(){
  const html=read('index.html'), detail=parse('detail_content.js').DETAIL
@@ -76,6 +77,7 @@ function run(){
  expect(!data.LEARN_PATHS.archive?.[data.LEARN_PATHS.updated],'课堂当期内容与归档冲突')
  const all=sets(R)
  expect(new Set(all).size===K.length&&all.length===K.length&&K.every(k=>all.includes(k)),'复核清单应完整覆盖每个分区一次')
+ expect((R.pending||[]).length<=5,'pending 超过 5 个（检索不到位，先补查）：'+(R.pending||[]).join(','))
  expect(dateOK(R.date),'复核日期异常')
  for(const k of R.changed||[]){
   const s=I[k];expect(s&&s.updated===R.date&&urlList(s).length,k+' 更新缺当期日期或具体原文网址')
