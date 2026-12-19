@@ -1,0 +1,17 @@
+﻿2026-12-19 每日更新 + 简历平安日期修正 · v1.9.6
+
+简历：
+- index.html 平安（东莞）经营分析主管 2024.05-2025.10 → 2024.05-2024.10
+- loadResume() 加一次性迁移：用户 localStorage 里的旧简历若含 2024.05-2025.10 会替换并写回
+
+内容（12/19，距上次 4 天，新规则全量查 18 区）：
+- 要闻 5 主 + 8 短：中央农村工作会议 12/17-18、日本新版安保三文件 12/18、
+  12/18 沪指 3619.74 (+0.10%) 成交 1.36 万亿、强冷空气/低温+暴雪预警、复联5 首日 2.61 亿口碑争议
+- changed 14 区：news / stock / ai-track / movie / life-tips / fashion / travel / music / gaming / anime / career / car / house / fitness
+- 模型表：新增 Gemini Helium（12/18，$1.50/$7.50、1M），替换 Gemini 4 Hydrogen 位置；checkedAt 12/19
+- DAILY_DECISIONS 4 条（雨具、复联5 看评分、以旧换新截止、12/27 魂环）
+- CALENDAR_EVENTS 8 条（林忆莲两场+交通管制、寒潮、格物·会通、魂环、物语跨年、新番、以旧换新截止、国考成绩）
+- pending 只剩 learning（未复核）；same 3（beer/diet/novel）
+
+校验：daily_check check/finish 通过 v1.9.6（18 区 / 22 详情 / 14 改 3 查 1 未核），
+check_consistency 18 项通过；浏览器 0 JS 错误；简历迁移测试通过；1440 与 390 截图正常。
